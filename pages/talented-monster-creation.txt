@@ -1,0 +1,2056 @@
+title:Talented Monster Creation
+[[module CSS]]
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+}
+[[/module]]
+
+[[include :mycsi:include:folded-toc
+title_open=Table of contents|
+title_closed=Close Table of contents]]
+~~~~~
+[[div class="noselect" style="float:right; width: 20%; padding: 0 2%"]]
+[[=]]
+[[image http://spheresofpower.wikidot.com/local--files/test-page/The_Genius_Guide_to_the_Talented_Bestiary.jpg link="https://www.drivethrurpg.com/product/210492/The-Genius-Guide-to-the-Talented-Bestiary?affiliate_id=549120"]]
+**The Genius Guide to the Talented Bestiary**
+$27.95
+
+----
+[[/=]]
+[[/div]]
+**Wiki Note:** This is one of the largest pages on the site. We strongly recommend using the table of contents to navigate, rather than scrolling.
+----
+Building a monster is part science and part art, with innumerable rules of thumb combining to create balanced antagonists. The Talented Bestiary seeks to move monster design out of the realm of guess-and-check and into a streamlined step-by-step process.
+
+It takes a lot of experience to learn how to make a “good” monster — a creature with appropriate abilities and statistics for its challenge rating. Even experienced designers often make mistakes, resulting in creatures that pose either an unfair or disappointing challenge to player characters. The following rules and tools simplify the complex aspects of balanced monster creation and modification, opening up a world of new possibilities.
+
++ Building the Monster
+The following guidelines are provided to assist in monster creation, and to help balance a creation for its CR.
+
+++ Step 1: Creature Concept
+The first step in creating a new creature is to define its concept and role in the game. Generally, this involves picking the creature’s CR, size, type, physical appearance, and theme. Once you have these basic pieces of information, you can consult the following tables and chapters to customize the creature.
+
+++ Step 2: Select Monster Focus
+The major departure from the Bestiary rules for monster creation is the concept of a monster focus. In the normal monster creation process it is assumed that a monster’s role and base statistics are, to a certain extent, pre-determined by creature type. The following rules allow for creatures of any type to fulfill any role: combat, spellcasting, skilled, or a relatively weak monster (comparable to an NPC class). A monster cannot have more than one focus. When referring to the monster focus tables, keep the following points in mind.
+
+**CR:** This is the CR for a Medium-sized monster. Altering the monster’s size in Step 3 can affect the monster’s base CR and statistics.
+
+**HD:** This is the total number of Hit Dice that the monster possesses at the given CR. The monster’s focus determines the hit die type — combat (barbaric) d12, combat (soldier) d10, spellcaster (arcane) d6, spellcaster (divine) d8, skilled d8, and weak d6.
+
+**Table: Average Die Results**
+||~ Die Type ||~ Average Result ||
+|| d4 || 2.5 || 
+|| d6 || 3.5 || 
+|| d8 || 4.5 || 
+|| d10 || 5.5 || 
+|| d12 || 6.5 || 
+|| d20 || 10.5 || 
+Always round down after multiplying. For example, treat the average of 1d4 as 2 and the average of 2d4 as 5.
+
+**BAB:** This is the creature’s base attack bonus at the given CR. All combat-focused monsters have a strong base attack bonus progression. Spellcasters (divine) and skilled monsters have a medium base attack bonus progression. Spellcasters (arcane) and weak monsters have a slow base attack bonus progression.
+
+**Feats:** This is the number of feats that a monster of the given focus and CR gains (one feat at 1 HD, and an additional feat for every 2 HD thereafter). A monster may take any feat it meets the prerequisites for. The monster may also purchase bonus feats using ability points.
+
+**Ability Scores:** The monster’s ability scores are determined by focus and CR, which decides many of their other base statistics. Ability scores are modified by changes to the monster’s size, and certain creature types have limitations on maximum ability scores. The following abbreviations are used: Strength (Str), Dexterity (Dex), Constitution (Con), Intelligence (Int), Wisdom (Wis), and Charisma (Cha).
+
+**Saves:** Combat (barbaric) monsters have strong Fortitude and Reflex saves. Combat (soldier) monsters have all strong saves. Spellcaster monster have strong Will saves. Skilled monsters have strong Reflex saves. Weak monsters have no strong saves.
+
+**Natural Armor:** A monster’s natural armor represents its inherent resistance to harm. Some abilities or creature types alter natural armor or swap it for different types of armor class bonuses.
+
+**Recommended Number of Attacks:** This is an estimation of the number of attacks for a monster to deal damage in a round approaching the monster’s recommended damage threshold. This recommended value is reduced by increases to a monster’s size, but may also vary depending on special abilities and feat selection. The recommended upper limit on a reasonable number of attacks for a monster to take is 6-7. After this point, the monster’s damage for individual attacks should be increased primarily through abilities or feats to approach the monster’s recommended damage threshold (such as rend, natural attack enhancements, or the Power Attack feat).
+
+**Recommended Damage Threshold:** This is the recommended upper limit on the average damage that a creature of the given CR should be capable of dealing in a single round with a full attack action. The monster’s base average damage per round is the sum of all attacks with the assumption of average roll results. Increasing or decreasing CR by altering size changes the recommended damage threshold. Feats and abilities that increase damage or deal the equivalent of damage (Constitution damage, level drain, etc.) should be taken into account when calculating average damage per round. Combat focus monsters have a higher damage threshold than skilled focus monsters. Skilled focus monsters have a higher damage threshold than spellcaster or weak focus monsters.
+
+++ Monster Focus
+Any monster of any given creature type may focus or specialize in various areas as described below.
+
++++ Combat Focus
+A combat monster specializes in relatively simple and straightforward fighting. Combat monsters generally possess higher hit points, attack bonuses, saves, and damage thresholds than other creatures of their CR, but have reduced access to abilities and spell-like abilities. The combat focus is subdivided into combat (barbaric) monsters and combat (soldier) monsters.
+
+++++ Barbaric
+Monsters of this type represent untrained or uncivilized combatants that rely more upon brutality than organization. Combat (barbaric) monsters have d12 HD, fast BAB progression, strong Fortitude and Reflex saves, and 2+ Int modifier per HD skill points.
+
+Combat (barbaric) monster class skills are Acrobatics (Dex), Climb (Str), Handle Animal (Cha), Intimidate (Cha), Knowledge (local) (Int), Knowledge (nature) (Int), Perception (Wis), Ride (Dex), Stealth (Dex), Survival (Wis), and Swim (Str).
+
++++++ Table: Combat (Barbaric) Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1/2 || 1 || 1 || 1 || 2 || 2 || 0 || 1 || 1-2 || 4 || 
+|| 1 || 2 || 2 || 1 || 3 || 3 || 0 || 2 || 2 || 7 || 
+|| 2 || 3 || 3 || 2 || 3 || 3 || 1 || 4 || 2-3 || 10 || 
+|| 3 || 4 || 4 || 2 || 4 || 4 || 1 || 5 || 2-3 || 13 || 
+|| 4 || 5 || 5 || 3 || 4 || 4 || 1 || 6 || 2-3 || 16 || 
+|| 5 || 6 || 6 || 3 || 5 || 5 || 2 || 7 || 2-3 || 20 || 
+|| 6 || 7 || 7 || 4 || 5 || 5 || 2 || 8 || 3 || 25 || 
+|| 7 || 8 || 8 || 4 || 6 || 6 || 2 || 9 || 3-4 || 30 || 
+|| 8 || 9 || 9 || 5 || 6 || 6 || 3 || 9 || 3-4 || 35 || 
+|| 9 || 10 || 10 || 5 || 7 || 7 || 3 || 11 || 3-4 || 40 || 
+|| 10 || 11 || 11 || 6 || 7 || 7 || 3 || 12 || 4-5 || 45 || 
+|| 11 || 12 || 12 || 6 || 8 || 8 || 4 || 13 || 4-5 || 50 || 
+|| 12 || 13 || 13 || 7 || 8 || 8 || 4 || 14 || 4-5 || 55 || 
+|| 13 || 14 || 14 || 7 || 9 || 9 || 4 || 15 || 5 || 60 || 
+|| 14 || 15 || 15 || 8 || 9 || 9 || 5 || 16 || 5-6 || 65 || 
+|| 15 || 16 || 16 || 8 || 10 || 10 || 5 || 17 || 6 || 70 || 
+|| 16 || 17 || 17 || 9 || 10 || 10 || 5 || 17 || 6-7 || 80 || 
+|| 17 || 18 || 18 || 9 || 11 || 11 || 6 || 18 || 6-7 || 90 || 
+|| 18 || 19 || 19 || 10 || 11 || 11 || 6 || 19 || 6-7 || 100 || 
+|| 19 || 20 || 20 || 10 || 12 || 12 || 6 || 20 || 6-7 || 110 || 
+|| 20 || 21 || 21 || 11 || 12 || 12 || 7 || 21 || 6-7 || 120 || 
+|| 21 || 22 || 22 || 11 || 13 || 13 || 7 || 22 || 6-7 || 130 || 
+|| 22 || 23 || 23 || 12 || 13 || 13 || 7 || 24 || 6-7 || 140 || 
+|| 23 || 24 || 24 || 12 || 14 || 14 || 8 || 25 || 6-7 || 150 || 
+|| 24 || 25 || 25 || 13 || 14 || 14 || 8 || 26 || 6-7 || 165 || 
+|| 25 || 26 || 26 || 13 || 15 || 15 || 8 || 27 || 6-7 || 180 || 
+|| 26 || 27 || 27 || 14 || 15 || 15 || 9 || 28 || 6-7 || 195 || 
+|| 27 || 28 || 28 || 14 || 16 || 16 || 9 || 29 || 6-7 || 210 || 
+|| 28 || 29 || 29 || 15 || 16 || 16 || 9 || 29 || 6-7 || 225 || 
+|| 29 || 30 || 30 || 15 || 17 || 17 || 10 || 30 || 6-7 || 240 || 
+|| 30 || 31 || 31 || 16 || 17 || 17 || 10 || 31 || 6-7 || 255 || 
+
++++++ Table: Combat (Barbaric) Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||~ INT ||~ WIS ||~ CHA ||
+|| 1/2 || 10 || 10 || 12 || 6 || 10 || 12 || 
+|| 1 || 10 || 10 || 12 || 6 || 12 || 12 || 
+|| 2 || 12 || 10 || 12 || 6 || 12 || 14 || 
+|| 3 || 14 || 10 || 12 || 6 || 12 || 14 || 
+|| 4 || 16 || 12 || 14 || 6 || 14 || 14 || 
+|| 5 || 18 || 12 || 16 || 8 || 14 || 14 || 
+|| 6 || 20 || 12 || 18 || 8 || 16 || 16 || 
+|| 7 || 20 || 12 || 18 || 8 || 18 || 16 || 
+|| 8 || 22 || 14 || 20 || 8 || 18 || 18 || 
+|| 9 || 24 || 14 || 20 || 8 || 20 || 18 || 
+|| 10 || 24 || 14 || 20 || 10 || 22 || 18 || 
+|| 11 || 24 || 14 || 22 || 10 || 22 || 18 || 
+|| 12 || 26 || 16 || 22 || 10 || 24 || 20 || 
+|| 13 || 26 || 16 || 22 || 10 || 24 || 20 || 
+|| 14 || 26 || 16 || 24 || 10 || 24 || 20 || 
+|| 15 || 26 || 16 || 24 || 12 || 26 || 20 || 
+|| 16 || 28 || 18 || 26 || 12 || 28 || 22 || 
+|| 17 || 28 || 18 || 28 || 12 || 28 || 22 || 
+|| 18 || 28 || 18 || 28 || 12 || 30 || 22 || 
+|| 19 || 28 || 18 || 30 || 12 || 30 || 22 || 
+|| 20 || 28 || 20 || 32 || 12 || 30 || 22 || 
+|| 21 || 28 || 20 || 34 || 14 || 32 || 22 || 
+|| 22 || 28 || 20 || 36 || 14 || 32 || 22 || 
+|| 23 || 28 || 20 || 38 || 14 || 32 || 24 || 
+|| 24 || 28 || 22 || 40 || 14 || 34 || 24 || 
+|| 25 || 28 || 22 || 42 || 14 || 36 || 24 || 
+|| 26 || 30 || 22 || 42 || 14 || 36 || 26 || 
+|| 27 || 30 || 22 || 44 || 16 || 38 || 26 || 
+|| 28 || 30 || 24 || 44 || 16 || 40 || 28 || 
+|| 29 || 30 || 24 || 46 || 16 || 40 || 28 || 
+|| 30 || 30 || 24 || 46 || 16 || 42 || 28 || 
+
+++++ Soldier
+Monsters of this type represent trained or disciplined warriors that rely upon tactics and teamwork. Combat (soldier) monsters have d10 HD, fast BAB progression, all strong saves, and 4+ Int modifier per HD skill points. Combat (soldier) monsters may purchase feats with fighter class levels as a prerequisite as if they were a fighter of their HD. Soldier creature class skills are Acrobatics (Dex), Climb (Str), Craft (Int), Heal (Wis), Intimidate (Cha), Perception (Wis), Profession (Wis), and Ride (Dex).
+
++++++ Table: Combat (Soldier) Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1/2 || 1 || 1 || 1 || 2 || 2 || 2 || 1 || 1-2 || 4 || 
+|| 1 || 2 || 2 || 1 || 3 || 3 || 3 || 2 || 2 || 7 || 
+|| 2 || 3 || 3 || 2 || 3 || 3 || 3 || 4 || 2-3 || 10 || 
+|| 3 || 4 || 4 || 2 || 4 || 4 || 4 || 5 || 2-3 || 13 || 
+|| 4 || 5 || 5 || 3 || 4 || 4 || 4 || 6 || 2-3 || 16 || 
+|| 5 || 6 || 6 || 3 || 5 || 5 || 5 || 7 || 2-3 || 20 || 
+|| 6 || 7 || 7 || 4 || 5 || 5 || 5 || 8 || 3 || 25 || 
+|| 7 || 8 || 8 || 4 || 6 || 6 || 6 || 9 || 3-4 || 30 || 
+|| 8 || 9 || 9 || 5 || 6 || 6 || 6 || 9 || 3-4 || 35 || 
+|| 9 || 10 || 10 || 5 || 7 || 7 || 7 || 11 || 3-4 || 40 || 
+|| 10 || 11 || 11 || 6 || 7 || 7 || 7 || 12 || 4-5 || 45 || 
+|| 11 || 12 || 12 || 6 || 8 || 8 || 8 || 13 || 4-5 || 50 || 
+|| 12 || 13 || 13 || 7 || 8 || 8 || 8 || 14 || 4-5 || 55 || 
+|| 13 || 14 || 14 || 7 || 9 || 9 || 9 || 15 || 5 || 60 || 
+|| 14 || 15 || 15 || 8 || 9 || 9 || 9 || 16 || 5-6 || 65 || 
+|| 15 || 16 || 16 || 8 || 10 || 10 || 10 || 17 || 6 || 70 || 
+|| 16 || 17 || 17 || 9 || 10 || 10 || 10 || 17 || 6-7 || 80 || 
+|| 17 || 18 || 18 || 9 || 11 || 11 || 11 || 18 || 6-7 || 90 || 
+|| 18 || 19 || 19 || 10 || 11 || 11 || 11 || 19 || 6-7 || 100 || 
+|| 19 || 20 || 20 || 10 || 12 || 12 || 12 || 20 || 6-7 || 110 || 
+|| 20 || 21 || 21 || 11 || 12 || 12 || 12 || 21 || 6-7 || 120 || 
+|| 21 || 22 || 22 || 11 || 13 || 13 || 13 || 22 || 6-7 || 130 || 
+|| 22 || 23 || 23 || 12 || 13 || 13 || 13 || 24 || 6-7 || 140 || 
+|| 23 || 24 || 24 || 12 || 14 || 14 || 14 || 25 || 6-7 || 150 || 
+|| 24 || 25 || 25 || 13 || 14 || 14 || 14 || 26 || 6-7 || 165 || 
+|| 25 || 26 || 26 || 13 || 15 || 15 || 15 || 27 || 6-7 || 180 || 
+|| 26 || 27 || 27 || 14 || 15 || 15 || 15 || 28 || 6-7 || 195 || 
+|| 27 || 28 || 28 || 14 || 16 || 16 || 16 || 29 || 6-7 || 210 || 
+|| 28 || 29 || 29 || 15 || 16 || 16 || 16 || 29 || 6-7 || 225 || 
+|| 20 || 30 || 30 || 15 || 17 || 17 || 17 || 30 || 6-7 || 240 || 
+|| 30 || 31 || 31 || 16 || 17 || 17 || 17 || 31 || 6-7 || 255 || 
+
++++++ Table: Combat (Soldier) Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||~ INT ||~ WIS ||~ CHA ||
+|| 1/2 || 10 || 10 || 14 || 10 || 6 || 12 || 
+|| 1 || 10 || 10 || 14 || 10 || 6 || 12 || 
+|| 2 || 12 || 10 || 14 || 10 || 6 || 14 || 
+|| 3 || 14 || 10 || 14 || 10 || 6 || 14 || 
+|| 4 || 16 || 12 || 16 || 10 || 8 || 14 || 
+|| 5 || 18 || 12 || 18 || 12 || 8 || 14 || 
+|| 6 || 20 || 12 || 20 || 12 || 10 || 16 || 
+|| 7 || 20 || 12 || 20 || 12 || 10 || 16 || 
+|| 8 || 22 || 14 || 22 || 12 || 12 || 18 || 
+|| 9 || 24 || 14 || 22 || 12 || 12 || 18 || 
+|| 10 || 24 || 14 || 22 || 14 || 14 || 18 || 
+|| 11 || 24 || 14 || 24 || 14 || 14 || 18 || 
+|| 12 || 26 || 16 || 24 || 14 || 16 || 20 || 
+|| 13 || 26 || 16 || 24 || 14 || 16 || 20 || 
+|| 14 || 26 || 16 || 26 || 14 || 16 || 20 || 
+|| 15 || 26 || 16 || 26 || 16 || 16 || 20 || 
+|| 16 || 28 || 18 || 28 || 16 || 18 || 22 || 
+|| 17 || 28 || 18 || 30 || 16 || 18 || 22 || 
+|| 18 || 28 || 18 || 30 || 16 || 20 || 22 || 
+|| 19 || 28 || 18 || 32 || 16 || 20 || 22 || 
+|| 20 || 28 || 20 || 36 || 16 || 20 || 22 || 
+|| 21 || 28 || 20 || 36 || 18 || 20 || 22 || 
+|| 22 || 28 || 20 || 38 || 18 || 20 || 22 || 
+|| 23 || 28 || 20 || 40 || 18 || 20 || 24 || 
+|| 24 || 28 || 22 || 42 || 18 || 22 || 24 || 
+|| 25 || 28 || 22 || 42 || 18 || 22 || 24 || 
+|| 26 || 30 || 22 || 44 || 18 || 24 || 26 || 
+|| 27 || 30 || 22 || 46 || 20 || 24 || 26 || 
+|| 28 || 30 || 24 || 46 || 20 || 26 || 28 || 
+|| 29 || 30 || 24 || 48 || 20 || 26 || 28 || 
+|| 30 || 30 || 24 || 48 || 20 || 28 || 28 || 
+
++++ Skilled Focus
+Monsters with the skilled focus develop a wide range of abilities and skills. Skilled monsters generally have average hit points, attack bonuses, and damage thresholds for monsters of their CR, and gain significant special and spell-like abilities. Skilled monsters have d8 HD, medium BAB progression, strong Reflex saves, and 6+ Int modifier per HD skill points.
+
+Skilled monsters purchase the racial skill modifier ability at ½ the normal cost, and spell-like abilities at ⅔ the normal cost.
+
+Skilled monsters count all skills as class skills.
+
+++++ Table: Skilled Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1/2 || 1 || 0 || 1 || 0 || 2 || 0 || 0 || 1 || 3 || 
+|| 1 || 2 || 1 || 1 || 0 || 3 || 0 || 1 || 1-2 || 6 || 
+|| 2 || 3 || 2 || 2 || 1 || 3 || 1 || 2 || 2 || 8 || 
+|| 3 || 4 || 3 || 2 || 1 || 4 || 1 || 3 || 2 || 11 || 
+|| 4 || 5 || 3 || 3 || 1 || 4 || 1 || 4 || 2 || 14 || 
+|| 5 || 6 || 4 || 3 || 2 || 5 || 2 || 5 || 2-3 || 17 || 
+|| 6 || 7 || 5 || 4 || 2 || 5 || 2 || 5 || 2-3 || 21 || 
+|| 7 || 8 || 6 || 4 || 2 || 6 || 2 || 6 || 3 || 26 || 
+|| 8 || 9 || 6 || 5 || 3 || 6 || 3 || 6 || 3-4 || 30 || 
+|| 9 || 11 || 8 || 6 || 3 || 7 || 3 || 8 || 3-4 || 35 || 
+|| 10 || 12 || 9 || 6 || 4 || 8 || 4 || 9 || 3-4 || 39 || 
+|| 11 || 13 || 9 || 7 || 4 || 8 || 4 || 9 || 4-5 || 43 || 
+|| 12 || 14 || 10 || 7 || 4 || 9 || 4 || 11 || 4-5 || 48 || 
+|| 13 || 16 || 12 || 8 || 5 || 10 || 5 || 12 || 4-5 || 52 || 
+|| 14 || 17 || 12 || 9 || 5 || 10 || 5 || 12 || 5 || 56 || 
+|| 15 || 18 || 13 || 9 || 6 || 11 || 6 || 13 || 5-6 || 61 || 
+|| 16 || 19 || 14 || 10 || 6 || 11 || 6 || 13 || 6 || 70 || 
+|| 17 || 21 || 15 || 11 || 7 || 12 || 7 || 14 || 6-7 || 78 || 
+|| 18 || 23 || 17 || 12 || 7 || 13 || 7 || 15 || 6-7 || 87 || 
+|| 19 || 25 || 18 || 13 || 8 || 14 || 8 || 16 || 6-7 || 96 || 
+|| 20 || 27 || 20 || 14 || 9 || 15 || 9 || 18 || 6-7 || 105 || 
+|| 21 || 28 || 21 || 14 || 9 || 16 || 9 || 19 || 6-7 || 114 || 
+|| 22 || 29 || 21 || 15 || 9 || 16 || 9 || 21 || 6-7 || 122 || 
+|| 23 || 30 || 22 || 15 || 10 || 17 || 10 || 22 || 6-7 || 131 || 
+|| 24 || 32 || 24 || 16 || 10 || 18 || 10 || 24 || 6-7 || 144 || 
+|| 25 || 33 || 24 || 17 || 11 || 18 || 11 || 25 || 6-7 || 157 || 
+|| 26 || 34 || 25 || 17 || 11 || 19 || 11 || 26 || 6-7 || 170 || 
+|| 27 || 35 || 26 || 18 || 11 || 19 || 11 || 26 || 6-7 || 182 || 
+|| 28 || 37 || 27 || 19 || 12 || 20 || 12 || 27 || 6-7 || 195 || 
+|| 29 || 38 || 28 || 19 || 12 || 21 || 12 || 28 || 6-7 || 207 || 
+|| 30 || 40 || 30 || 20 || 13 || 22 || 13 || 29 || 6-7 || 220 || 
+
+++++ Table: Skilled Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||~ INT ||~ WIS ||~ CHA || 
+|| 1/2 || 10 || 12 || 14 || 12 || 10 || 12 || 
+|| 1 || 10 || 12 || 14 || 12 || 10 || 12 || 
+|| 2 || 12 || 14 || 14 || 14 || 10 || 14 || 
+|| 3 || 14 || 14 || 16 || 14 || 12 || 14 || 
+|| 4 || 18 || 16 || 18 || 14 || 14 || 14 || 
+|| 5 || 18 || 16 || 20 || 14 || 14 || 14 || 
+|| 6 || 20 || 18 || 22 || 16 || 16 || 16 || 
+|| 7 || 20 || 18 || 22 || 16 || 18 || 16 || 
+|| 8 || 22 || 20 || 22 || 16 || 18 || 16 || 
+|| 9 || 24 || 20 || 22 || 16 || 20 || 16 || 
+|| 10 || 24 || 20 || 22 || 16 || 20 || 16 || 
+|| 11 || 24 || 22 || 24 || 18 || 22 || 18 || 
+|| 12 || 26 || 22 || 24 || 18 || 24 || 18 || 
+|| 13 || 26 || 22 || 24 || 18 || 24 || 18 || 
+|| 14 || 26 || 24 || 24 || 18 || 24 || 18 || 
+|| 15 || 26 || 24 || 26 || 18 || 24 || 18 || 
+|| 16 || 26 || 26 || 26 || 20 || 26 || 20 || 
+|| 17 || 26 || 26 || 26 || 20 || 26 || 20 || 
+|| 18 || 26 || 26 || 28 || 20 || 26 || 20 || 
+|| 19 || 26 || 26 || 28 || 20 || 26 || 20 || 
+|| 20 || 26 || 26 || 28 || 20 || 26 || 20 || 
+|| 21 || 26 || 26 || 30 || 22 || 28 || 20 || 
+|| 22 || 26 || 26 || 32 || 22 || 28 || 20 || 
+|| 23 || 26 || 26 || 32 || 22 || 28 || 20 || 
+|| 24 || 26 || 26 || 34 || 22 || 30 || 20 || 
+|| 25 || 26 || 26 || 34 || 22 || 30 || 20 || 
+|| 26 || 26 || 26 || 36 || 24 || 32 || 20 || 
+|| 27 || 26 || 28 || 38 || 24 || 34 || 20 || 
+|| 28 || 26 || 28 || 38 || 24 || 34 || 20 || 
+|| 29 || 26 || 28 || 38 || 24 || 36 || 20 || 
+|| 30 || 26 || 28 || 38 || 24 || 36 || 20 || 
+
++++ Spellcaster Focus
+Monsters with the spellcaster focus gain access to spellcasting, abilities, and cheaper spell-like abilities at the expense of combat capability. Spellcaster monsters generally have lower hit points, attack bonuses, and damage thresholds than other monsters of their CR, but make up for it with unique abilities and spells. The spellcaster focus is sub-divided into spellcaster (arcane) and spellcaster (divine) monsters. All spellcaster focus monsters purchase spell-like abilities at ½ the normal ability point cost. Spellcaster is the only focus that can purchase the spellcasting ability.
+
+++++ Arcane
+Monsters of the spellcaster (arcane) focus study the arcane arts or develop natural arcane spellcasting abilities. Spellcaster (arcane) monsters have d6 HD, slow BAB progression, strong Will saves, and 4+ Int modifier per HD skill points. Spellcaster (arcane) monsters must choose to be Intelligence- or Charisma-based casters. You may then choose which of the two abilities is highest for the creature, which may influence spellcasting save DCs and bonus spells if the monster possesses the spellcasting ability. If the monster does not possess the spellcasting ability, Charisma is recommended as the higher ability score.
+
+Spellcaster (arcane) class skills are Appraise (Int), Craft (Int), Fly (Dex), Knowledge (all) (Int), Linguistics (Int), Spellcraft (Int), and Use Magic Device (Cha).
+
++++++ Table: Spellcaster (Arcane) Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1/2 || 1 || 0 || 1 || 0 || 0 || 2 || 1 || 1 || 3 || 
+|| 1 || 2 || 1 || 1 || 0 || 0 || 3 || 2 || 1-2 || 5 || 
+|| 2 || 3 || 1 || 2 || 1 || 1 || 3 || 4 || 1-2 || 7 || 
+|| 3 || 4 || 2 || 2 || 1 || 1 || 4 || 4 || 1-2 || 9 || 
+|| 4 || 5 || 2 || 3 || 1 || 1 || 4 || 5 || 1-2 || 12 || 
+|| 5 || 7 || 3 || 4 || 2 || 2 || 5 || 6 || 2 || 15 || 
+|| 6 || 9 || 4 || 5 || 3 || 3 || 6 || 6 || 2-3 || 18 || 
+|| 7 || 10 || 5 || 5 || 3 || 3 || 7 || 6 || 2-3 || 22 || 
+|| 8 || 12 || 6 || 6 || 4 || 4 || 8 || 7 || 3 || 26 || 
+|| 9 || 14 || 7 || 7 || 4 || 4 || 9 || 8 || 3-4 || 30 || 
+|| 10 || 15 || 7 || 8 || 5 || 5 || 9 || 8 || 3-4 || 33 || 
+|| 11 || 16 || 8 || 8 || 5 || 5 || 10 || 9 || 4 || 37 || 
+|| 12 || 17 || 8 || 9 || 5 || 5 || 10 || 10 || 4 || 41 || 
+|| 13 || 19 || 9 || 10 || 6 || 6 || 11 || 11 || 4-5 || 45 || 
+|| 14 || 20 || 10 || 10 || 6 || 6 || 12 || 12 || 4-5 || 48 || 
+|| 15 || 22 || 11 || 11 || 7 || 7 || 13 || 12 || 5 || 52 || 
+|| 16 || 24 || 12 || 12 || 8 || 8 || 14 || 12 || 5-6 || 60 || 
+|| 17 || 26 || 13 || 13 || 8 || 8 || 15 || 13 || 6-7 || 67 || 
+|| 18 || 28 || 14 || 14 || 9 || 9 || 16 || 13 || 6-7 || 75 || 
+|| 19 || 30 || 15 || 15 || 10 || 10 || 17 || 14 || 6-7 || 82 || 
+|| 20 || 34 || 17 || 17 || 11 || 11 || 19 || 16 || 6-7 || 90 || 
+|| 21 || 35 || 17 || 18 || 12 || 12 || 20 || 16 || 6-7 || 98 || 
+|| 22 || 36 || 18 || 18 || 12 || 12 || 21 || 18 || 6-7 || 105 || 
+|| 23 || 37 || 18 || 19 || 12 || 12 || 22 || 18 || 6-7 || 113 || 
+|| 24 || 38 || 19 || 19 || 13 || 13 || 23 || 20 || 6-7 || 124 || 
+|| 25 || 39 || 19 || 20 || 13 || 13 || 24 || 20 || 6-7 || 135 || 
+|| 26 || 40 || 20 || 20 || 14 || 14 || 25 || 21 || 6-7 || 145 || 
+|| 27 || 41 || 20 || 21 || 15 || 15 || 26 || 22 || 6-7 || 155 || 
+|| 28 || 42 || 21 || 21 || 15 || 15 || 27 || 22 || 6-7 || 165 || 
+|| 29 || 43 || 21 || 22 || 15 || 15 || 28 || 22 || 6-7 || 175 || 
+|| 30 || 44 || 22 || 22 || 16 || 16 || 29 || 23 || 6-7 || 185 || 
+
+Arcane spellcasters purchase spell-like abilities at 1/2 cost in AP and may take any of the following spellcasting
+ability options: alchemist, bard, magus, sorcerer, summoner, witch, or wizard.
+
++++++ Table: Spellcaster (Arcane) Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||||~ INT or CHA^^1^^ ||~ WIS ||
+|| 1/2 || 10 || 10 || 14 || 12 || 12 || 12 || 
+|| 1 || 10 || 10 || 14 || 12 || 12 || 12 || 
+|| 2 || 14 || 10 || 16 || 14 || 12 || 14 || 
+|| 3 || 14 || 12 || 16 || 14 || 12 || 14 || 
+|| 4 || 18 || 14 || 18 || 16 || 12 || 16 || 
+|| 5 || 18 || 14 || 18 || 16 || 12 || 16 || 
+|| 6 || 18 || 16 || 18 || 16 || 12 || 16 || 
+|| 7 || 20 || 18 || 18 || 16 || 12 || 16 || 
+|| 8 || 20 || 18 || 18 || 18 || 12 || 16 || 
+|| 9 || 20 || 20 || 18 || 18 || 12 || 16 || 
+|| 10 || 22 || 22 || 20 || 18 || 12 || 18 || 
+|| 11 || 22 || 22 || 20 || 18 || 14 || 18 || 
+|| 12 || 24 || 24 || 22 || 18 || 14 || 20 || 
+|| 13 || 24 || 24 || 22 || 18 || 14 || 20 || 
+|| 14 || 24 || 24 || 22 || 20 || 14 || 20 || 
+|| 15 || 24 || 26 || 22 || 20 || 14 || 20 || 
+|| 16 || 24 || 28 || 22 || 20 || 14 || 20 || 
+|| 17 || 24 || 28 || 24 || 20 || 14 || 20 || 
+|| 18 || 24 || 30 || 24 || 22 || 14 || 20 || 
+|| 19 || 24 || 30 || 24 || 24 || 14 || 20 || 
+|| 20 || 24 || 30 || 24 || 26 || 14 || 20 || 
+|| 21 || 24 || 32 || 24 || 26 || 16 || 20 || 
+|| 22 || 24 || 32 || 26 || 28 || 16 || 20 || 
+|| 23 || 26 || 34 || 26 || 30 || 16 || 20 || 
+|| 24 || 26 || 34 || 26 || 32 || 16 || 20 || 
+|| 25 || 28 || 36 || 28 || 32 || 16 || 20 || 
+|| 26 || 28 || 36 || 30 || 34 || 18 || 20 || 
+|| 27 || 30 || 36 || 30 || 36 || 18 || 20 || 
+|| 28 || 30 || 38 || 30 || 38 || 18 || 20 || 
+|| 29 || 32 || 40 || 30 || 40 || 18 || 20 || 
+|| 30 || 32 || 40 || 30 || 42 || 18 || 20 || 
+^^1: Choose one spellcasting ability^^
+
+++++ Divine
+Monsters with the spellcaster (divine) focus draw magical power from a divine source, typically faith in a god or gods, nature, or a higher purpose.
+
+Spellcaster (divine) monsters have d8 HD, medium BAB progression, strong Will saves, and 2+ Int modifier per HD skill points. Spellcaster (divine) monsters must choose to be Wisdom- or Charismabased casters. You may then choose which of the two abilities is highest for the creature, which may influence spellcasting save DCs and bonus spells if the monster possesses the spellcasting ability. If the monster does not possess the spellcasting ability, Charisma is recommended as the higher ability score. Spellcaster (divine) class skills are Craft (Int), Diplomacy (Cha), Heal (Wis), Knowledge (nature) (Int), Knowledge (planes) (Int), Knowledge (religion) (Int), Linguistics (Int), Perception (Wis), Sense Motive (Wis), and Spellcraft (Int).
+
++++++ Table: Spellcaster (Divine) Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1/2 || 1 || 0 || 1 || 0 || 0 || 2 || 1 || 1 || 3 || 
+|| 1 || 2 || 1 || 1 || 0 || 0 || 3 || 2 || 1-2 || 5 || 
+|| 2 || 3 || 2 || 2 || 1 || 1 || 3 || 4 || 1-2 || 7 || 
+|| 3 || 4 || 3 || 2 || 1 || 1 || 4 || 4 || 1-2 || 9 || 
+|| 4 || 5 || 3 || 3 || 1 || 1 || 4 || 5 || 1-2 || 12 || 
+|| 5 || 6 || 4 || 3 || 2 || 2 || 5 || 6 || 2 || 15 || 
+|| 6 || 7 || 5 || 4 || 2 || 2 || 5 || 6 || 2-3 || 18 || 
+|| 7 || 8 || 6 || 4 || 2 || 2 || 6 || 6 || 2-3 || 22 || 
+|| 8 || 9 || 6 || 5 || 3 || 3 || 6 || 7 || 2-3 || 26 || 
+|| 9 || 11 || 8 || 6 || 3 || 3 || 7 || 8 || 2-3 || 30 || 
+|| 10 || 12 || 9 || 6 || 4 || 4 || 8 || 9 || 3 || 33 || 
+|| 11 || 13 || 9 || 7 || 4 || 4 || 8 || 9 || 3-4 || 37 || 
+|| 12 || 14 || 10 || 7 || 4 || 4 || 9 || 10 || 3-4 || 41 || 
+|| 13 || 16 || 12 || 8 || 5 || 5 || 10 || 11 || 4-5 || 45 || 
+|| 14 || 17 || 12 || 9 || 5 || 5 || 10 || 12 || 4-5 || 48 || 
+|| 15 || 18 || 13 || 9 || 6 || 6 || 11 || 13 || 5 || 52 || 
+|| 16 || 19 || 14 || 10 || 6 || 6 || 11 || 13 || 5-6 || 60 || 
+|| 17 || 21 || 15 || 11 || 7 || 7 || 12 || 14 || 6-7 || 67 || 
+|| 18 || 23 || 17 || 12 || 7 || 7 || 13 || 15 || 6-7 || 75 || 
+|| 19 || 25 || 18 || 13 || 8 || 8 || 14 || 16 || 6-7 || 82 || 
+|| 20 || 27 || 20 || 14 || 9 || 9 || 15 || 18 || 6-7 || 90 || 
+|| 21 || 29 || 21 || 15 || 9 || 9 || 16 || 18 || 6-7 || 98 || 
+|| 22 || 31 || 22 || 16 || 10 || 10 || 17 || 21 || 6-7 || 105 || 
+|| 23 || 33 || 23 || 17 || 11 || 11 || 18 || 22 || 6-7 || 113 || 
+|| 24 || 35 || 24 || 18 || 11 || 11 || 19 || 23 || 6-7 || 124 || 
+|| 25 || 37 || 25 || 19 || 12 || 12 || 20 || 24 || 6-7 || 135 || 
+|| 26 || 39 || 26 || 20 || 13 || 13 || 21 || 25 || 6-7 || 145 || 
+|| 27 || 41 || 27 || 21 || 13 || 13 || 22 || 25 || 6-7 || 155 || 
+|| 28 || 43 || 28 || 22 || 14 || 14 || 23 || 26 || 6-7 || 165 || 
+|| 29 || 45 || 29 || 23 || 15 || 15 || 24 || 27 || 6-7 || 175 || 
+|| 30 || 47 || 30 || 24 || 15 || 15 || 25 || 27 || 6-7 || 185 || 
+
+Divine spellcasters purchase spell-like abilities at 1/2 cost in AP and may take any of the following spellcasting ability options: cleric, druid, inquisitor, oracle, paladin, and ranger.
+
++++++ Table: Spellcaster (Divine) Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||~ INT ||||~ WIS or CHA^^1^^ ||
+|| 1/2 || 10 || 10 || 14 || 10 || 12 || 12 || 
+|| 1 || 10 || 10 || 14 || 10 || 12 || 12 || 
+|| 2 || 12 || 10 || 14 || 10 || 14 || 12 || 
+|| 3 || 14 || 12 || 16 || 10 || 14 || 12 || 
+|| 4 || 18 || 14 || 16 || 10 || 16 || 12 || 
+|| 5 || 18 || 14 || 20 || 12 || 16 || 12 || 
+|| 6 || 20 || 16 || 22 || 12 || 16 || 12 || 
+|| 7 || 20 || 18 || 22 || 12 || 16 || 12 || 
+|| 8 || 22 || 18 || 22 || 12 || 18 || 12 || 
+|| 9 || 24 || 20 || 22 || 12 || 18 || 12 || 
+|| 10 || 24 || 20 || 22 || 14 || 18 || 12 || 
+|| 11 || 24 || 22 || 24 || 14 || 18 || 14 || 
+|| 12 || 24 || 24 || 24 || 14 || 18 || 14 || 
+|| 13 || 24 || 24 || 24 || 14 || 18 || 14 || 
+|| 14 || 24 || 24 || 24 || 14 || 20 || 14 || 
+|| 15 || 24 || 24 || 26 || 16 || 20 || 14 || 
+|| 16 || 24 || 26 || 26 || 16 || 20 || 14 || 
+|| 17 || 24 || 26 || 26 || 16 || 20 || 14 || 
+|| 18 || 24 || 26 || 26 || 16 || 22 || 14 || 
+|| 19 || 24 || 26 || 28 || 16 || 24 || 14 || 
+|| 20 || 24 || 26 || 28 || 16 || 26 || 14 || 
+|| 21 || 24 || 26 || 28 || 18 || 26 || 16 || 
+|| 22 || 24 || 26 || 28 || 18 || 28 || 16 || 
+|| 23 || 24 || 26 || 28 || 18 || 30 || 16 || 
+|| 24 || 24 || 28 || 30 || 18 || 32 || 16 || 
+|| 25 || 24 || 28 || 30 || 18 || 32 || 16 || 
+|| 26 || 24 || 28 || 30 || 18 || 34 || 18 || 
+|| 27 || 24 || 30 || 32 || 20 || 36 || 18 || 
+|| 28 || 24 || 30 || 32 || 20 || 38 || 18 || 
+|| 29 || 24 || 30 || 32 || 20 || 40 || 18 || 
+|| 30 || 24 || 32 || 32 || 20 || 42 || 18 || 
+^^1: Choose one spellcasting ability^^
+
++++ Weak Focus
+Monsters with the weak focus are not adept at combat, and are less powerful in all respects than other monsters of their CR. The weak focus represents monsters that are ordinary or unimpressive examples of the creature type, much in the same way that NPC classes like the warrior are not quite as powerful as PC classes like the fighter. Weak monsters can also be used to represent disposable extras that are less of a threat to PCs. Weak creatures have d6 HD, Slow BAB, no strong saving throws, and 2+ Int modifier per HD skill points.
+
+Weak monsters have no class skills. Weak Monsters represent non-combative examples of a given monster type and are far less capable than the focuses. Experience for Weak Monsters is equal to a creature of their CR -1.
+
+++++ Table: Weak Monster Creation Statistics by CR
+||~ CR ||~ HD ||~ BAB ||~ Feats ||~ Fort ||~ Ref ||~ Will ||~ Natural Armor ||~ Recommended Number of Attacks ||~ Recommended Damage Threshold ||
+|| 1 || 2 || 1 || 1 || 0 || 0 || 0 || 0 || 1-2 || 5 || 
+|| 2 || 3 || 1 || 2 || 1 || 1 || 1 || 2 || 1-2 || 7 || 
+|| 3 || 4 || 2 || 2 || 1 || 1 || 1 || 2 || 1-2 || 9 || 
+|| 4 || 5 || 2 || 3 || 1 || 1 || 1 || 3 || 1-2 || 12 || 
+|| 5 || 7 || 3 || 4 || 2 || 2 || 2 || 4 || 2-3 || 15 || 
+|| 6 || 9 || 4 || 5 || 3 || 3 || 3 || 4 || 2-3 || 18 || 
+|| 7 || 10 || 5 || 5 || 3 || 3 || 3 || 4 || 2-3 || 22 || 
+|| 8 || 12 || 6 || 6 || 4 || 4 || 4 || 5 || 2-3 || 26 || 
+|| 9 || 14 || 7 || 7 || 4 || 4 || 4 || 6 || 3-4 || 30 || 
+|| 10 || 15 || 7 || 8 || 5 || 5 || 5 || 6 || 3-4 || 33 || 
+|| 11 || 16 || 8 || 8 || 5 || 5 || 5 || 7 || 3-4 || 37 || 
+|| 12 || 17 || 8 || 9 || 5 || 5 || 5 || 8 || 3-4 || 41 || 
+|| 13 || 19 || 9 || 10 || 6 || 6 || 6 || 8 || 3-4 || 45 || 
+|| 14 || 20 || 10 || 10 || 6 || 6 || 6 || 9 || 3-4 || 48 || 
+|| 15 || 22 || 11 || 11 || 7 || 7 || 7 || 9 || 4-5 || 52 || 
+|| 16 || 24 || 12 || 12 || 8 || 8 || 8 || 9 || 4-5 || 60 || 
+|| 17 || 26 || 13 || 13 || 8 || 8 || 8 || 10 || 5-6 || 67 || 
+|| 18 || 28 || 14 || 14 || 9 || 9 || 9 || 10 || 5-6 || 75 || 
+|| 19 || 30 || 15 || 15 || 10 || 10 || 10 || 10 || 6-7 || 82 || 
+|| 20 || 34 || 17 || 17 || 11 || 11 || 11 || 12 || 6-7 || 90 || 
+
+++++ Table: Weak Monster Creation Attributes by CR
+||~ CR ||~ STR ||~ DEX ||~ CON ||~ INT ||~ WIS ||~ CHA ||
+|| 1/2 || 10 || 10 || 12 || 10 || 10 || 10 || 
+|| 1 || 10 || 10 || 12 || 10 || 10 || 10 || 
+|| 2 || 14 || 10 || 14 || 10 || 10 || 10 || 
+|| 3 || 14 || 10 || 16 || 10 || 10 || 10 || 
+|| 4 || 18 || 12 || 16 || 10 || 10 || 10 || 
+|| 5 || 18 || 12 || 16 || 10 || 10 || 10 || 
+|| 6 || 18 || 12 || 18 || 10 || 10 || 10 || 
+|| 7 || 20 || 12 || 18 || 10 || 10 || 10 || 
+|| 8 || 20 || 14 || 18 || 10 || 10 || 10 || 
+|| 9 || 20 || 14 || 18 || 10 || 10 || 10 || 
+|| 10 || 22 || 14 || 18 || 10 || 10 || 10 || 
+|| 11 || 22 || 14 || 20 || 12 || 12 || 12 || 
+|| 12 || 24 || 16 || 20 || 12 || 12 || 12 || 
+|| 13 || 24 || 16 || 20 || 12 || 12 || 12 || 
+|| 14 || 24 || 16 || 20 || 12 || 12 || 12 || 
+|| 15 || 24 || 16 || 20 || 12 || 12 || 12 || 
+|| 16 || 24 || 18 || 22 || 12 || 12 || 12 || 
+|| 17 || 24 || 18 || 22 || 12 || 12 || 12 || 
+|| 18 || 24 || 18 || 22 || 12 || 12 || 12 || 
+|| 19 || 24 || 18 || 22 || 12 || 12 || 12 || 
+|| 20 || 24 || 20 || 22 || 12 || 12 || 12 || 
+
+++ Step 3: Creature Size
+A creature’s size modifies its base statistics and CR. When a creature increases in size, its CR increases, which improves the number of ability points the creature gains during Step 4. When a creature decreases in size, its CR decreases, but it does not lose any of the ability points for a creature of its CR before size modification. The creature’s recommended damage threshold is adjusted to be suitable for its final CR, after adjustments.
+
+A creature’s size grants bonuses or penalties to a creature’s attack, armor class (AC), combat maneuver bonus (CMB), and combat maneuver defense (CMD). Creatures larger than Medium gain penalties to attack, AC, and certain skill checks, but bonuses to CMB and CMD. Creatures smaller than Medium gain bonuses to attack, AC, and certain skill checks, but penalties to CMB and CMD.
+
+Please note: Increases to a creature’s Strength ability score due to increases in size is reduced from the rules presented in the Bestiary in order to more appropriately balance increases in attack/damage with increases in CR. Also, these rules for monster creation assume that while there are limitations on the maximum or minimum CR of a creature of a given size, there are no set minimum or maximums on a creature’s base statistics by size.
+
+++++ Table: Size Changes to Base Stats
+||~ Size ||~ Natural Armor ||~ Size Bonus/Penalty to Attack and AC ||~ Recommended Attack Decrease ||~ Base CR Increase/Decrease ||~ Minimum Final CR ||~ Maximum Final CR ||
+|| Fine || –6 || +8 || — || –2 || — || 2 || 
+|| Diminutive || –4 || +4 || — || –1 || — || 4 || 
+|| Tiny || –2 || +2 || — || –1 || — || 6 || 
+|| Small || +0 || +1 || — || +0 || — || — || 
+|| Large || +3 || –1 || — || +1 || 2 || — || 
+|| Huge || +5 || –2 || –1 || +2 || 4 || — || 
+|| Gargantuan || +9 || –4 || –1 || +3 || 6 || — || 
+|| Colossal || +14 || –8 || –2 || +4 || 8 || — || 
+^^Decreasing a monster’s size does not reduce its AP per CR or maximum AP per CR. Increasing a creature’s size grants it additional AP per CR and increases its maximum AP per CR.^^
+
+++++ Table: Size Changes to Base Attributes
+||~ Size ||~ STR^^1^^ ||~ DEX ||~ CON || 
+|| Fine || –8 || +8 || –8 || 
+|| Diminutive || –6 || +6 || –6 || 
+|| Tiny || –4 || +4 || –4 || 
+|| Small || –2 || +2 || –2 || 
+|| Large || +4 || –2 || +4 || 
+|| Huge || +8 || –4 || +8 || 
+|| Gargantuan || +16 || –4 || +10 || 
+|| Colossal || +24 || –4 || +12 || 
+^^1: The recommended number of attacks decreases as a monster’s Strength increases. The recommended damage threshold is altered to what is appropriate for a monster with the focus of the increased or decreased CR.^^
+
+++ Step 4: Select Creature Type and Subtypes
+A monster’s type determines base abilities and what unique creature abilities it has access to. Select a creature type first, and then select any subtypes. A monster may only possess one creature type, but may possess multiple subtypes. Ability points spent during this step count against the total APs available to the creature in Step 6. Some creature types and subtypes grant an impressive suite of abilities. It is possible that some creature types or subtypes cannot be purchased if the creature’s CR is too low and there are insufficient ability points available. However, the total ability point costs of the creature type or subtypes are not limited by the maximum APs that can be spent at a given CR. So, a CR 1 creature could be an outsider with the angel subtype, but only if they have the skilled or spellcaster focus.
+
+Some creature types and subtypes grant a suite of abilities. Note that abilities gained by creature type and subtype are purchased with a discount. Some creature types (animals, constructs, oozes, etc.) have lower or non-existent ability scores. Make any necessary alterations to the monster’s ability scores at this time. Unless otherwise noted, all creature types eat, breathe, sleep, and are proficient in any armor, shields, or weapons they use.
+
+++ Step 5: Determine Monster’s Base Statistics
+After the monster’s size, final CR, and type have been determined, calculate the monster’s base statistics. This includes: hit points, armor class, and saves. Skills, feats, initiative, combat maneuver bonus, and combat maneuver defense can also optionally be determined at this time, but these may later change due to ability and weakness selections.
+
+++ Step 6: Choose Monster Abilities
+Once a monster’s focus, size, base statistics, and type are determined, you can begin to purchase universal and creature type specific abilities. Many abilities include enhancements and flaws that allow you to customize the ability with increases or decreases to cost. The minimum cost for any ability (regardless of flaws) is 1 AP.
+
+The monster’s CR (modified by size as described above) and focus determines how many ability points are available to spend. Monsters with a combat or weak focus have less ability points to spend than a monster with the skilled or spellcasting focus. A CR ½ monster gains ability points as a CR 1 monster.
+
+A monster’s CR also determines the maximum AP that can be spent on any single ability. If a monster purchases an ability multiple times (for example, two different breath weapons), these purchases are calculated independently of each other, and are not additive towards the maximum AP per single ability. A monster does not need to spend all ability points during creation, but may not spend more than the APs it has available.
+
+If an ability you wish to purchase is too powerful for the CR you have selected, you can consider increasing the monster’s CR or adding flaws to the ability to reduce the cost. If you do not have sufficient ability points to purchase all the abilities you would like for your creature, consider increasing the creature’s CR or taking weaknesses to gain bonus ability points. Universal abilities are available to any monster, regardless of creature type. Creature type specific abilities are generally recommended for monsters that possess a certain creature type or subtype.
+
+After you have purchased all abilities and weaknesses, recalculate any necessary base statistics and finalize the creature’s skills, feats, initiative, CMB, CMD, and other base statistics, if you have not done so already.
+
+++++ Table: Ability Points (AP) and Limits by CR
+||~ Monster ||~ Combat or Weak Focus ||~ Skilled or Spellcasting Focus ||~ Maximum AP Spent per Ability ||
+|| 1 || 5 || 8 || 3 || 
+|| 2 || 8 || 10 || 4 || 
+|| 3 || 10 || 15 || 5 || 
+|| 4 || 12 || 20 || 5 || 
+|| 5 || 15 || 30 || 6 || 
+|| 6 || 15 || 35 || 6 || 
+|| 7 || 15 || 40 || 7 || 
+|| 8 || 15 || 40 || 7 || 
+|| 9 || 20 || 50 || 8 || 
+|| 10 || 20 || 50 || 8 || 
+|| 11 || 20 || 50 || 9 || 
+|| 12 || 25 || 65 || 9 || 
+|| 13 || 35 || 80 || 10 || 
+|| 14 || 35 || 90 || 10 || 
+|| 15 || 35 || 90 || 11 || 
+|| 16 || 35 || 100 || 11 || 
+|| 17 || 40 || 105 || 12 || 
+|| 18 || 45 || 110 || 13 || 
+|| 19 || 45 || 115 || 13 || 
+|| 20 || 50 || 120 || 14 || 
+|| 21 || 55 || 125 || 14 || 
+|| 22 || 60 || 130 || 15 || 
+|| 23 || 65 || 135 || 15 || 
+|| 24 || 70 || 140 || 16 || 
+|| 25 || 75 || 145 || 16 || 
+|| 26 || 80 || 150 || 17 || 
+|| 27 || 85 || 155 || 17 || 
+|| 28 || 90 || 160 || 18 || 
+|| 29 || 95 || 165 || 18 || 
+|| 30 || 100 || 170 || 19 || 
+|| 31 || 105 || 175 || 19 || 
+|| 32 || 110 || 180 || 20 || 
+|| 33 || 115 || 185 || 20 || 
+|| 34 || 120 || 190 || 20 || 
+
+++ Step 7: Calculate Monster Attack and Damage
+A monster’s damage output varies widely depending on the nature of the attacks, the monster’s size, the number of attacks, feats, and abilities. Under each focus per CR are a recommended number of attacks that a monster of the given CR and focus could possess, as well as an upper limit on the amount of damage that the monster should deal during a full attack action.
+
+The recommended number of attacks is a suggestion based off the creature’s Strength and damage averages for a monster of the given size. These values should be considered suggestions to help guide instead of hard rules. It is important to note (especially for the spellcaster focus) that the monster may possess spells or abilities that exceed the maximum damage threshold for attack damage.
+
+Calculate what average damage your monster is expected to deal during a full attack action. Keep in mind that some feats and abilities may affect the effective damage the monster is expected to deal in a round (for example, Constitution damage or the Power Attack feat). You should take these abilities into account when determining the monster’s expected average damage output per round. If it is significantly above the recommended damage threshold for a monster of its focus and CR, it is suggested that you modify its attacks, number of attacks, or other abilities so that the average value is closer to the threshold.
+
+++ Step 8: Experience and Treasure
+A monster should have an amount of treasure appropriate to its CR. See Table: XP and GP Values by CR for a list of treasure totals based on CR. For some monsters, their treasure consists of loot from their recent meals strewn across their lairs, while for others it consists of a greed-fueled hoard or even gear it uses in combat. It should be noted in the monster’s entry if they commonly possess more, or less, treasure than normal for a monster of their CR (none, incidental, standard, double, or triple). Adding magical gear to a monster does not cost ability points, but should be factored into the monster’s treasure. Be sure to account for any weapons or armor that the monster uses in combat.
+
+++++ Table: XP and GP Values by CR
+||~ CR ||~ XP ||~ Slow GP ||~ Medium GP ||~ Fast GP ||
+|| 1/8 || 50 XP || 20 gp || 35 gp || 50 gp || 
+|| 1/6 || 65 XP || 30 gp || 45 gp || 65 gp || 
+|| 1/4 || 100 XP || 40 gp || 65 gp || 100 gp || 
+|| 1/3 || 135 XP || 55 gp || 85 gp || 135 gp || 
+|| 1/2 || 200 XP || 85 gp || 130 gp || 200 gp || 
+|| 1 || 400 XP || 170 gp || 260 gp || 400 gp || 
+|| 2 || 600 XP || 350 gp || 550 gp || 800 gp || 
+|| 3 || 800 XP || 550 gp || 800 gp || 1,200 gp || 
+|| 4 || 1,200 XP || 750 gp || 1,150 gp || 1,700 gp || 
+|| 5 || 1,600 XP || 1,000 gp || 1,550 gp || 2,300 gp || 
+|| 6 || 2,400 XP || 1,350 gp || 2,000 gp || 3,000 gp || 
+|| 7 || 3,200 XP || 1,750 gp || 2,600 gp || 3,900 gp || 
+|| 8 || 4,800 XP || 2,200 gp || 3,350 gp || 5,000 gp || 
+|| 9 || 6,400 XP || 2,850 gp || 4,250 gp || 6,400 gp || 
+|| 10 || 9,600 XP || 3,650 gp || 5,450 gp || 8,200 gp || 
+|| 11 || 12,800 XP || 4,650 gp || 7,000 gp || 10,500 gp || 
+|| 12 || 19,200 XP || 6,000 gp || 9,000 gp || 13,500 gp || 
+|| 13 || 25,600 XP || 7,750 gp || 11,600 gp || 17,500 gp || 
+|| 14 || 38,400 XP || 10,000 gp || 15,000 gp || 22,000 gp || 
+|| 15 || 51,200 XP || 13,000 gp || 19,500 gp || 29,000 gp || 
+|| 16 || 76,800 XP || 16,500 gp || 25,000 gp || 38,000 gp || 
+|| 17 || 102,400 XP || 22,000 gp || 32,000 gp || 48,000 gp || 
+|| 18 || 153,600 XP || 28,000 gp || 41,000 gp || 62,000 gp || 
+|| 19 || 204,800 XP || 35,000 gp || 53,000 gp || 79,000 gp || 
+|| 20 || 307,200 XP || 44,000 gp || 67,000 gp || 100,000 gp || 
+|| 21 || 409,600 XP || 56,000 gp || 84,000 gp || 126,000 gp || 
+|| 22 || 615,000 XP || 70,000 gp || 105,000 gp || 158,000 gp || 
+|| 23 || 820,000 XP || 88,000 gp || 132,000 gp || 198,000 gp || 
+|| 24 || 1,230,000 XP || 110,000 gp || 165,000 gp || 248,000 gp || 
+|| 25 || 1,640,000 XP || 138,000 gp || 208,000 gp || 312,000 gp || 
+
+++ Step 9: Details
+Now that you have all the monster’s statistics sorted out, it’s time to fill in the details — such as name, alignment, space, environment, and ecology. Additionally, the creature gains a number of appropriate languages equal to 1 + its Intelligence modifier. Half of the monster’s ability scores should be made odd and half even, with a preference towards even in the case of creatures with an odd number of ability scores. For example, an undead with no Constitution score would have three even ability scores and two odd ability scores. An incorporeal undead with no Strength or Constitution score would have two even ability scores and two odd ability scores.
+
+----
+
++ Talented Monster Abilities
+
+++ Creature Type
+A monster’s creature type determines what base abilities it gains, what subtypes are available, and what unique abilities it may purchase. Note that ability points spent towards determining creature type are not subject to the normal limitations on maximum AP per ability (for example, a CR 1 monster could be a construct even though it could not normally spend 4 AP on a single ability).
+
+Some of the abilities a monster gains do not conform to the normal ability point costs if purchased separately. Likewise, there are some creature types that accept flaws that make them somewhat inferior to other similar creature types (such as animals versus magical beasts). A monster may spend additional APs to improve the base abilities of its creature type using enhancements.
+
+A creature may not truly have more than one type, but it may count as more than one type for the purposes of spells and abilities for no additional cost. The creature does not count as a creature of both types for the purposes of purchasing unique creature type abilities, but is likely to have abilities from each creature type (see unique creature abilities for details). Any creature type traits and abilities must then be purchased separately.
+
+----
+
++++ Spheres Options
+**Source: Expanded Spheres: Baron's Lost Apocrypha**
+
+++++ Implement (Su, 2 AP)
+**Prerequisites:** Spherecasting
+
+**Benefit:** The creature is in possession of a special implement which only functions for them. This implement is a +1 implement in a sphere of the creature’s choice.
+
+**Enhancement:** The enhancement bonus of the implement is increased by +1 for each additional +1 AP spent (to a maximum enhancement bonus of +5). Alternatively, the implement may have bonus equivalent weapon enhancements.
+
+++++ Martial Tradition (Ex, 2 AP)
+**Prerequisites:** none
+
+**Benefit:** The creature gains a martial tradition. The Martial Tradition ability may not be taken multiple times.
+
+++++ Spherecasting (Sp, 4 AP)
+**Prerequisites:** none
+
+**Benefit:** The creature gains a casting tradition and a caster level based on its Hit Dice and Focus. Creatures with the combat or weak focus have a caster level equal to ½ their Hit Dice, creatures with the skilled or spellcaster (divine) focus have a caster level equal to ¾ their Hit Dice, creatures with the spellcaster (arcane) focus have a caster level equal to their Hit Dice. The Spherecasting ability may not be taken multiple times
+
+++++ Talent (Ex, 1 AP)
+**Prerequisites:** none
+
+**Benefit:** The creature gains a combat talent, magic talent, or skill talent which they meet the prerequisites for
+
+++++ Trade Tradition (Ex, 2 AP)
+**Prerequisites:** none
+
+**Benefit:** The creature gains a trade tradition, their trade rank dependent on their Focus. Creatures with the skilled focus have an adroit trade rank, while all other creatures have a competent trade rank. The Trade Tradition ability may not be taken multiple times.
+
+++++ Signature Sphere (Su, 4 AP)
+**Prerequisites:** Spherecasting
+
+**Benefit:** Choose a single magic sphere. Your caster level with that sphere is equal to your Hit Dice regardless of your focus. Each time you select this ability, select a different magic sphere.
+
+----
+
++++ Aberration (0 AP)
+An aberration has a bizarre anatomy, strange abilities, an alien mindset, or any combination of the three. Aberrations gain darkvision 60 feet, and access to unique aberration abilities.
+
++++ Animal (0 AP)
+An animal is a living, nonhuman creature, usually a vertebrate with no magical abilities and no innate capacity for language or culture. Animals usually have additional information on how they can serve as companions. An animal has the following features, and access to unique animal abilities.
+* Low-light vision.
+* An animal has a maximum Intelligence score of 2. The animal does not receive any bonus points for this reduction in Intelligence.
+
++++ Construct (4 AP)
+A construct is an animated object or artificially created creature. A construct has the following features, and access to unique construct abilities.
+* No Constitution score. Any DCs or other statistics that rely on a Constitution score treat a construct as having a score of 10 (no bonus or penalty).
+* Most constructs are mindless (Intelligence score of —, Wisdom 11, and Charisma 1), but capable of robotically obeying the commands of their creator. A construct that possesses an Intelligence score (and other normal ability scores for its CR) does not automatically lose their natural immunity to mind-affecting effects, but costs an additional +4 AP (8 AP total).
+* Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).
+* Darkvision 60 feet and low-light vision.
+* Immunity to bleed, disease, death effects, necromancy effects, paralysis, poison, sleep effects, and stunning.
+* Cannot heal damage on its own, but can be repaired using the Craft Construct feat. Constructs can be healed through spells such as make whole. A construct with the fast healing special quality still benefits from that quality.
+* Not subject to ability damage, ability drain, fatigue, exhaustion, energy drain, or nonlethal damage.
+* Immunity to any effect that requires a Fortitude save (unless the effect also works on objects, or is harmless).
+* Not at risk of death from massive damage. Immediately destroyed when reduced to 0 hit points or less.
+* A construct cannot be raised or resurrected.
+* Constructs do not breathe, eat, or sleep.
+* A construct is hard to destroy and gains bonus hit points based on its final CR and size, as shown on the following tables. Constructs of Tiny or smaller size do not gain bonus hit points, and constructs with a CR of 2 or less do not gain bonus hit points based on size. Note that a construct gaining bonus hit points per CR is an alteration from the base monster creation rules detailed in the Bestiary, and purposed with bringing a construct creature’s total HPs more in line with equivalent creatures of the same CR. Constructs of CR 20+ receive bonus hit points for a CR 20 construct.
+
+||~ Construct Size ||~ Bonus Hit Points || 
+|| Fine || — || 
+|| Diminutive || — || 
+|| Tiny || — || 
+|| Small || 10 || 
+|| Medium || 20 || 
+|| Large || 30 || 
+|| Huge || 40 || 
+|| Gargantuan || 60 || 
+|| Colossal || 80 || 
+
+||~ Construct CR ||~ Bonus Hit Points || 
+|| ½ || 2 || 
+|| 1 || 4 || 
+|| 2 || 8 || 
+|| 3 || 10 || 
+|| 4 || 20 || 
+|| 5 || 25 || 
+|| 6 || 35 || 
+|| 7 || 40 || 
+|| 8 || 50 || 
+|| 9 || 60 || 
+|| 10 || 65 || 
+|| 11 || 70 || 
+|| 12 || 80 || 
+|| 13 || 100 || 
+|| 14 || 110 || 
+|| 15 || 125 || 
+|| 16 || 135 || 
+|| 17 || 150 || 
+|| 18 || 185 || 
+|| 19 || 200 || 
+|| 20 or higher || 230 || 
+
++++ Dragon (1 AP)
+A dragon is a reptile-like creature, usually winged, with magical or unusual abilities. A dragon has the following features, and access to unique dragon abilities.
+* Darkvision 60 feet and low-light vision.
+* Immunity to magic sleep effects and paralysis effects.
+
++++ Fey (0 AP)
+A fey is a creature with supernatural abilities and connections to nature or to some other force or place. Fey gain low-light vision, and access to unique fey abilities.
+
++++ Humanoid (0 AP)
+A humanoid usually has two arms, two legs, and one head, or a human-like torso, arms, and a head. Many humanoids have few or no supernatural or extraordinary abilities, but most can speak and usually have well-developed societies. They are usually Small or Medium (with the exception of giants). Every humanoid creature also has a specific subtype to match its race, such as human, giant, goblinoid, reptilian, or tengu. Humanoids with 1 Hit Die exchange the features of their humanoid Hit Die for the class features of a PC or NPC class. Humanoids gain access to unique humanoid abilities.
+
++++ Magical Beast (0 AP)
+Magical beasts are similar to animals but can have Intelligence scores higher than 2 (in which case the magical beast knows at least one language, but can’t necessarily speak). Magical beasts usually have supernatural or extraordinary abilities, but are sometimes merely bizarre in appearance or habits. A magical beast has the following features, and access to unique animal or magical beast abilities.
+* Darkvision 60 feet and low-light vision.
+
++++ Monstrous Humanoid (0 AP)
+Monstrous humanoids are similar to humanoids, but with monstrous or animalistic features. Monstrous humanoids gain darkvision 60 feet, and access to some unique humanoid and monstrous humanoid abilities.
+
++++ Ooze (2 AP)
+An ooze is an amorphous or mutable creature, usually mindless. An ooze has the following features, and access to unique ooze abilities.
+* No Intelligence score, Charisma and Wisdom 1, and immunity to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects). You may give an ooze an Intelligence score (and all appropriate mental ability scores for CR and focus) at no additional cost, but it then loses immunity to mind-affecting effects.
+* Many oozes possess a Dexterity score of 1, but their Dexterity is not automatically reduced. You may reduce the ooze’s Dexterity score by taking the ability score reduction weakness (gaining 1 AP for every 4 points of Dexterity lost).
+* An ooze’s base natural armor bonus is reduced to 0. An ooze can gain natural armor appropriate for its focus, CR, and size for an additional +1 AP.
+* Blind (but gain blindsight 30 feet), with immunity to gaze attacks, visual effects, illusions, and other attack forms that rely on sight. An ooze can gain sight as normal for no additional cost, but loses blindsight.
+* Immunity to poison, sleep effects, paralysis, polymorph, and stunning.
+* Not subject to critical hits or flanking. Does not take additional damage from precision-based attacks, such as sneak attack.
+* Oozes do not sleep.
+
++++ Outsider (0 AP)
+An outsider is at least partially composed of the essence (but not necessarily the material) of some plane other than the Material Plane. Some creatures start out as some other type and become outsiders when they attain a higher (or lower) state of spiritual existence. An outsider has the following features, and access to unique outsider abilities.
+* Darkvision 60 feet
+* Spells that restore souls to their bodies, such as raise dead, reincarnate, and resurrection don’t work on an outsider. It takes a different magical effect, such as limited wish, wish, miracle, or true resurrection to restore it to life. An outsider with the native subtype can be raised, reincarnated, or resurrected just as other living creatures can be.
+* Outsiders breathe, but do not need to eat or sleep (although they can do so if they wish).
+
++++ Plant (2 AP)
+This type comprises vegetable creatures. Note that regular plants, such as one finds growing in gardens and fields, lack Wisdom and Charisma scores and are not creatures, but objects, even though they are alive. A plant has the following features, and access to unique plant abilities.
+* Low-light vision
+* Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).
+* Immunity to paralysis, poison, polymorph, sleep effects, and stunning.
+* Plants do not sleep.
+
++++ Undead (5 AP)
+Undead are once-living creatures animated by spiritual or supernatural forces. An undead has the following features, and access to unique undead abilities.
+* No Constitution score. Undead use their Charisma score in place of their Constitution score when calculating hit points, Fortitude saves, and any special ability that relies on Constitution (such as when calculating a breath weapon’s save DC). When creating an undead, you may use the monster’s final Charisma score or final Constitution score (based on CR, focus, and size) as the monster’s Charisma, whichever you prefer.
+* Darkvision 60 feet.
+* Immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms).
+* Immunity to bleed, death effects, disease, paralysis, poison, sleep effects, and stunning.
+* Not subject to nonlethal damage, ability drain, or energy drain. Immune to damage to its physical ability scores (Constitution, Dexterity, and Strength), as well as to exhaustion and fatigue effects.
+* Cannot heal damage on its own if it has no Intelligence score, although it can be healed. Negative energy (such as an inflict spell) can heal undead creatures. The fast healing special quality works regardless of the creature’s Intelligence score.
+* Immunity to any effect that requires a Fortitude save (unless the effect also works on objects or is harmless).
+* Not at risk of death from massive damage, but is immediately destroyed when reduced to 0 hit points.
+* Undead do not breathe, eat, or sleep.
+
++++ Vermin (0 AP)
+This type includes insects, arachnids, other arthropods, worms, and similar invertebrates. Vermin have the following features, and access to unique vermin abilities.
+* **Mindless:** No Intelligence score, Charisma 1, and immunity to all mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms). You may give vermin an Intelligence score (and all appropriate mental ability scores for CR and focus) at no additional cost, but it then loses immunity to mind-affecting effects. A vermin-like creature with an Intelligence score may be more appropriate as an animal or magical beast, depending on its other abilities.
+* Darkvision 60 feet.
+
+++ Creature Subtypes
+A monster’s subtype(s) also determine what base abilities it gains and has some influence on unique abilities it may later purchase. Note that ability points spent towards determining a monster’s subtype(s) are not subject to the normal limitations on maximum AP per ability (for example, a CR 1 monster could be an outsider with the devil subtype even though it could not normally spend 5 AP on a single ability).
+
+Some of the abilities a monster gains do not conform to the normal ability point costs if purchased separately. A monster may spend additional APs to improve the base abilities of its subtype with enhancements at the normal cost, and some subtypes provide bonus AP for the purchasing of specific abilities. A monster may purchase any number of appropriate subtypes.
+
++++ Air Subtype (1 AP)
+**Prerequisites:** none; This subtype is usually used for outsiders with a connection to the Elemental Plane of Air. **Benefit:** Creatures with the air subtype gain a fly speed equal to their base speed and perfect maneuverability. Air creatures treat Fly as a class skill.
+
++++ Angel Subtype (8 AP)
+**Prerequisite:** outsider (good); Angels are a race of celestials, or good outsiders, native to the good-aligned outer planes. **Benefit:**
+* Darkvision 60 feet and low-light vision.
+* Immunity to acid, cold, and petrification.
+* Resistance to electricity 10 and fire 10.
+* +4 racial bonus on saves against poison.
+* **Protective Aura (Su)** Against attacks made or effects created by evil creatures, this ability provides a +4 deflection bonus to AC and a +4 resistance bonus on saving throws to anyone within 20 feet of the angel. Otherwise, it functions as a magic circle against evil effect and a lesser globe of invulnerability, both with a radius of 20 feet (caster level equals angel’s HD).
+* **Truespeech (Su)** All angels can speak with any creature that has a language, as though using a tongues spell (caster level equal to angel’s Hit Dice). This ability is always active.
+
++++ Aquatic Subtype (1 AP)
+**Prerequisite** none; **Benefit:** An aquatic creature gains a swim speed equal to its base speed and can move in water without making Swim skill checks. An aquatic creature can breathe water. It cannot breathe air unless it has the amphibious special quality. Aquatic creatures always treat Swim as a class skill.
+
++++ Archon Subtype (5 AP)
+Prerequisite: outsider (good, lawful); Archons are a race of celestials, or good outsiders, native to lawful goodaligned outer planes. **Benefit:**
+* Darkvision 60 feet and low-light vision.
+* **Aura of Menace (Su)** A righteous aura surrounds archons that fight or get angry. Any hostile creature within a 20-foot radius of an archon must succeed on a Will save (DC 12 + ½ the archon’s HD + archon’s Cha modifier) to resist its effects. Those who fail take a –2 penalty on attacks, AC, and saves for 24 hours or until they successfully hit the archon that generated the aura. A creature that has resisted or broken the effect cannot be affected again by the same archon’s aura for 24 hours.
+* Immunity to electricity and petrification.
+* +4 racial bonus on saves against poison.
+* **Teleport (Sp)** Archons can use greater teleport at will, as the spell (caster level 14th), except that the creature can transport only itself and up to 50 pounds of carried objects.
+* **Truespeech (Su)** All archons can speak with any creature that has a language, as though using a tongues spell (caster level 14th). This ability is always active.
+
++++ Augmented Subtype (0 AP)
+**Prerequisite:** none; A creature receives this subtype when something (usually a template) changes its original type. Some creatures (those with an inherited template) are born with this subtype; others acquire it when they take on an acquired template. The augmented subtype is always paired with the creature’s original type. **Benefit:** none
+
++++ Azata Subtype (4 AP)
+**Prerequisite:** outsider (chaotic, good); Azatas are a race of celestials, or good outsiders, native to chaotic good-aligned outer planes. **Benefit:**
+* Darkvision 60 feet and low-light vision.
+* Immunity to electricity and petrification.
+* Resistance to cold 10 and fire 10.
+* **Truespeech (Su)** All azatas can speak with any creature that has a language, as though using a tongues spell (caster level 14th). This ability is always active.
+
++++ Chaotic Subtype (0 AP)
+**Prerequisite:** none; This subtype is usually applied to outsiders native to the chaotically aligned outer planes. Most creatures that have this subtype also have chaotic alignments; however, if their alignments change they still retain the subtype. **Benefit:** Any effect that depends on alignment affects a creature with this subtype as if the creature had a chaotic alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the chaotic subtype overcomes damage reduction as if its natural weapons and any weapons it wields are chaotically aligned.
+
++++ Cold Subtype (0 AP)
+**Prerequisite:** none; A creature with the cold subtype has immunity to cold and vulnerability to fire.
+
++++ Daemon Subtype (5 AP)
+**Prerequisite:** outsider (evil); Daemons are neutral evil outsiders that eat souls and thrive on disaster and ruin. **Benefit:**
+* Immunity to acid, death effects, disease, and poison.
+* Resistance to cold 10, electricity 10, and fire 10.
+* Telepathy 100 feet.
+* Except where otherwise noted, daemons speak Abyssal, Draconic, and Infernal.
+
++++ Dark Folk Subtype (0 AP)
+**Prerequisite:** humanoid; Dark folk are reclusive subterranean humanoids with an aversion to light. **Benefit:** none.
+
++++ Demon Subtype (5 AP)
+**Prerequisite:** outsider (chaotic, evil); Demons are chaotic evil outsiders that call the Abyss their home. **Benefit:**
+* Immunity to electricity and poison.
+* Resistance to acid 10, cold 10, and fire 10.
+* Telepathy 100 feet.
+* Except where otherwise noted, demons speak Abyssal, Celestial, and Draconic.
+
++++ Derro Subtype (0 AP)
+**Prerequisite:** humanoid or fey; This subtype is applied to derro and creatures related to derro. **Benefit:** Creatures with the derro subtype gain the following abilities:
+* Darkvision 60 ft.
+* **Madness (Ex)** See humanoid abilities.
+* **Vulnerability to Sunlight (Ex)** A derro takes 1 point of Con damage after every hour it is exposed to sunlight.
+
++++ Devil Subtype (5 AP)
+**Prerequisite:** outsider (evil, lawful); Devils are lawful evil outsiders that hail from the plane of Hell. **Benefit:**
+* Immunity to fire and poison.
+* Resistance to acid 10 and cold 10.
+* **See in Darkness (Su)** Devils can see perfectly in darkness of any kind, even that created by a deeper darkness spell.
+* Telepathy 100 feet.
+* Except when otherwise noted, devils speak Celestial, Draconic, and Infernal.
+
++++ Dwarf Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to dwarves and creatures related to dwarves. Benefit: Creatures with the dwarf subtype have darkvision 60 feet.
+
++++ Earth Subtype (0 AP)
+**Prerequisite:** none; This subtype is usually used for creatures with a connection to the Elemental Plane of Earth.
+
++++ Elemental Subtype (3 AP)
+**Prerequisite:** outsider (air, earth, fire, or water); An elemental is a being composed entirely from one of the four classical elements: air, earth, fire, or water. Benefit:
+* Immunity to bleed, paralysis, poison, sleep effects, and stunning.
+* Not subject to critical hits or flanking. Does not take additional damage from precision-based attacks, such as sneak attack.
+* Proficient with natural weapons only, unless generally humanoid in form, in which case proficient with all simple weapons and any weapons mentioned in its entry.
+* Elementals do not breathe, eat, or sleep.
+
++++ Elf Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to elves and creatures related to elves. Creatures with the elf subtype have low-light vision.
+
++++ Evil Subtype (0 AP)
+**Prerequisite:** none; This subtype is usually applied to outsiders native to the evil-aligned outer planes. Evil outsiders are also called fiends. Most creatures that have this subtype also have evil alignments; however, if their alignments change, they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature has an evil alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the evil subtype overcomes damage reduction as if its natural weapons and any weapons it wields are evil-aligned.
+
++++ Extraplanar Subtype (0 AP)
+**Prerequisite:** none; This subtype is applied to any creature when it is on a plane other than its native plane. A creature that travels the planes can gain or lose this subtype as it goes from plane to plane. Monster entries assume that encounters with creatures take place on the Material Plane, and every creature whose native plane is not the Material Plane has the extraplanar subtype (but would not have it when on its home plane). Creatures not labeled as extraplanar are natives of the Material Plane, and they gain the extraplanar subtype if they leave the Material Plane. No creature has the extraplanar subtype when it is on a transitive plane, such as the Astral Plane, the Ethereal Plane, or the Plane of Shadow.
+
++++ Fire Subtype (0 AP)
+**Prerequisite:** none; **Benefit:** A creature with the fire subtype has immunity to fire and vulnerability to cold.
+
++++ Giant Subtype (0 AP)
+**Prerequisite:** humanoid, Large size or larger; A giant is a humanoid creature of great strength and size. Giants have low-light vision, and treat Intimidate and Perception as class skills.
+
++++ Gnome Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to gnomes and creatures related to gnomes. Creatures with the gnome subtype have low-light vision.
+
++++ Goblinoid Subtype (0 AP)
+**Prerequisite:** humanoid; Goblinoids are stealthy humanoids who live by hunting and raiding and who all speak Goblin. Goblinoids treat Stealth as a class skill.
+
++++ Good Subtype (0 AP)
+**Prerequisite:** none; This subtype is usually applied to outsiders native to the good-aligned outer planes. Most creatures that have this subtype also have good alignments; however, if their alignments change, they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature has a good alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the good subtype overcomes damage reduction as if its natural weapons and any weapons it wields are good-aligned.
+
++++ Halfling Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to halflings and creatures related to halflings.
+
++++ Human Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to humans and creatures related to humans.
+
++++ Hydra Subtype (EX, 5 AP)
+**Prerequisites:** magical beast; A hydra can be killed by severing all its heads or slaying its body. Any attack that is not an attempt to sever a head affects the body, including area attacks or attacks that cause piercing or bludgeoning damage. To sever a head, an opponent must make a sunder attempt with a slashing weapon targeting a head. A head is considered a separate weapon with hardness 0 and hit points equal to the hydra’s HD. To sever a head, an opponent must inflict enough damage to reduce the head’s hit points to 0 or less. Severing a head deals damage to the hydra’s body equal to the hydra’s current HD. A hydra can’t attack with a severed head, but takes no other penalties.
+* **Regenerate Head (Ex):** When a hydra’s head is destroyed, two heads regrow in 1d4 rounds. A hydra cannot have more than twice its original number of heads at any one time. To prevent new heads from growing, at least 5 points of acid or fire damage must be dealt to the stump (a touch attack to hit) before they appear. Acid or fire damage from area attacks can affect stumps and the body simultaneously. A hydra doesn’t die from losing its heads until all are cut off and the stumps seared by acid or fire.
+* **Fast Healing (Ex):** Hydras possess the fast healing ability with a number of hit points healed each round equal to the number of heads the hydra possesses (minimum 5).
+
++++ Incorporeal Subtype (5 AP)
+**Prerequisite:** none; An incorporeal creature has no physical body. An incorporeal creature is immune to critical hits and precision-based damage (such as sneak attack damage) unless the attacks are made using a weapon with the ghost touch special weapon quality. The creature gains the incorporeal special ability.
+
++++ Kyton Subtype (3 AP)
+**Prerequisite:** outsider (evil, lawful); Kytons are a race of lawful evil outsiders native to the Plane of Shadow who feed on fear and pain. Kytons possess the following traits (unless otherwise noted in a creature’s entry).
+* **Darkvision** 60 feet.
+* Immunity to cold.
+* **Unnerving Gaze (Su)** All kytons have a gaze attack that manipulates the perceptions of those who look upon them. This acts as the gaze attack special ability. The exact effects caused by a particular kyton’s unnerving gaze depend on the type of kyton, and so they receive a bonus 1 AP to spend on the gaze attack.
+
++++ Lawful Subtype (0 AP)
+**Prerequisite:** none; This subtype is usually applied to outsiders native to the lawfully aligned outer planes. Most creatures with this subtype also have lawful alignments; however, if their alignments change, they still retain the subtype. Any effect that depends on alignment affects a creature with this subtype as if the creature had a lawful alignment, no matter what its alignment actually is. The creature also suffers effects according to its actual alignment. A creature with the lawful subtype overcomes damage reduction as if its natural weapons and any weapons it wields are lawfully aligned.
+
++++ Native Subtype (0 AP)
+**Prerequisite:** outsider; These creatures have mortal ancestors or a strong connection to the Material Plane and can be raised, reincarnated, or resurrected just as other living creatures can be. Creatures with this subtype are native to the Material Plane. Unlike true outsiders, native outsiders need to eat and sleep.
+
++++ Nightshade Subtype (5 AP)
+**Prerequisite:** undead; Nightshades are monstrous undead composed of shadow and evil. They have the following traits.
+* Low-light vision.
+* **Desecrating Aura (Su)** All nightshades have a 30-foot-radius emanation equivalent to a desecrate spell centered on a shrine of evil power. Undead within this radius (including the nightshade) gain a +2 profane bonus on attack and damage rolls and saving throws, as well as +2 hit points per die, and the save DC of channeled negative energy is increased by +6 (these adjustments are included for the nightshades in their entries). This aura can be negated by dispel evil, but a nightshade can reactivate it on its turn as a free action. A desecrating aura suppresses and is suppressed by consecrate or hallow; both effects are negated within any overlapping area of effect.
+* **Channel Energy (Su)** A nightshade can channel negative energy as cleric of a level equal to its CR. It can use this ability a number of times per day equal to 3 + its Charisma modifier.
+* **Darksense (Ex)** Nightshades gain true seeing in dim light and darkness. Regardless of light conditions, they can detect living creatures and their health within 60 feet, as blindsense with deathwatch continuously active. Mind blank and nondetection prevent the latter effect but not the nightshade’s true seeing.
+* **Light Aversion (Ex)** A nightshade in bright light becomes sickened—the penalties from thiscondition are doubled when the nightshade is in natural sunlight.
+
++++ Oni Subtype (0 AP)
+**Prerequisite:** outsider (native, shapechanger); An oni is an evil spirit who takes humanoid form to become a native outsider. All oni have the following traits, unless otherwise noted in a specific creature’s entry.
+* **Darkvision** 60 feet and low-light vision.
+* **Humanoid Shape:** As evil spirits clad in humanoid flesh, all oni count as possessing the humanoid subtype for the purposes of prerequisites and unique abilities.
+
++++ Orc Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to orcs and creatures related to orcs, such as half-orcs. Creatures with the orc subtype have darkvision 60 feet and light sensitivity (half-orcs do not have light sensitivity).
+
++++ Rakshasa (4 AP)
+**Prerequisite:** outsider (native, shapechanger); A rakshasa is a lawful evil spirit born into the Material Plane. A shapechanger that can walk with ease among humanoids, a rakshasa’s true form has animalistic features and strangely jointed limbs.
+
+All rakshasas are native to the Material Plane, and have the following traits.
+* **Darkvision** 60 feet.
+* **Change Shape (Su)** All rakshasas have the ability to change shape into any humanoid, as if using alter self. This supersedes the shapechanger bonus AP for the change shape universal ability.
+* **Detect Thoughts (Su)** A rakshasa can detect thoughts as per the spell of the same name. This effect functions at CL 18th. A rakshasa can suppress or resume this ability as a free action. When a rakshasa uses this ability, it always functions as if it had spent 3 rounds concentrating and thus gains the maximum amount of information possible. The Will save DC to resist this effect is equal to 10 + 1/2 the rakshasa’s HD + the rakshasa’s Charisma modifier.
+* **Enhanced Defenses (Ex)** All rakshasas gain DR 2/good and piercing. In addition, rakshasas are exceptionally resistant to magic, and possess SR equal to their CR + 15.
+* **Master of Deception (Ex)** All rakshasas gain a +4 racial bonus on Bluff checks and a +8 racial bonus on Disguise checks.
+
++++ Ratfolk Subtype (0 AP)
+**Prerequisite:** humanoid; This subtype is applied to the humanoid rodents called ratfolk and creatures related to ratfolk. Ratfolk gain darkvision 60 feet.
+
++++ Reptilian Subtype (0 AP)
+**Prerequisite:** humanoid; These creatures are scaly and usually cold-blooded. The reptilian subtype is only used to describe a set of humanoid races, not all animals and monsters that are true reptiles.
+
++++ Shapechanger Subtype (0 AP):
+**Prerequisite:** none; A shapechanger has the supernatural ability to assume one or more alternate forms, and gains 1 AP to spend on change shape or similar abilities. Many magical effects allow some kind of shapeshifting, and not every creature that can change shapes has the shapechanger subtype.
+
++++ Swarm Subtype (2 AP)
+**Prerequisite:** none; A swarm is a collection of Fine, Diminutive, or Tiny creatures that acts as a single creature. A swarm has the characteristics of its type, except as noted here. A Tiny swarm has a maximum Strength score of 2-3, and a Diminutive or Fine swarm has a maximum Strength score of 1. When making a swarm using the Talented Bestiary rules, do not alter the creature’s base stats to represent creatures of the individual swarm creature’s size, and simply use the statistics for a Medium-sized creature. The swarm gains the size bonus to AC for a creature of the given size, but loses any natural armor bonuses to AC.
+
+A swarm has a single pool of Hit Dice and hit points, a single initiative modifier, a single speed, and a single Armor Class. A swarm makes saving throws as a single creature. A single swarm occupies a square (if it is made up of nonflying creatures) or a cube (of flying creatures) 10 feet on a side, but its reach is 0 feet, like its component creatures. In order to attack, it moves into an opponent’s space, which provokes an attack of opportunity. It can occupy the same space as a creature of any size, since it crawls all over its prey. A swarm can move through squares occupied by enemies and vice versa without impediment, although the swarm provokes an attack of opportunity if it does so. A swarm can move through cracks or holes large enough for its component creatures.
+
+A swarm of Tiny creatures consists of 300 nonflying creatures or 1,000 flying creatures. A swarm of Diminutive creatures consists of 1,500 nonflying creatures or 5,000 flying creatures. A swarm of Fine creatures consists of 10,000 creatures, whether they are flying or not. Swarms of nonflying creatures include many more creatures than could normally fit in a 10-foot square based on their normal space, because creatures in a swarm are packed tightly together and generally crawl over each other and their prey when moving or attacking. Larger swarms are represented by multiples of single swarms. The area occupied by a large swarm is completely shapeable, though the swarm usually remains in contiguous squares.
+
+**Swarm Traits:** A swarm has no clear front or back and no discernible anatomy, so it is not subject to critical hits or flanking. A swarm made up of Tiny creatures takes half damage from slashing and piercing weapons. A swarm composed of Fine or Diminutive creatures is immune to all weapon damage. Reducing a swarm to 0 hit points or less causes it to break up, though damage taken until that point does not degrade its ability to attack or resist attack. Swarms are never staggered or reduced to a dying state by damage. Also, they cannot be tripped, grappled, or bull rushed, and they cannot grapple an opponent.
+
+A swarm is immune to any spell or effect that targets a specific number of creatures (including single-target spells such as disintegrate), with the exception of mind-affecting effects (charms, compulsions, morale effects, patterns, and phantasms) if the swarm has an Intelligence score and a hive mind. A swarm takes half again as much damage (+50%) from spells or effects that affect an area, such as splash weapons and many evocation spells.
+
+Swarms made up of Diminutive or Fine creatures are susceptible to high winds, such as those created by a gust of wind spell. For purposes of determining the effects of wind on a swarm, treat the swarm as a creature of the same size as its constituent creatures. A swarm rendered unconscious by means of nonlethal damage becomes disorganized and dispersed, and does not reform until its hit points exceed its nonlethal damage.
+
+**Swarm Attack:** Creatures with the swarm subtype don’t make standard melee attacks. Instead, they deal automatic damage to any creature whose space they occupy at the end of their move, with no attack roll needed. Swarm attacks are not subject to a miss chance for concealment or cover. A swarm’s statistics block has “swarm” in the Melee entry, with no attack bonus given. The amount of damage a swarm deals is based on its Hit Dice, as shown below.
+
+||~ Swarm HD ||~ Swarm Base Damage || 
+|| 1–5 || 1d6 || 
+|| 6–10 || 2d6 || 
+|| 11–15 || 3d6 || 
+|| 16-20 || 4d6 || 
+|| 21 or more || 5d6 || 
+
+A swarm’s attacks are nonmagical, unless the swarm’s description states otherwise. Damage reduction sufficient to reduce a swarm attack’s damage to 0, being incorporeal, or other special abilities usually give a creature immunity (or at least resistance) to damage from a swarm. Some swarms also have acid, blood drain, poison, or other special attacks in addition to normal damage.
+
+Swarms do not threaten creatures, and do not make attacks of opportunity with their swarm attack. However, they distract foes whose squares they occupy, as described below.
+
+Swarms possess the distraction universal monster rule. Spellcasting or concentrating on spells within the area of a swarm requires a caster level check (DC 20 + spell level). Using skills that involve patience and concentration requires a DC 20 Will save.
+
++++ Water Subtype (0 AP)
+**Prerequisite:** outsider; This subtype is usually used for outsiders with a connection to the Elemental Plane of Water. Creatures with the water subtype gain a swim speed equal to ½ its base speed and can move in water without making Swim checks. A water creature can breathe underwater and can usually breathe air as well. Water creatures treat the Swim skill as a class skill.
+
+++ Universal Monster Abilities
+Universal monster abilities are abilities that can be purchased by any creature, regardless of type or subtype. Each ability has associated benefits and some have prerequisites. A monster is limited on the maximum ability points that can be spent per ability by CR and a monster’s total ability points available to spend are dictated by the monster’s focus and CR.
+
+Many base abilities can be modified by adding enhancements or flaws. Enhancements cost additional ability points, while flaws reduce the cost of the ability. Flaws cannot reduce the cost of an ability below 1 AP. For any given ability there may be a desired modification that is not reflected by the specific enhancements and flaws presented. In general, a minor benefit should cost an additional +1 AP, a moderate benefit should cost an additional +2-3 AP, and a major benefit should cost an additional +4 AP or more. Likewise, a minor flaw should earn a bonus 1 AP, a moderate flaw should earn 2 AP, and a major flaw should earn 3 or more AP towards purchasing the specific ability.
+
++++ Creating New Abilities
+While the Talented Bestiary contains a great many options for the creation of unique monsters, a GM may have an idea for an ability that is not reflected herein, or else is drawn from a product beyond the Pathfinder Roleplaying Game: Bestiary. When creating a new ability from scratch, the easiest way to go about it is to compare the ability’s approximate power level to an equivalent spell level. Then, the ability point cost can be compared to the spell-like ability universal monster ability to create an appropriate cost.
+
+If attempting to convert an existing monster’s abilities into ability points, first note the monster’s challenge rating. Reference the maximum ability points for a monster of that CR, and in general that should be a good starting estimate for the cost of the ability. From there, the GM might be able to increase or reduce the ability’s cost by adding evident enhancements and flaws as demonstrated within this section.
+
++++ Details
+The powers detailed in the following chapters make assumptions, and these assumptions might not always be correct for your creature. You should feel free to alter minor cosmetic details of ability wording or thematic elements, so long as you don’t significantly alter the scope or utility of the power. Maybe your creature has an extraordinary power that usually is supernatural or even spell-like ability. Perhaps you want a plant that can “create spawn” that are plant creatures instead of undead. Maybe instead of constricting for bludgeoning damage, you want your monster to impale grappled creatures. All of these are relatively minor details, and tweaks of this nature don’t cost anything.
+
++++ Save Difficulty Class
+Saving throw difficulty classes (DCs) for any given ability vary widely depending on the monster. Most saving throw DCs are controlled by the monster’s Hit Dice and either Constitution or Charisma. A monster with a higher Charisma score (like an undead or sorcerer-style spellcaster) is going to have higher saving throw DCs with Charisma-based abilities. A monster with a higher Constitution (such as monsters with increased size) are going to have higher saving throw DCs with Constitution-based abilities.
+
+The following table includes the recommended average difficulty class for either secondary or primary monster abilities (spells, spell-like abilities, and special abilities). A primary ability is an ability that the creature relies on in combat. A secondary ability is an ability that the creature does not rely on in combat.
+
+If the monster you are creating has primary ability save DCs within +/– 2 of the recommended save DC, then there are likely no issues. If the save DC is less than the recommended value by 3-4 or more, consider using the racial save DC ability or Ability Focus feat to increase the save DC. However, a lower save DC might be appropriate for especially potent abilities, abilities that activate as free actions, or abilities that affect entire groups of PCs at once. This might be of particular importance when creating monsters (like constructs) that lack the ability score the save DC is set by.
+
+If the save DC is greater than the recommended value by 3-4 or more, carefully consider the impact the power might have on player characters. If the power causes significant damage, renders PCs helpless for multiple rounds, or potentially affects all the PCs at once, it is probably too powerful. However, if the ability takes longer than a standard action, can’t be used every round, requires an attack roll, only impacts a single PC per round, or can be counteracted by easily accessible spells or equipment, it might still be acceptable. You can also consider lessening the impact or potency of high save DC abilities by assigning flaws or reducing enhancements.
+
+Any monster’s abilities might be an acceptable challenge for your specific party, but that should be evaluated on a case-by-case basis. For example, if you find that the Fortitude save DC for a monster’s poison is high for its CR, then it would probably be better for the poison to do Wisdom damage instead of Constitution damage. However, if you are running a game where everybody is a dwarven fighter, cleric, or magus, then a high save DC Constitution poison might be fine.
+
++++ Naming Conventions
+The names of abilities in the following section follow a standard template consistent with the Bestiary, but it is quite possible that final abilities produced require new names. Certainly, when designing a new power, it is more interesting to give it a snappy name like “deadly joke” than to just say the monster can power word kill 1/day. Likewise, when using the burn ability to deal sonic damage, it might deserve a name change to “screech.” This is left to the discretion of the GM producing the monster, but the majority of monsters produced within the Talented Bestiary try to retain the original naming conventions of the ability for clarity and consistency.
+
+++++ Table: Recommended Save DCs
+||~ CR ||~ Primary Ability DC ||~ Secondary Ability DC ||
+|| ½ || 11 || 8 ||
+|| 1 || 12 || 9 || 
+|| 2 || 13 || 9 || 
+|| 3 || 14 || 10 || 
+|| 4 || 15 || 10 || 
+|| 5 || 15 || 11 || 
+|| 6 || 16 || 11 || 
+|| 7 || 17 || 12 || 
+|| 8 || 18 || 12 || 
+|| 9 || 18 || 13 || 
+|| 10 || 19 || 13 || 
+|| 11 || 20 || 14 || 
+|| 12 || 21 || 15 || 
+|| 13 || 21 || 15 || 
+|| 14 || 22 || 16 || 
+|| 15 || 23 || 16 || 
+|| 16 || 24 || 17 || 
+|| 17 || 24 || 18 || 
+|| 18 || 25 || 18 || 
+|| 19 || 26 || 19 || 
+|| 20 || 27 || 20 || 
+|| 21 || 27 || 20 || 
+|| 22 || 28 || 21 || 
+|| 23 || 29 || 22 || 
+|| 24 || 30 || 23 || 
+|| 25 || 30 || 24 || 
+|| 26 || 31 || 25 || 
+|| 27 || 32 || 26 || 
+|| 28 || 33 || 27 || 
+|| 29 || 34 || 28 || 
+|| 30 || 35 || 29 || 
+
+++++ Table: Universal Monster Abilities
+||~ Ability ||~ Base Cost (AP) ||~ Prerequisites ||~ Benefits ||
+|| Ability Damage || 1 || none || Attack or ability that reduces a target’s ability score. || 
+|| All-Around Vision || 1 || none || Become immune to flanking. || 
+|| Amorphous || 2 || none || Become immune to critical hits and sneak attack. || 
+|| Amphibious || 0 || aquatic subtype || Survive indefinitely on land. || 
+|| Attach || 2 || none || Automatically grapple struck foe without counting as being grappled. || 
+|| Bleed || 2 || none || Cause bleeding wounds with attacks. || 
+|| Blindsense || 1 || none || Sense location of concealed or invisible creatures. || 
+|| Blindsight || 2 || none || Pinpoint creatures and ignore concealment or invisibility. || 
+|| Blood Drain || 2 || none || Deal Constitution damage during grapples. || 
+|| Blood Rage || 1 || none || Gain bonuses and penalties in combat from rage. || 
+|| Bonus Feat || 2 || none || Gain one bonus feat. || 
+|| Breath Weapon || 1 || none || Deal elemental damage over an area. || 
+|| Burn || 3 || none || All attacks add 1d6 acid, cold, electricity, or fire damage. || 
+|| Burrow Speed || 1 || none || Gain a burrow speed. || 
+|| Camouflage || 3 || none || The creature can always hide in natural terrain. || 
+|| Capsize || 3 || Huge size or larger || Capsize ships with ramming attacks. || 
+|| Change Shape || 1 || none || Alter appearance but not statistics. || 
+|| Class Ability || varies || none || Gain class equivalent abilities. || 
+|| Climb Speed || 1 || none || Gain a climb speed. || 
+|| Compression || 0 || none || Squeeze into small spaces easier. || 
+|| Constrict || 1 || grab || Deal damage when grappling. || 
+|| Crush || 5 || Huge size or larger || Use bulk to pin and harm smaller creatures. || 
+|| Curse || 1 || none || Inflict penalties on targets. || 
+|| Damage Reduction || 1 || none || Ignore damage that isn’t from certain sources. || 
+|| Darkvision || 1 || none || See in the dark. || 
+|| Death Throes || 2 || none || Explode when killed. || 
+|| Disease || 1 || none || Infect creatures with a disease. || 
+|| Distraction || 2 || none || Nauseate damaged creatures. || 
+|| Earth Glide || 2 || earth subtype, burrow speed || Burrow through stone, but not metal. || 
+|| Energy Drain || 2 || none || Deal negative levels.
+|| Engulf || 2 || none || Automatically pin creatures that are moved over. || 
+|| Entrap || 2 || none || Entangle or render foes helpless. || 
+|| Evasion || 4 || none || Evade area effects completely with successful Reflex save. || 
+|| Fast Healing || 1 || none || Regain lost hit points. || 
+|| Fear || 1 || none || Affect targets with fear spell effect. || 
+|| Ferocity || 2 || none || Continue fighting until dead. || 
+|| Flight || 1 || none || Gain a fly speed. || 
+|| Freeze || 1 || none || Feign being an inanimate object. || 
+|| Frightful Presence || 2 || none || Give creatures the shaken condition. || 
+|| Gaze || varies || none || Affect onlookers with various effects. || 
+|| Grab || 1 || none || Automatically attempt grapple with successful attack. || 
+|| Hatred || 1 || none || Gain attack bonuses against hated creature subtypes. || 
+|| Hold Breath || 0 || none || Hold breath for extended duration. || 
+|| Immunity || 5 || none || Gain immunity to one source. || 
+|| Improved Ability Score || 2 || none || Increase base ability scores. || 
+|| Improved Tracking || 1 || none || Ignore Survival check penalties for moving. || 
+|| Incorporeal || 0 || incorporeal subtype || Gain immunity or resistance to most types of damage, but have greater difficulty interacting with physical reality. || 
+|| Jet || 1 || swim speed || Rapidly move through the water as a full-round action. || 
+|| Lifesense || 2 || none || Blindsight for living creatures. || 
+|| Low-Light Vision || 1 || none || See twice as far with available light. || 
+|| Multiweapon Mastery || 1 || none || Never take penalties on attack rolls with multiple weapons. || 
+|| Natural Attacks || 0 || none || Gain a natural attack. || 
+|| Natural Invisibility || 5 || none || Creature always counts as being affected by greater invisibility. || 
+|| Negative Energy Affinity || 0 || none || Affected by negative and positive energy as an undead creature. || 
+|| Paralysis || 4 || none || Give creatures the paralyzed condition. || 
+|| Poison || 2 || none || Deal ability score damage with a poison. || 
+|| Pounce || 4 || none || Make a full attack with a charge. || 
+|| Powerful Charge || 1 || none || Deal extra damage on a charge. || 
+|| Pull || 1 || none || Pull creatures closer. || 
+|| Push || 1 || none || Push creatures further away. || 
+|| Quadruped || 0 || none || Possess 4 (or more) legs. || 
+|| Racial Save DC || 1 || none || Increase an ability saving throw difficulty check. || 
+|| Racial Skill Modifier || 1 || none || Gain racial skill bonuses. || 
+|| Rake || 3 || quadruped || Gain extra natural attacks against grappled opponents. || 
+|| Reach || 2 || none || Gain additional reach with one attack type. || 
+|| Regeneration || 3 || none || Regain lost hit points or regrow limbs. || 
+|| Rend || 5 || two or more natural attacks || Deal extra damage when hitting with two or more natural attacks in a round. || 
+|| Resistance || 1 || none || Gain resistance to energy damage. || 
+|| Rock Catching || 1 || Large size or larger, rock throwing || Catch up to Large-sized projectiles. || 
+|| Rock Throwing || 3 || Large size or larger || Throw projectiles for slam damage. || 
+|| Scent || 1 || none || Detect enemies or track using smell. || 
+|| Serpentine || 1 || none || Gain immunity to trip attacks. || 
+|| Sound Mimicry || 1 || none || Perfectly imitate sounds or voices. || 
+|| Speed || 0 || none || Improve base speed. || 
+|| Spell-like Abilities || varies || none || Gain abilities that mimic spells. || 
+|| Spellcasting || varies || Spellcaster Focus || Gain spells like various spellcasting classes. || 
+|| Spell Resistance || 3 || none || Gain resistance to spells and spell-like abilities. || 
+|| Split || 7 || none || Turn into identical copies when exposed to certain types of damage. || 
+|| Stench || 3 || none || Cause creatures to become sickened. || 
+|| Strangle || 1 || none || Prevent grappled opponents from speaking. || 
+|| Stun || 5 || none || Deliver powerful stunning blows. || 
+|| Swallow Whole || 2 || grab || Eat a grappled creature. || 
+|| Swim Speed || 1 || none || Gain a swim speed. || 
+|| Telepathy || 1 || none || Communicate with thought. || 
+|| Terrain Stride || 1 || none || Ignore difficult terrain. || 
+|| Timeless || 2 || none || Do not age, and lose need for sleep, eating, and drinking. || 
+|| Trample || 1 || none || Crush creatures under foot. || 
+|| Traps || 0 || none || Learn how to create traps. || 
+|| Tremorsense || 1 || none || Sense creatures in contact with the ground or water. || 
+|| Trip || 1 || none || Trip opponents as a free action. || 
+|| Uncanny Dodge || 2 || none || Ignore flat-footed penalties. || 
+|| Unnatural Aura || 1 || none || Force animals to remain distant or panic. || 
+|| Water Breathing || 0 || none || Breathe underwater. || 
+|| Weapon Mastery || 1 || none || Treat weapon as a light weapon for two-weapon fighting. || 
+|| Web || 1 || none || Entangle creatures in webbing. || 
+|| Whirlwind || 3 || none || Turn into a miniature tornado. || 
+|| Wild Empathy || 2 || none || Calm and command animals. || 
+
++++ Ability Damage (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** Select one attack type or ability (such as a breath weapon or gaze) to cause ability damage, reducing the designated ability score by the listed amount. Ability damage can be healed naturally. The base ability deals 1d4 ability damage to any non-Constitution ability score chosen when the ability is taken. The creature must make a melee attack to deal the ability damage. The victim is allowed a Fortitude saving throw with a DC equal to 10 + ½ the creature’s HD + creature’s Con modifier. If the ability damage is tied to a separate ability that allows a save to negate or for partial effect, then the creature only makes a single save based on the parent ability, and on a successful save the ability damage is negated.
+
+Ability damage must be purchased separately for each attack type or ability that delivers the damage. Some abilities (such as disease or poison) deal ability damage, and are handled differently. Ability damage dealt by creatures with the undead type is usually a negative energy effect.
+
+**Enhancements**
+* The damage increases to 1d6 for an additional +1 AP, 1d8 for +2 AP, 2d4 for +3 AP, 2d6 for +4 AP, or 2d8 for +5 AP.
+* The attack or special ability deals ability drain instead of damage for an additional +4 AP. Ability drain is permanent and can only be restored through magic.
+* The ability damage affects Constitution instead of any other ability score for an additional +1 AP.
+* The ability damage affects two ability scores instead of one for an additional +2 AP.
+* The attack that delivers the ability damage is a touch attack for an additional +1 AP.
+* The ability damage does not allow a save for an additional +2 AP.
+* Creatures die if inflicted ability damage equals or exceeds their ability score (for non-Constitution ability damage) for an additional +1 AP.
+
+**Flaws**
+* The ability damage is decreased to 1d3 (1 AP) or 1 (2 AP).
+* A successful save negates the ability damage (1 AP).
+* The creature can only deal ability damage under certain restricted conditions (1 AP).
+* On a successful save, the target is immune to further ability damage from this ability for 24 hours. The ability damage must offer a save (1 AP).
+
+**Format:** 1d4 Str drain; **Location:** Special Attacks or individual attacks
+
++++ All-Around Vision (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature sees in all directions at once. It cannot be flanked.
+
+**Format:** all-around vision; **Location:** Defensive Abilities.
+
++++ Amorphous (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature’s body is malleable and shapeless. It is immune to precision damage (like sneak attacks) and critical hits.
+
+**Format:** amorphous; **Location:** Defensive Abilities.
+
++++ Amphibious (EX, 0 AP)
+**Prerequisite:** aquatic subtype; **Benefit:** Creatures with this special quality can survive indefinitely on land.
+
+**Format:** amphibious; **Location:** SQ.
+
++++ Attach (EX, 2 AP)
+**Prerequisite:** natural attack; **Benefit:** Select one natural attack type. The creature automatically latches onto its target when it successfully hits with the natural attack. The creature is considered grappling, but the target is not. The target can attack or grapple the creature as normal, or break the attachment with a successful grapple or Escape Artist check. The AP cost is paid separately for each natural attack the ability can be applied to.
+
+**Enhancements**
+* The creature gains a +2 racial bonus to maintain a grapple initiated with the attach ability for each additional +1 AP spent.
+
+**Format:** attach; **Location:** individual attacks.
+
++++ Bleed (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** Select one type of attack, which may be a natural or weapon attack. The creature with this ability causes wounds with the selected attack type that continue to bleed, inflicting additional damage each round at the start of the affected creature’s turn. This bleeding can be stopped by a successful DC 15 Heal skill check or through the application of any magical healing. The base damage for bleed is 1d4 per round.
+
+**Enhancements**
+* The bleed damage is increased to 1d6 for an additional +1 AP, 1d8 for +2 AP, 2d4 for +3 AP, 2d6 for +4 AP, or 2d8 for +5 AP.
+* The bleed damage is more difficult to stop than normal, raising the Heal check DC to 20 for an additional +1 AP or 25 for +2 AP. The bleed damage can only be stopped by using magical healing for an additional +4 AP.
+* While the creature is suffering bleed damage, any attempt to magically heal the creature must succeed on a caster level check (DC 11 + creature’s CR) or the spell does not function for an additional +4 AP.
+
+**Flaws**
+* The bleed damage is decreased to 2 (1 AP) or 1 (2 AP).
+
+**Format:** bleed (2d6); **Location:** Special Attacks and individual attacks.
+
++++ Blindsense (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** Using nonvisual senses, such as acute smell or hearing, a creature with blindsense notices things it cannot see up to a range of 30 feet. The creature usually does not need to make Perception checks to pinpoint the location of a creature within range of its blindsense ability, provided that it has line of effect to that creature. Any opponent the creature cannot see still has total concealment against the creature with blindsense, and the creature still has the normal miss chance when attacking foes that have concealment. Visibility still affects the movement of a creature with blindsense. A creature with blindsense is still denied its Dexterity bonus to Armor Class against attacks from creatures it cannot see.
+
+**Enhancements**
+* The range of the creature’s blindsense is increased to 40 feet for an additional +1 AP, 60 feet for +2 AP, 120 feet for +3 AP, or 300 feet for +4 AP.
+
+**Format:** blindsense 60 ft.; **Location:** Senses.
+
++++ Blindsight (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** This ability is similar to blindsense, but is far more discerning. Using nonvisual senses, such as sensitivity to vibrations, keen smell, acute hearing, or echolocation, a creature with blindsight maneuvers and fights as well as a sighted creature. Invisibility, darkness, and most kinds of concealment are irrelevant, though the creature must have line of effect to a creature or object to discern that creature or object up to a range of 30 feet. The creature usually does not need to make Perception checks to notice creatures within range of its blindsight ability.
+
+**Enhancements**
+* The range of the creature’s blindsight is increased by 30 feet for each additional +1 AP spent.
+
+**Flaws**
+* The creature’s blindsight must be triggered as a free action and it only gains the benefits of blindsight during its turn (1 AP).
+
+**Format:** blindsight 60 ft.; **Location:** Senses.
+
++++ Blood Drain (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature drains blood at the end of its turn if it grapples a foe, inflicting Constitution damage. The base damage is 1d4 Constitution and the creature receives no save to resist.
+
+**Enhancements**
+* The damage is increased to 1d6 for an additional +2 AP, 1d8 for +4 AP, 2d4 for +6 AP, 2d6 for +8 AP, or 2d8 for +10 AP.
+* The creature heals 5 hit points per point of Constitution damaged for an additional +2 AP, but cannot gain hit points in excess of the creature’s maximum. Hit points gained in excess of the creature’s maximum become temporary hit points that last for 1 hour for +1 AP (+3 AP total).
+
+**Flaws**
+* The ability damage is decreased to 1d3 (1 AP).
+* The ability damage is decreased to 1 (2 AP).
+
+**Format:** blood drain (1d2 Constitution); **Location:** Special Attacks.
+
++++ Blood Rage (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** When the creature takes damage in combat, on its next turn it can fly into a rage as a free action. It gains +2 Constitution and +2 Strength, but takes a –2 penalty to its AC. The rage lasts for duration of the battle or 1 minute, whichever is shorter. It cannot end its rage voluntarily. While in blood rage, the creature cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except Acrobatics, Fly, Intimidate, and Ride) or any ability that requires patience or concentration.
+
+**Enhancements**
+* The creature gains +4 Constitution and +4 Strength for an additional +2 AP.
+* The creature does not need to be damaged and can enter blood rage as a free action for an additional +2 AP.
+* The creature can end blood rage as a free action for an additional +1 AP.
+
+**Flaws**
+* The creature is fatigued for 1 minute after blood rage ends and cannot enter blood rage when fatigued or exhausted (1 AP).
+
+**Format:** blood rage (+4 Strength and Constitution, free action); **Location:** Special Attacks.
+
++++ Bonus Feat (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature gains a feat as a bonus feat, but it must meet all prerequisites for the feat. This ability may be taken multiple times, and the cost does not stack to determine the maximum AP points a creature may spend per CR.
+
+**Enhancements**
+* The creature gains a bonus feat and does not have to meet all prerequisites for the feat for an additional +2 AP.
+
++++ Breath Weapon (SU, 1 AP)
+**Prerequisite:** none; **Benefit:** Some creatures can exhale a cone, line, cloud of energy, or other magical effects. A base breath weapon deals 2d6 acid, cold, electricity, or fire damage in a 30-foot line, 15-foot cone, or 10- foot cube cloud (chosen when the ability is taken). Breath weapons allow a Reflex save for half damage (DC 10+ 1/2 creature’s racial HD + creature’s Con modifier). A creature is immune to its own breath weapon. Using a breath weapon is a standard action.
+
+While multiple breath weapons may be purchased separately, no breath weapon a creature possesses can be used more than every 1d4 rounds.
+
+**Enhancements**
+* The damage increases by 2d6 for an additional +1 AP. This enhancement may be taken multiple times.
+* The die type of the damage increases to d8s for +1 AP, d10s for +2 AP, or d12s for +3 AP.
+* The range of the breath weapon (line) is increased by 30-feet for each additional +1 AP spent.
+* The range of the breath weapon (cone) is increased to 30 feet for an additional +1 AP. The range can be further increased by 30-feet for each additional +1 AP spent.
+* The area of the breath weapon (cloud) is increased to a 20-foot cube for an additional +1 AP. The cubic volume can be further increased by an additional 10 feet for each additional +1 AP spent.
+* The breath weapon deals bludgeoning, piercing, or slashing damage for an additional +1 AP, or more extraordinary forms of damage (such as sonic, force, or negative energy) for +2 AP. The breath weapon deals a combination of two energy types for +1 AP.
+* The breath weapon deals no damage but delivers a disease or poisonous gas that persists for 1 round for +2 additional AP. The disease or poison must be purchased as a separate ability. The breath weapon delivers the disease or poison in addition to the damage for an additional +4 AP.
+* The effect of the breath weapon lasts beyond its initial use for an additional +3 AP. Creatures that take damage from the breath weapon or move through the area affected by the breath weapon in the following round take half the breath weapon’s dice of damage the following round (Reflex save for half).
+* The breath weapon requires only a move action to use instead of a standard action for an additional +4 AP, or the breath weapon requires only a free action for +8 AP.
+* The breath weapon does not deal damage, but instead carries a spell effect like sleep or stinking cloud. Caster level equals the creature’s HD and the save DC becomes Charisma-based. The type of save is changed to match the save required for the spell. If the spell does not allow a save, then the breath weapon still allows a Reflex save as normal to halve or negate the effect as appropriate. This ability modifier costs an additional +1 AP per level of the spell effect being duplicated. If the effect being duplicated does not resemble an existing spell, assign it a spell level based off existing spells for the purposes of calculating its cost. For an additional +2 AP (beyond the cost of the uncommon effect), the uncommon effect is in addition to the breath weapon’s damage. Spell effects can be altered with minor or major modifications (enhancement or flaws) similar to spell-like abilities.
+
+**Flaws**
+* The breath weapon can only be used a number of times per day equal to the creature’s Constitution modifier (1 AP)
+* Using the breath weapon is a full-round action (1 AP).
+* The delay before the breath weapon can be used again is +1 round, for a total of 1d4+1 rounds (1 AP).
+* The creature is not immune to its own breath weapon (0 AP).
+
+**Format:** breath weapon (60-ft. cone, 8d6 fire damage, Reflex DC 20 for half, usable every 1d4 rounds); **Location:** Special Attacks; if the breath is more complicated than damage, it also appears under Special Abilities with its own entry.
+
++++ Burn (EX, 3 AP)
+**Prerequisite:** none; **Benefit:** A creature with the burn special attack deals 1d6 elemental damage (acid, cold, electricity, or fire) in addition to damage dealt on a successful hit in melee and each round it grapples. Metallic melee weapons wielded by the creature also conduct this damage.
+
+**Enhancements**
+* The damage is increased to 1d8 for an additional +1 AP, 2d4 for +2 AP, 2d6 for +3 AP, 2d8 for +4 AP, or 2d10 for +5 AP.
+* Creatures that hit a burning creature with natural weapons or unarmed attacks take damage as though hit by the burning creature for an additional +1 AP. The damage affects any creature attacking in melee with a non-reach weapon for an additional +2 AP.
+* The damage type of the burn ability is something more uncommon than elemental damage (such as sonic, force, or negative energy) for an additional +1 AP.
+* Creatures affected by the burn ability must also succeed on a Reflex save or take continuing damage for an additional +1 AP. The creature continues taking damage for an additional 1d4 rounds at the start of its turn (DC 10 + 1/2 creature’s racial HD + creature’s Con modifier). A burning creature can attempt a new save as a full-round action. Dropping and rolling on the ground (or some other specific action) grants a +4 bonus on this save.
+* The creature does not deal burn damage in melee but is surrounded by an elemental aura that deals 1d6 damage to any creature within 10 feet (Reflex save for half, DC 10 + ½ the creature’s HD + creature’s Con modifier) for an additional +1 AP, or deals burn damage in melee in addition to having an aura for an additional +2 AP. The area affected by the aura can be increased by 10 feet for each additional +1 AP spent. The base damage dealt by the aura is equal to the creature’s burn damage, but can be increased by +1d6 for each additional +1 AP spent.
+* The burn damage harms any melee weapon striking the creature for an additional +2 AP. If the burn damage bypasses the weapon’s hardness, the weapon gains the broken condition. Ammunition that strikes the creature is automatically destroyed.
+* Anyone grappling or grappled by the creature takes an additional +1d6 damage for each additional +1 AP spent.
+
+**Flaws**
+* The damage is decreased to 1d4 (1 AP) or 1 (2 AP).
+* Creatures (or weapons) receive a Reflex save with a DC equal to 10 + ½ the creature’s HD + the creature’s Constitution modifier for half damage (1 AP).
+
+**Format:** burn (2d6, DC 15); **Location:** Special Attacks and individual attacks.
+**Format:** burn (20 ft., 4d6 fire, DC 25); **Location:** Aura.
+
++++ Burrow Speed (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability gains a burrow speed equal to ½ the creature’s base speed. It can use this speed to move through dirt, clay, sand, and earth. If the ability is supernatural, it becomes ineffective in an antimagic field, and the creature loses its ability to burrow for as long as the antimagic effect persists. If a creature reduces its base speed from the normal base speed for a creature of its size, use the creature’s original base speed for calculating burrow speed. Tunnels are not created when burrowing, and the earth fills in immediately behind the creature.
+
+**Enhancements**
+* The creature’s burrow speed is increased to its base speed for an additional +1 AP, base speed x1.5 for +2 AP, base speed x2 +3 AP, base speed x4 for +4 AP, and base speed x6 for +5 AP.
+* The creature leaves behind holes or tunnels when burrowing for an additional +2 AP.
+
+**Format:** burrow 30 ft.; **Location:** Speed.
+
++++ Camouflage (EX, 3 AP)
+**Prerequisites:** none; **Benefit:** The creature can use Stealth to hide in any sort of natural terrain, even if the terrain doesn’t grant cover or concealment.
+
+**Format:** camouflage; **Location:** SQ
+
++++ Capsize (EX, 3 AP)
+**Prerequisite:** Huge size or larger; **Benefit:** A creature with this special quality can attempt to capsize a boat or a ship by ramming it as a charge attack and making a combat maneuver check. The DC of this check is 25, or the result of the captain’s Profession (sailor) check, whichever is higher. For each size category the ship is larger than the creature attempting to capsize it, the creature attempting to capsize the ship takes a cumulative –10 penalty on its combat maneuver check.
+
+**Format:** capsize; **Location:** special attacks.
+
++++ Change Shape (SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this special quality has the ability to assume the appearance of a specific humanoid subtype (chosen when the ability is taken). The creature retains most of its own physical qualities. A creature cannot change shape to a form more than one size category smaller or larger than its original form, but may alter any other details of the creature’s appearance as they choose. This ability functions as an alter self spell, but the creature does not adjust its ability scores (although it gains any other abilities of the creature it mimics). Unless otherwise stated, it can remain in an alternate form indefinitely. Use of this ability grants a +10 circumstance bonus on all Disguise skill checks.
+
+**Enhancements**
+* The creature’s physical ability scores (Strength, Dexterity, and Constitution) are adjusted when using change shape for an additional +1 AP.
+* The creature can use change shape to transform into any humanoid subtype for an additional +1 AP.
+* The creature can use change shape to assume the appearance of specific individuals for an additional +1 AP.
+* The creature can assume any form allowable by either the alter self or beast shape I spells for an additional +2 AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by either the beast shape II or elemental body I spells for an additional +3 AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by either the beast shape III, elemental body II, plant shape I, or polymorph spells for an additional +4 AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by either the beast shape IV, elemental body III, form of the dragon I, or plant shape II spells for an additional +5AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by the elemental body IV, form of the dragon II, giant form I, plant shape III, or the greater polymorph spell for +7 AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by either the form of the dragon III or giant form II spells for an additional +8 AP (select one per purchase). Physical ability scores are adjusted as normal for the spell.
+* The creature can assume any form allowable by the shapechange spell for +10 AP. Physical ability scores are adjusted as normal for the spell.
+
+**Flaws**
+* The creature can only transform into forms with a specific creature type and subtype (if not humanoid) (1 AP).
+* The creature can only transform into two specific forms, chosen when this ability is taken (2 AP).
+* The creature can only transform into one specific form, chosen when this ability is taken (3 AP).
+* The creature’s ability to change shape is situational or requires some material component (1 AP).
+
+**Format:** change shape (wolf, beast form I); **Location:** SQ, and in special abilities for creatures with a unique listing.
+
++++ Class Ability (EX, VARIES)
+**Prerequisite:** none; **Benefit:** The creature with this ability gains a single character class ability with a maximum equivalent level equal to the creature’s CR. The creature counts as a having the equivalent level in the class for the purposes of the class ability, but does not gain any other benefits of the class. This ability costs ½ the equivalent level taken, in AP (round up). The available class abilities are bardic performance (bard), channel energy (cleric), smite evil (paladin), smite good (antipaladin), or sneak attack (rogue).
+
+**Format:** bardic performance (20 rounds/day); **Location:** Special Attacks.
+
++++ Climb Speed (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability gains a climb speed equal to the 1/2 creature’s base speed and a +8 racial bonus on Climb checks. If the ability is supernatural, it becomes ineffective in an antimagic field, and the creature loses its ability to swim for as long as the antimagic effect persists.
+
+**Enhancements**
+* The creature’s climb speed is increased to its base speed for an additional +1 AP.
+
+**Format:** climb 30 ft.; **Location:** Speed.
+
++++ Compression (EX, 0 AP)
+**Prerequisite:** none; **Benefit:** The creature can move through an area as small as one-quarter its space without squeezing or one-eighth its space when squeezing.
+
+**Format:** compression; **Location:** Special Qualities.
+
++++ Constrict (EX, 1 AP)
+**Prerequisite:** grab; **Benefit:** A creature with this special attack can crush an opponent, dealing bludgeoning damage, when it makes a successful grapple check (in addition to any other effects caused by a successful check, including additional damage). The amount of damage is equal to the amount of damage caused by the creature’s melee attack used to grab.
+
+**Enhancements**
+* The creature adds 1.5 times their Strength modifier on constrict damage for an additional +1 AP, or double their Strength modifier for an additional +2 AP. If the creature’s Strength modifier is already multiplied by 1.5 to determine damage, then they deal double their Strength modifier on constrict damage for +1 AP.
+* The creature adds an additional die of damage (that is the same type as the base damage) for an additional +1 AP.
+* A creature that takes damage from constrict must succeed at on a Fortitude save (DC 10 + ½ the creature’s HD + creature’s Str modifier) or lose consciousness for 1 round for an additional +4 AP, 1d4 rounds for +8 AP, or 1d8 rounds for +12 AP.
+
+**Format:** constrict (1d8+6); **Location:** Special Attacks.
+
++++ Crush (EX, 5 AP)
+**Prerequisites:** Huge size or larger; **Benefit:** When flying, or jumping, the creature can land on foes as a standard action, using its whole body to crush them. Crush attacks are effective only against opponents three or more size categories smaller. A crush attack affects as many targets as fit in the creature’s space. Targets in the affected area must succeed on a Reflex save (DC 10 + ½ creature’s HD + creature’s Con modifier) or be pinned, automatically taking bludgeoning damage during the next round unless the creature moves off them. If the crushing creature chooses to maintain the pin, it must succeed at a combat maneuver check as normal. Pinned foes take damage from the crush each round if they don’t escape. A crush attack deals slam damage for the creature’s size plus 1-1/2 times the creature’s Strength bonus.
+
+**Enhancements**
+* The creature may crush targets that are two size categories smaller for an additional +2 AP or one size category smaller for an additional +4 AP.
+
+**Format:** crush; **Location:** Special Attacks
+
++++ Curse (SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability bestows a curse upon its enemies. A base curse inflicts a –2 penalty to AC, ability checks, attack rolls, saving throws, or skill checks (chosen when the ability is taken) to a foe within 30 feet that the creature possesses line of sight to. The curse allows a Will save (DC 10 + 1/2 cursing creature’s racial HD + creature’s Cha modifier), lasts for 1 minute, and can be removed through remove curse and similar effects. A curse that duplicates a witch hex (see below) has a save DC equal to 10 + ½ the creature’s HD + the creature’s Int modifier.
+
+**Enhancements**
+* The curse affects two statistics (AC, ability checks, attack rolls, saving throws, or skill checks) for an additional +2 AP, three statistics for +4 AP, four statistics for +6 AP, or all listed statistics for +8 AP.
+* The curse inflicts a –4 penalty for an additional +2 AP.
+* The effects of the curse are permanent until removed by a remove curse spell or similar effect for an additional +3 AP.
+* Instead of the normal effects, the curse instead mimics the effects of the blight, misfortune, or slumber witch hexes for an additional +2 AP. Multiple hex effect curses must be purchased separately.
+* Instead of the normal effects, the curse instead mimics the effects of the agony, nightmares, retribution, or waxen image witch major hexes for an additional +6 AP. Multiple hex effect curses must be purchased separately.
+* Instead of the normal effects, the curse instead mimics the effects of the death curse or eternal slumber witch grand hexes for an additional +12 AP. Multiple hex effect curses must be purchased separately.
+
+**Format:** curse name; **Location:** Special Attacks.
+
++++ Damage Reduction (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this special quality ignores damage from most weapons and natural attacks. Wounds heal immediately, or the weapon bounces off harmlessly (in either case, the opponent knows the attack was ineffective). The creature takes normal damage from energy attacks (even nonmagical ones), spells, spell-like abilities, and supernatural abilities.
+
+A certain kind of weapon can sometimes damage the creature normally, as noted below. Some monsters are vulnerable to magic weapons (any weapon with at least a +1 enhancement bonus), different types of damage (piercing, bludgeoning, or slashing), certain materials (adamantine, alchemical silver, or cold-forged iron), epic weapons (mythic weapons, weapons with at least a +6 enhancement bonus, or artifacts), or weapons aligned to certain alignments (good, evil, chaotic, or law). Attacks from weapons that are not of the correct type or made of the correct material have their damage reduced. When a damage reduction entry has a dash (—) after the slash, no weapon negates the damage reduction.
+
+Base damage reduction is 5/(bludgeoning, magic, piercing, or slashing), 2/(adamantine, silver, or cold iron), 2/(good, evil, chaotic, or law), 1/epic, or 1/—, chosen when the ability is taken.
+
+**Enhancements**
+* The creature’s damage reduction improves by one step on the following progression for an additional +2 AP: 1, 2, 5, 10, 15, and 20 for all base types but 1/—. Improving a base DR of 1/— costs an additional +3 AP per step. This enhancement may be taken multiple times.
+* The creature’s damage reduction can only be penetrated by a weapon that combines the base type and either bludgeoning, magic, piercing, or slashing for an additional +2 AP.
+* The creature’s damage reduction can only be penetrated by a weapon that combines the base type and either adamantine, silver, cold iron, good, evil, chaotic, or law for an additional +4 AP.
+
+**Flaws**
+* Add a weapon type that can also penetrate the creature’s damage reduction (1 AP).
+
+**Format:** DR 5/silver; **Location:** Defensive Abilities.
+
++++ Darkvision (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** Darkvision is the ability to see with no light source at all, out to a range of 60 feet. Darkvision is black and white only (colors cannot be discerned). It does not allow creatures to see anything that they could not see otherwise — invisible objects are still invisible and illusions are still visible as what they seem to be. Likewise, darkvision subjects a creature to gaze attacks normally. The presence of light does not spoil darkvision.
+
+**Enhancements**
+* The range of the creature’s darkvision increases to 90 feet for an additional +1 AP or 120 feet for +2 AP.
+* The creature can see perfectly in darkness of any kind, including darkness created by the deeper darkness spell for an additional +2 AP. This is noted as “see in darkness” in the creature’s senses.
+
+**Format:** darkvision 60 ft., see in darkness; **Location:** Senses.
+
++++ Death Throes (SU, 2 AP)
+**Prerequisites:** none; **Benefit:** When the creature is slain, its body explodes damaging anything around it. Anything within a 10-foot radius burst takes 1d6 points of physical (bludgeoning, slashing, piercing) or elemental (acid, cold, electricity, fire) damage per CR of the creature. A Reflex or Fortitude save (DC 10 + ½ the creature’s HD + creature’s Con modifier) halves the damage. The type of damage and save is chosen when the ability is purchased.
+
+**Enhancements**
+* The die type of damage is increased to 1d8 for an additional +2 AP, 1d10 for +4 AP, or 1d12 for +6 AP.
+* The range of the burst area increases to 30 feet for an additional +1 AP, 60 feet for +2 AP, or 100 feet for +3 AP.
+* The creature deals hit point damage (not dice of damage) equal to the creature’s CR x2 for an additional +1 AP, CR x3 for +2 AP, CR x4 for +3 AP, or CR x5 for +4 AP.
+* The damage dealt can be some combination of basic damage types at no additional cost. The damage type can be or include a more uncommon form of damage (such as sonic or negative energy) for an additional +1 AP.
+* On a failed save, creatures are blinded for 1 round for an additional +1 AP or 1d6 rounds for +2 AP. Creatures with the light blindness flaw are automatically blinded with no save.
+* The creature’s death throes deal no damage, but instead carry some additional ability, spell effect, or curse. The additional cost for a spell effect in AP is equal to the level of the spell. The save DC is equal to 10 + ½ the creature’s HD + the creature’s Cha modifier with the save type determined by the spell. If the spell does not normally offer a save, the curse effect allows a Reflex or Fortitude save. This effect can be removed by any normal means for removing the effect or curse. For an additional +4 AP, this effect is in addition to the normal damage for death throes. Spell effects can be altered with minor or major modifications (enhancement or flaws) similar to spell-like abilities.
+
+**Flaws**
+* The death throes affect only the creature that strikes the death blow (1 AP).
+
+**Format:** death throes; **Location:** Special Attacks
+
++++ Disease (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability spreads diseases to other creatures. A disease may infect through contact, inhalation, injury, or may be inherited (chosen when the ability is taken). The disease deals 1d4 ability damage to any non-Constitution ability score (chosen when the ability is taken), has an onset time of 1 day, a frequency of 1/day, and requires one successful save to cure. The Fortitude saving throw to resist or cure infection is DC 10 + ½ infecting creature’s racial HD + the creature’s Con modifier. Diseases can be removed through remove disease and similar effects.
+
+**Enhancements**
+* The damage increases to 1d6 for an additional +1 AP, 1d8 for +2 AP, 2d4 for +3 AP, 2d6 for +4 AP, or 2d8 for +5 AP.
+* The disease deals ability drain instead of damage for an additional +2 AP. Ability drain is permanent and can only be restored through magic.
+* The disease deals Constitution damage for an additional +1 AP.
+* The disease affects two ability scores instead of one for an additional +1 AP.
+* The disease is spread by one additional method of contagion (contact, inhalation, injury, or inherited) for an additional +1 AP or all methods of contagion for +3 AP.
+* The disease frequency is reduced to 8-hours for an additional +2 AP, 1-hour for +4 AP, 1-minute for +6 AP, or 1-round for +8 AP.
+* The disease onset is decreased to 1-hour for an additional +1 AP, 1-minute for +2 AP, or immediate for +3 AP.
+* The disease requires two consecutive saves to cure for an additional +2 AP, three consecutive saves for +3 AP, cannot be cured except through the remove disease spell for +4 AP, or can only be cured by a remove disease spell following a remove curse spell for +5 AP.
+* Creatures infected with the disease can transmit the disease to others for an additional +2 AP. The disease is spread by the same method(s) of contagion.
+
+**Flaws**
+* The ability damage is decreased to 1d3 (1 AP) or 1 (2 AP).
+* The disease frequency is increased to 1d4 or 3 days (1 AP), 1-week, 1-month, or 1-year (2 AP).
+* The disease onset time is increased to 1d6 days (1 AP) or 1d3 weeks or 1d3 months (2 AP).
+
+**Format:** Disease Name (Ex) Bite—injury; save Fort DC 15, onset 1d3 days, frequency 1 day, effect 1 Con damage, cure 2 consecutive saves; **Location:** Special Attacks and individual attacks.
+
++++ Distraction (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability can nauseate the creatures that it damages. Any living creature that takes damage from a creature with the distraction ability is nauseated for 1 round; a Fortitude save (DC 10 + 1/2 creature’s HD + creature’s Con modifier) negates the effect.
+
+**Format:** distraction (DC 14); **Location:** Special Attacks.
+
++++ Earth Glide (EX, 2 AP)
+**Prerequisite:** earth subtype, burrow speed; **Benefit:** When the creature burrows, it can pass through stone, dirt, or almost any other sort of earth except metal as easily as a fish swims through water. If protected against fire damage, it can even glide through lava. Burrowing leaves behind no tunnel or hole, nor does it create any ripple or other sign of its presence. A move earth spell cast on an area containing the burrowing creature flings it back 30 feet, stunning it for 1 round unless it succeeds on a DC 15 Fortitude save.
+
+**Enhancements**
+* The creature can burrow through stone, dirt, crystal, or metal for an additional +1 AP.
+
+**Format:** earth glide; **Location:** Speed.
+
++++ Energy Drain (SU, 2 AP)
+**Prerequisite:** none; **Benefit:** This attack saps a living opponent’s vital energy and happens automatically when a melee or ranged attack hits. Each successful energy drain bestows one negative level. If an attack that includes an energy drain scores a critical hit, it bestows twice the listed number of negative levels. A draining creature gains 5 temporary hit points for each negative level it bestows on an opponent. These temporary hit points last for a maximum of 1 hour. Negative levels remain until 24 hours have passed or until they are removed with a spell, such as restoration.
+
+If a negative level is not removed before 24 hours have passed, the affected creature must attempt a Fortitude save (DC 10 + 1/2 draining creature’s racial HD + creature’s Cha modifier). On a success, the negative level goes away with no harm to the creature. On a failure, the negative level becomes permanent. A separate saving throw is required for each negative level.
+
+**Enhancement**
+* The creature bestows 2 negative levels with a successful attack for an additional +3 AP, 3 negative levels for +6 AP, or 4 negative levels for +9 AP.
+
+**Flaw**
+* The creature does not gain temporary hit points from energy drain (1 AP).
+* The victim must be grappled before the creature can inflict a negative level (1 AP).
+
+**Format:** energy drain (2 levels, DC 18); **Location:** Special Attacks and individual attacks.
+
++++ Engulf (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature can engulf creatures in its path as part of a standard action. It cannot make other attacks during a round in which it engulfs. The creature merely has to move over its opponents, affecting as many as it can cover. Targeted creatures can make attacks of opportunity against the creature, but if they do so, they are not entitled to a saving throw against the engulf attack. Those who do not attempt attacks of opportunity can attempt a Reflex save (DC 10 + ½ the engulfing creature’s HD + creature’s Str modifier) to avoid being engulfed—on a success, they are pushed back or aside (target’s choice) as the creature moves forward. Engulfed opponents gain the pinned condition, are in danger of suffocating, are trapped within the creature’s body until they are no longer pinned, and may be subject to other special attacks from the creature.
+
+**Format:** engulf (DC 12, 1d6 acid and paralysis); **Location:** Special Attacks.
+
++++ Entrap (EX Or SU, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature has a ranged touch attack that restricts another creature’s movement, usually with a physical effect such as ice, mud, lava, or webs. The target of an entrap attack must make a Fortitude save (DC 10 + ½ entrapping creature’s HD + entrapping creature’s Constitution modifier) or become entangled for 1 minute. If a target is already entangled by this ability, a second entrap attack means the target must make a Fortitude save or become helpless for 1 minute. A target made helpless by this ability is conscious but can take no physical actions (except attempting to break free) until the entrapping material is removed. The target can use spells with only verbal components or spell-like abilities if it can make a DC 20 concentration check. An entangled creature can make a Strength check (at the same DC as the entrap saving throw DC) as a full-round action to break free; the DC for a helpless creature is +5 greater than the base saving throw DC. Entrap attacks have a base range of 30 feet.
+
+Destroying the entrapping material frees the creature. A base entrapping material has hardness 5 and 10 hit points.
+
+**Enhancements**
+* The duration of the entrapment is 10-minutes for an additional +1 AP, 1-hour for +2 AP, or permanent for +3 AP.
+* The hardness of the entrapping material increases to 10 for an additional +2 AP.
+* The hit points of the entrapping material increases by 10 for an additional +1 AP. This enhancement may be taken multiple times.
+* The range of the entrap attack is increased by 30 feet for every +1 AP spent.
+
+**Flaws**
+* The entrapping material has no hardness (1 AP).
+* The entrap ability can only be used as part of a melee touch attack (1 AP) or melee attack (2 AP).
+
+**Format:** entrap (DC 13, 1d10 minutes, hardness 5, hp 10); **Location:** special attacks and individual attacks.
+
++++ Evasion (EX, 4 AP)
+**Prerequisite:** none; **Benefit:** The creature has evasion, as the rogue ability of the same name.
+
+**Enhancements**
+* The creature gains improved evasion, as the advanced rogue talent of the same name for an additional +4 AP.
+
+**Format:** evasion; **Location:** Defensive Abilities.
+
++++ Fast Healing (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with the fast healing special quality regains 1 hit point per round. Except where noted here, fast healing is just like natural healing. Fast healing does not restore hit points lost from starvation, thirst, or suffocation, nor does it allow a creature to regrow lost body parts. It does not allow lost body parts to be reattached. Fast healing continues to function (even at negative hit points) until a creature dies, at which point the effects of fast healing end immediately.
+
+**Enhancements**
+* The creature’s fast healing improves by one step on the following progression for an additional +1 AP: 1, 2, 3, 5, 10, 15, 20, 25, and 30. This enhancement may be taken multiple times.
+* The creature can reattach lost body parts for an additional +2 AP or regrow lost body parts for an additional +4 AP.
+
+**Flaws**
+* The creature’s fast healing only operates under certain conditions, such as when the creature is submerged in water or within 30 feet of a creature suffering from a fear effect (1 AP).
+
+**Format:** fast healing 5; **Location:** hp.
+
++++ Fear (SU Or SP, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with the fear ability possesses a fear attack, fear cone, or fear ray (chosen when the ability is taken). Fear causes creatures affected to make a Will save (DC 10 + 1/2 fearsome creature’s racial HD + creature’s Cha modifier) or become shaken for 1 round.
+
+A fear attack affects any creature hit with the attack type. A fear cone affects all creatures in a 30-foot-cone. A fear ray affects a creature hit with a ranged touch attack. A fear cone or ray requires a standard action to use. This is a mind-affecting fear effect.
+
+**Enhancements**
+* The range of the fear effect (cone or ray) is increased to 50-feet for an additional +1 AP or 100-feet for +2 AP.
+* The duration of the fear effect increases to 1-minute for an additional +1 AP or 1-hour for +2 AP.
+* Creatures who fail their save become frightened instead of shaken for an additional +2 AP, or creatures become frightened on a failed save and shaken on a successful save for an additional +6 AP.
+* Creatures that fail their save against the fear effect are paralyzed for the duration for an additional +6 AP.
+* The fear effect is a 20-foot-radius aura instead of an attack, cone, or ray for an additional +1 AP. The range of the fear effect (aura) is increased to 30-feet for +2 AP, 50-feet for +3 AP, or 100-feet for +4 AP.
+
+**Format:** fear aura (30 ft., DC 17); **Location:** Aura.
+**Format:** fear cone (50 ft., DC 19); **Location:** Special Attacks.
+**Format:** fear; **Location:** Individual Attacks.
+
++++ Ferocity (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** A creature with ferocity remains conscious and can continue fighting even if its hit point total is below 0. The creature is still staggered and loses 1 hit point each round. A creature with ferocity still dies when its hit point total reaches a negative amount equal to its Constitution score. Creatures that do not possess a Constitution score may not possess the ferocity ability.
+
+**Enhancements**
+* The creature automatically stabilizes when reduced to below 0 hit points for an additional +1 AP.
+* The creature is not staggered when reduced to negative hit points for an additional +2 AP.
+* The creature remains alive and can continue to act for 1 round after any effect or damage results in its death for an additional +2 AP. It is not staggered for this final round of action.
+
+**Format:** ferocity; **Location:** Defensive Abilities.
+
++++ Flight (EX Or SU, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability can cease or resume flight as a free action. If the ability is supernatural, it becomes ineffective in an antimagic field, and the creature loses its ability to fly for as long as the antimagic effect persists. A creature has a base fly speed equal to its base speed and average maneuverability. A creature with a fly speed gains the Fly skill as a class skill.
+
+**Enhancements**
+* The creature’s fly speed is increased to its base speed x 1.5 for an additional +1 AP, base speed x2 for +2 AP, base speed x4 for +3 AP, or base speed x6 for +4 AP.
+* The creature’s maneuverability is improved to good for an additional +1 AP or perfect for +2 AP.
+
+**Flaws**
+* The creature has poor maneuverability (1 AP) or clumsy maneuverability (2 AP).
+
+**Format:** fly 30 ft. (average); **Location:** Speed.
+
++++ Freeze (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature can hold itself so still it appears to be inanimate and unthreatening (a statue, patch of fungus, etc.). The creature can take 20 on its Stealth check to hide in plain sight as this kind of inanimate object. Appropriate skill checks (such as Knowledge [nature] or Survival) may be optionally used to notice the creature.
+
+**Format:** freeze (Knowledge [nature]); **Location:** Special Qualities.
+
++++ Frightful Presence (EX, 2)
+Prerequisite: none; Benefit: This special quality makes a creature’s very presence unsettling to foes. Activating this ability is a free action that is usually part of an attack or charge. Opponents within range who witness the action may become shaken. The base range is 30-feet, and the duration is 5d6 rounds. This ability affects only opponents with fewer Hit Dice or levels than the creature. An affected opponent can resist the effects with a successful Will save (DC 10 + 1/2 frightful creature’s racial HD + creature’s Cha modifier). An opponent that succeeds on the saving throw is immune to that same creature’s frightful presence for 24 hours. On a failed save, the opponent is shaken, or panicked if they have 4 HD or fewer. Frightful presence is a mind-affecting fear effect.
+
+**Enhancements**
+* The range of the frightening presence is increased to 60-feet for an additional +1 AP, 100-feet for +2 AP, 200-feet for +3 AP, or 300-feet for +4 AP.
+
+**Format:** frightful presence (60 ft., DC 21); **Location:** Aura.
+
++++ Gaze (SU, VARIES)
+**Prerequisite:** none; **Benefit:** A gaze special attack takes effect when foes look at the creature. The effects of the gaze must mirror some non-beneficial targeted spell effect such as charm person or flesh to stone, and has a caster level equal to the creature’s HD. The gaze attack costs a number of APs equal to the equivalent spell-level of the effect. If the proposed gaze attack does not mimic an existing spell-effect, then assign it an equivalent spell-level for the purposes of AP cost.
+
+The effect operates out to a range of 30-feet and creatures are allowed a save per the spell description (DC 10 + 1/2 gazing creature’s racial HD + creature’s Cha modifier). If the spell does not normally allow a saving throw, the targets are allowed a Fortitude save. Each opponent within range of a gaze attack must attempt a saving throw each round at the beginning of his or her turn in the initiative order. Only looking directly at a creature with a gaze attack leaves an opponent vulnerable. Opponents can avoid the need to make the saving throw by not looking at the creature, in one of two ways.
+
+//Averting Eyes:// The opponent avoids looking at the creature’s face, instead looking at its body, watching its shadow, tracking it in a reflective surface, etc. Each round, the opponent has a 50% chance to avoid having to make a saving throw against the gaze attack. The creature with the gaze attack, however, gains concealment against that opponent.
+
+//Wearing a Blindfold:// The foe cannot see the creature at all (also possible to achieve by turning one’s back on the creature or shutting one’s eyes). The creature with the gaze attack gains total concealment against the opponent. A creature with a gaze attack can actively gaze as an attack action by choosing a target within range. That opponent must attempt a saving throw but can try to avoid this as described above. Thus, it is possible for an opponent to save against a creature’s gaze twice during the same round, once before the opponent’s action and once during the creature’s turn.
+
+Gaze attacks can affect ethereal opponents. A creature is immune to gaze attacks of others of its kind. Allies of a creature with a gaze attack might be affected. All the creature’s allies are considered to be averting their eyes from the creature with the gaze attack, and have a 50% chance to not need to make a saving throw against the gaze attack each round. The creature can also veil or cover itself, thus negating its gaze ability, but the gaze ability is otherwise always active.
+
+**Enhancements**
+* The gaze can be suppressed and resumed as a free action for an additional +1 AP.
+
+**Flaws**
+* The creature is not immune to its own gaze attack or the gaze attack of creatures of its kind. If it looks upon itself in a reflection, it is subject to its own gaze attack, but always counts as averting its eyes (2 AP).
+* The negative effects of the creature’s gaze can be removed by exposing the affected creature to some specific, but relatively common curative. The curative sometimes incorporates portions of the gazing creature’s body (1 AP).
+
+**Format:** gaze; **Location:** Special Attacks.
+
++++ Grab (EX, 1 AP)
+**Prerequisite:** natural attack; **Benefit:** Select one natural attack type. If a creature with this special attack hits with the indicated attack, it deals normal damage and attempts to start a grapple as a free action without provoking an attack of opportunity. Grab can only be used against targets of a size equal to or smaller than the creature with this ability. The creature has the option to conduct the grapple normally, or simply use the part of its body it used in the grab to hold the opponent. If it chooses to do the latter, it takes a –20 penalty on its CMB check to make and maintain the grapple, but does not gain the grappled condition itself.
+
+A successful hold does not deal any extra damage unless the creature also has the constrict special attack. If the creature does not constrict, each successful grapple check it makes during successive rounds automatically deals the damage indicated for the attack that established the hold. Otherwise, it deals constriction damage as well (the amount is given in the creature’s descriptive text). Creatures with the grab special attack receive a +4 bonus on combat maneuver checks made to start and maintain a grapple.
+
+**Enhancements**
+* The creature may attempt to grab creatures that are one size category larger for an additional +1 AP, or any size for +2 AP.
+* The creature does not gain the grapple condition when it grapples a foe at no penalty for an additional +5 AP.
+
+**Format:** grab; **Location:** individual attacks.
+
++++ Hatred (EX, 1 AP)
+**Prerequisites:** none; **Benefit:** The creature receives a +1 bonus on attack rolls against two creature subtypes, chosen when the ability is taken.
+
+**Enhancements**
+* The creature gains their hatred bonus to damage for an additional +1 AP.
+* The bonuses from hatred increase by +1 for each additional +1 AP spent.
+* The bonus from hatred applies to a single creature type and all subtypes for an additional +2 AP, or two creature types for +3 AP.
+
+**Flaws**
+* The creature only gains the hatred bonus against a single creature subtype (1 AP).
+
+**Format:** hatred; **Location:** Special Attacks
+
++++ Hold Breath (EX, 0 AP)
+**Prerequisite:** none; **Benefit:** The creature can hold its breath for a number of minutes equal to 6 times its Constitution score before it risks drowning.
+
+**Format:** hold breath; **Location:** Special Qualities.
+
++++ Immunity (EX Or SU, 5 AP)
+**Prerequisite:** none; **Benefit:** A creature with immunities takes no damage from listed sources. The base cost of immunity assumes broad or reaching scope such as elemental damage (acid, cold, electricity, or fire), effects that allow a Fortitude save, any mind-affecting effect, or a school of magic. A creature that is immune does not suffer from these effects, or any secondary effects that are triggered due to an immune effect. Each time the immunity ability is taken, it applies to a separate source.
+
+**Enhancements**
+* The creature is immune to all spells and spelllike abilities that allow spell resistance for an additional +3 AP. Some specific spells may bypass this ability. Every harmful spell that does so reduces the cost by 1 AP. Every beneficial spell or effect that does so raises the cost by an additional +1 AP.
+
+**Flaws**
+* The immunity is rarely encountered, such as (but not limited to) a school of magic, poison, sonic damage, or force affects (2 AP).
+* The immunity is extremely rare or from a relatively unthreatening effect, such as (but not limited to) a single spell or subschool of magic, disease, fear, or sleep effects (4 AP).
+
+**Format:** Immune acid, fire, paralysis; **Location:** Defensive Abilities.
+
++++ Improved Ability Score (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** Some creatures have higher ability scores than their role might suggest. Increase any one of the creature’s ability scores by +2. This increase has no modifier type and simply modifies the base ability score of the creature. This ability may be taken multiple times, but each time applies to a different ability score.
+
+When designing creatures with the Talented Bestiary, try to avoid the temptation to alter statistics unless it is necessary. Gross adjustments could cause the monster to have disproportional statistics for a given CR.
+
+**Enhancements**
+* Combat or skilled focus creatures may increase Strength, Dexterity, or Constitution by a further +2 for an additional +4 AP, or Intelligence, Wisdom, or Charisma by a further +2 for +2 AP.
+* Spellcaster focus creatures may increase Strength, Dexterity, or Constitution by a further +2 for an additional +2 AP, or Intelligence, Wisdom, or Charisma by a further +2 for +4 AP.
+
++++ Improved Tracking (EX, 1 AP)
+**Prerequisites:** none; **Benefit:** The creature takes no penalty to Survival checks when tracking and moving at any speed.
+
+**Format:** improved tracking; **Location:** SQ.
+
++++ Incorporeal (EX, 0 AP)
+**Prerequisite:** incorporeal subtype; **Benefit:** A creature with the incorporeal subtype automatically gains the incorporeal ability, a fly speed equal to its base speed, and loses its base speed. The fly speed begins with good maneuverability, and enhancements/flaws can be applied to it as normal. An incorporeal creature has no physical body. It can be harmed only by other incorporeal creatures, magic weapons or creatures that strike as magic weapons, and spells, spelllike abilities, or supernatural abilities. It is immune to all nonmagical attack forms. Even when hit by spells or magic weapons, it takes only half damage from a corporeal source (except for channel energy). Although it is not a magical attack, holy water can affect incorporeal undead. Corporeal spells and effects that do not cause damage only have a 50% chance of affecting an incorporeal creature. Force spells and effects, such as from a magic missile, affect an incorporeal creature normally.
+
+An incorporeal creature has no natural armor bonus but has a deflection bonus equal to its Charisma bonus (always at least +1, even if the creature’s Charisma score does not normally provide a bonus).
+
+An incorporeal creature can enter or pass through solid objects, but must remain adjacent to the object’s exterior, and so cannot pass entirely through an object whose space is larger than its own. It can sense the presence of creatures or objects within a square adjacent to its current location, but enemies have total concealment (50% miss chance) from an incorporeal creature that is inside an object. In order to see beyond the object it is in and attack normally, the incorporeal creature must emerge. An incorporeal creature inside an object has total cover, but when it attacks a creature outside the object it only has cover, so a creature outside with a readied action could strike at it as it attacks. An incorporeal creature cannot pass through a force effect.
+
+An incorporeal creature’s attacks pass through (ignore) natural armor, armor, and shields, although deflection bonuses and force effects (such as mage armor) work normally against it. Incorporeal creatures pass through and operate in water as easily as they do in air. Incorporeal creatures cannot fall or take falling damage. Incorporeal creatures cannot make trip or grapple attacks; nor can they be tripped or grappled. In fact, they cannot take any physical action that would move or manipulate an opponent or its equipment, nor are they subject to such actions. Incorporeal creatures have no weight and do not set off traps that are triggered by weight.
+
+An incorporeal creature moves silently and cannot be heard with Perception checks if it doesn’t wish to be. It has no Strength score, so its Dexterity modifier applies to its melee attacks, ranged attacks, and CMB. Nonvisual senses, such as scent and blindsight, are either ineffective or only partly effective with regard to incorporeal creatures. Incorporeal creatures have an innate sense of direction and can move at full speed even when they cannot see.
+
+**Format:** incorporeal; **Location:** Defensive Abilities.
+
++++ Jet (EX, 1 AP)
+**Prerequisite:** swim speed; **Benefit:** The creature can swim as a full-round action at its base swim speed plus 200 feet. It must move in a straight line while jetting, and does not provoke attacks of opportunity when it does so.
+
+**Format:** jet 200 ft.; **Location:** Speed.
+
++++ Lifesense (SU, 2 AP)
+**Prerequisite:** none; **Benefit:** The creature notices and locates living creatures within 60-feet, just as if it possessed the blindsight ability.
+
+**Enhancements**
+* The range of the creature’s lifesense is increased to 120 feet for an additional +1 AP, or 300 feet for +2 AP.
+
+**Format:** lifesense; **Location:** Senses.
+
++++ Low-Light Vision (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with low-light vision can see twice as far as a human in starlight, moonlight, torchlight, and similar conditions of dim light. It retains the ability to distinguish color and detail under these conditions.
+
+**Format:** low-light vision; **Location:** Senses.
+
++++ Multiweapon Mastery (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature never takes penalties on its attack rolls when fighting with multiple weapons.
+
+**Enhancements**
+* The creature can use a natural attack it possesses as a primary attack in addition to making a full attack with multiple weapons for +1 AP.
+
+**Format:** multiweapon mastery; **Location:** Special Attacks.
+
++++ Natural Attacks (0 AP)
+**Prerequisite:** none; **Benefit:** Most creatures possess one or more natural attacks (attacks made without a weapon). These attacks fall into one of two categories, primary and secondary attacks. Primary attacks are made using the creature’s full base attack bonus and add the creature’s full Strength bonus on damage rolls.
+
+Secondary attacks are made using the creature’s base attack bonus –5 and add only 1/2 the creature’s Strength bonus on damage rolls. If a creature has only one natural attack, it is always made using the creature’s full base attack bonus and adds 1-1/2 the creature’s Strength bonus on damage rolls. This increase does not apply if the creature has multiple attacks but only takes one. If a creature has only one type of attack, but has multiple attacks per round, that attack is treated as a primary attack, regardless of its type. Table: Natural Attack Base Damage by Size lists some of the most common types of natural attacks and their classifications.
+
+Creatures with natural attacks and attacks made with weapons can use both as part of a full attack action (although often a creature must forgo one natural attack for each weapon clutched in that limb, be it a claw, tentacle, or slam). Such creatures attack with their weapons normally but treat all their natural attacks as secondary attacks during that attack, regardless of the attack’s original type.
+
+The Damage Type column refers to the sort of damage that the natural attack typically deals: bludgeoning (B), slashing (S), or piercing (P). Some attacks deal damage of more than one type, depending on the creature. In such cases, all the damage is considered to be of all listed types for the purpose of overcoming damage reduction.
+
+Some fey, humanoids, monstrous humanoids, and outsiders do not possess natural attacks. These creatures can make unarmed strikes, but treat them as weapons for the purpose of determining attack bonuses, and they must use the two-weapon fighting rules when making attacks with both hands. See Table: Natural Attack Base Damage by Size for typical damage values for natural attacks by creature size.
+
+Note a creature may take any number of attacks with the same attack type, which should be limited by CR and average damage output. Different attack types (primary or secondary) must be purchased separately. It is generally considered more appropriate for a creature to take an even number of attacks of a single attack type beyond the first (so a bite and 2 claws instead of 3 bites or claws). However, exceptions exist for creatures with an odd number of appendages (such as the xorn).
+
+**Table: Natural Attack Base Damage by Size**
+||~ Attack ||~ Fine ||~ Dim. ||~ Tiny ||~ Sm. ||~ Med. ||~ Lg. ||~ Huge ||~ Garg. ||~ Col. ||~ Damage Type ||~ Attack Type ||
+|| Bite || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || 4d6 || B/S/P || Primary || 
+|| Claw || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || B/S || Primary || 
+|| Gore || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || 4d6 || P || Primary || 
+|| Hoof, Tentacle, Wing || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || B || Secondary || 
+|| Pincers, Tail Slap || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || 4d6 || B || Secondary || 
+|| Slam || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || B || Primary || 
+|| Sting || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || P || Primary || 
+|| Talons || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || S || Primary || 
+|| Other || — || 1 || 1d2 || 1d3 || 1d4 || 1d6 || 1d8 || 2d6 || 2d8 || B/S/P || Secondary || 
+
+**Enhancements**
+* The creature gains an additional primary natural attack type for an additional +1 AP. This enhancement may be taken multiple times, each time the creature gains a new type of primary natural attack. A creature that takes multiple attacks with a single attack type does not need to pay any additional AP.
+* The creature gains an additional secondary natural attack type for no additional cost. This enhancement may be taken multiple times, each time the creature gains a new type of secondary natural attack.
+* The creature’s effective size increases by one category for the purposes of natural attack damage for an additional +2 AP, or by two size categories for +5 AP.
+* The creature applies x1.5 its Strength modifier to damage with a primary natural attack (or x2 if it only takes a single attack) or its Strength modifier to damage with a secondary natural attack for an additional +1 AP. The creature applies twice its Strength modifier to a primary natural attack for +2 AP. The creature cannot apply more than twice its Strength to attacks.
+* The creature either increases its critical threat rating by 1 (typically to 19-20) or increases an attack’s critical multiplier by 1 (typically to x3) for an additional +2 AP. This does not stack with any other ability that increases critical threat range or multipliers, such as the Improved Critical feat. This ability may be taken multiple times.
+* The natural attacks of the creature bypass damage reduction as if they were magic for an additional +1 AP, or any single type of material or alignment-based damage reduction for +2 AP. This ability can be taken multiple times, each time it allows the creature to bypass an additional type of damage reduction with natural attacks. Attacks that penetrate adamantine damage reduction also ignore object hardness.
+
+**Flaws**
+* If the creature is Large size or larger, one of the creature’s natural attack types has at least 5 feet less reach than normal for a creature of its size (1 AP).
+* The creature’s primary attack is treated as a secondary attack (1 AP).
+* The creature’s attack type does damage as a creature of one or more size categories smaller (1 AP).
+
+**Format:** bite +5 (1d6+1), 2 claws +5 (1d4+2), 4 tentacles +0 (1d4+1); **Location:** Melee and Ranged.
+
++++ Natural Invisibility (EX Or SU, 5 AP)
+**Prerequisite:** none; **Benefit:** This ability is constant — the creature remains invisible at all times, even when attacking. As this ability is inherent, it is not subject to the invisibility purge spell. Against foes that cannot pinpoint it, the creature gains a +20 bonus on Stealth checks when moving, or +40 when standing still.
+
+**Format:** natural invisibility; **Location:** Defensive Abilities.
+
++++ Negative Energy Affinity (EX, 0 AP):
+**Prerequisite:** none; **Benefit:** The creature is alive but is healed by negative energy and harmed by positive energy, as if it were an undead creature.
+
+**Format:** negative energy affinity; **Location:** Defensive Abilities
+
++++ Paralysis (EX Or SU, 4 AP)
+**Prerequisite:** natural attack; **Benefit:** One of the creature’s natural attacks can render creature’s hit immobile. Paralyzed creatures cannot move, speak, or take any physical actions. The creature is rooted to the spot, frozen and helpless. Paralysis works on the body, and a character can resist it with a Fortitude saving throw (DC 10 + 1/2 paralyzing creature’s racial HD + creature’s Con modifier). Unlike hold person and similar effects, a paralysis effect does not allow a new save each round. A winged creature flying in the air at the time that it is can’t swim and may drown. The base duration of the paralysis is 1 round.
+
+**Enhancements**
+* The duration of the paralysis is increased to 1d4+1 rounds for an additional +2 AP, 1d4+1 minutes for +4 AP, 1-hour for +6 AP, or permanent for +8 AP.
+* Paralysis is a touch attack for an additional +2 AP.
+
+**Flaws**
+* Elves and other creatures immune to sleep are immune to the creature’s paralysis (1 AP).
+* Creatures affected by the paralysis may attempt a new save each round to end the effect (1 AP).
+* Paralyzation requires the creature to be grappled (1 AP).
+
+**Format:** paralysis (1d4+1 rounds, DC 18); **Location:** Special Attacks and individual attacks.
+
+++++ Note on Discretion
+Certain monster abilities can be exceedingly dangerous, especially at low levels or in combination with other abilities. It always falls to the Game Master’s discretion on whether their party can handle a specific monster… whether it is crafted with this system or a published creature from the Pathfinder Roleplaying Game: Bestiary.
+
+Paralysis is an excellent case example on how this system can be used to create creatures tailor-made to murder an entire party. The cost for the paralysis ability takes into account the prevalence of the power, even among low-CR monsters. However, when combined with the coup de grace rules and a group of monsters, this can be a recipe for total party kill. Just because the Talented Bestiary rules allow a GM to build a CR 1 monster with a dozen paralyzing secondary natural attacks, doesn’t mean it’s an excuse to do so. Consider carefully before employing certain monster powers, and consider player character abilities. A ghoul is a deadly adversary, and a group of ghouls is terrifying. However, a few elves or clerics can make one significantly easier to manage.
+
++++ Poison (EX Or SU, 2 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability can poison those it attacks. A poison can affect creatures through injury and deals 1d4 ability damage to any non-Constitution ability score (chosen when the ability is taken), has an immediate onset, a frequency of 1/round for 2 rounds, and requires 1 save to cure. The saving throw to resist the poison is a Fortitude save (DC 10 + 1/2 poisoning creature’s racial HD + creature’s Con modifier).
+
+Poisons can be removed through neutralize poison and similar effects. The creature may possess multiple methods for delivering a poison (such as purchasing it as both an inhaled for a breath weapon and injury for a bite) for no additional cost.
+
+**Enhancements**
+* The damage increases to 1d6 for an additional +1 AP, 1d8 for +2 AP, 2d4 for +3 AP, 2d6 for +4 AP, or 2d8 for +5 AP.
+* The poison deals ability drain instead of damage for an additional +2 AP. Ability drain is permanent and can only be restored through magic.
+* The poison deals Constitution damage for an additional +1 AP.
+* The poison affects two ability scores instead of one for an additional +2 AP.
+* The poison frequency is increased to 1/round for 4 rounds for +2 AP, 1/round for 6 rounds for +3 AP, or 1/round for 10 rounds for +4 AP.
+* The poison requires two consecutive saves to cure for an additional +1 AP, three consecutive saves for +2 AP, or cannot be cured except through the neutralize poison spell for +3 AP.
+* The poison is an inhaled poison and anyone within the creature’s reach is automatically exposed for an additional +3 AP. See the breath weapon ability for delivering poison as a breath weapon.
+* The poison is a contact poison that can be delivered with touch attacks or any physical contact, but has a base onset time of 1-minute for an additional +1 AP or immediate onset for +2 AP.
+* Each time the creature fails a save against the poison, they take 2d6 acid, cold, electricity, or fire damage for an additional +2 AP. The elemental damage may be increased by 2d6 for each additional +1 AP spent.
+* The poison deals no ability score damage but renders the target unconscious as the sleep spell for 1-minute on a failed save for an additional +1 AP, 1d3 hours for +2 AP, or 2d4 hours for +3 AP. This effect in addition to the ability damage inflicted by the poison for an additional +3 AP.
+
+**Flaws**
+* The ability damage is decreased to 1d3 (1 AP), 1d2 (2 AP), or 1 (3 AP).
+* The poison must be ingested to be effective. All onset and frequency times are changed from rounds to minutes (2 AP).
+* An injury poison’s frequency is increased from rounds to minutes (1 AP).
+* The poison’s frequency is 1 round (1 AP).
+
+**Format:** Poison Name (Ex) Sting—injury; save Fort DC 22, frequency 1/round for 6 rounds, effect 1d4 Con, cure 2 consecutive saves; **Location:** Special Attacks and individual attacks.
+
++++ Pounce (EX, 4 AP)
+**Prerequisite:** none; **Benefit:** When a creature with this special attack makes a charge, it can make a full attack (including rake attacks if the creature also has the rake ability).
+
+**Format:** pounce; **Location:** Special Attacks.
+
++++ Powerful Charge (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** Select one of the creature’s natural attacks. Whenever the creature charges, it deals twice the number of damage dice with the selected natural attack plus 1-1/2 times its Strength bonus.
+
+**Enhancement**
+* The creature deals twice its Strength bonus in damage when using powerful charge for an additional +1 AP.
+
+**Format:** powerful charge (gore, 4d8+24); **Location:** Special Attacks.
+
++++ Pull (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability can choose to make a free combat maneuver check with a successful attack. If successful, this check pulls a creature 5 feet plus 5 feet for every 5 that the creature exceeds the target’s CMD. This ability only works on creatures of a size equal to or smaller than the pulling creature. Creatures pulled in this way do not provoke attacks of opportunity and stop if the pull would move them into a solid object or creature. This ability must be tied to one of the creature’s natural attacks or abilities that require an attack roll.
+
+**Enhancements**
+* The creature can pull creatures of any size for an additional +1 AP.
+* The creature pulls targets 10 feet plus 10 feet for every 5 the creature exceeds the target’s CMD for an additional +2 AP.
+
+**Format:** pull (tentacle, 10 ft.); **Location:** Special Attacks and individual attacks.
+
++++ Push (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with the push ability can choose to make a free combat maneuver check with a successful attack (often a slam attack). If successful, this check pushes a creature directly away 5 feet plus 5 feet for every 5 that the creature exceeds the target’s CMD, as with a bull rush. This ability only works on creatures of a size equal to or smaller than the pushing creature. Creatures pushed in this way do not provoke attacks of opportunity and stop if the push would move them into a solid object or creature.
+
+**Enhancements**
+* The creature can push creatures of any size for an additional +1 AP.
+* The creature can push targets 10 feet plus 10 feet for every 5 that the creature exceeds the target’s CMD for an additional +2 AP.
+
+**Format:** push (slam, 10 feet); **Location:** Special Attacks and individual attacks.
+
++++ Quadruped (EX, 0 AP)
+**Prerequisite:** none; **Benefit:** The creature has four legs. This gives it a +4 bonus to CMD to resist trip attacks and increases its base speed (see Speed universal monster ability). However, creature’s larger than Medium size have their reach decreased by 5 feet for a creature of their size (a Colossal-sized creature’s reach is decreased by 10 feet).
+
+**Enhancements**
+* The creature possesses six (or more) legs and the bonus to resist trip attacks increases by +2 for each additional +1 AP spent.
+* The creature’s reach is not decreased for an additional +1 AP.
+
+**Format:** 10 (14 vs. trip); **Location:** CMD
+
++++ Racial Save DC (EX, 1 AP)
+**Prerequisites:** none; **Benefit:** One of the creature’s abilities that offers a saving throw gains a +1 racial bonus to the save DC. This ability can be taken multiple times, each time it adds an additional +1 bonus to one saving throw DC. When designing creatures with the Talented Bestiary, try to avoid the temptation to alter save DCs unless it is necessary. Gross adjustments could cause the monster to have disproportional statistics for a given CR.
+
++++ Racial Skill Modifier (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature receives a +2 racial bonus to any one skill. If this ability is taken so that the skill bonus only applies in conditional situations, then the bonus improves to +4. Craft, Knowledge, and Profession are purchased for specific type and grant a +4 bonus. This ability may be taken multiple times. The AP limit by CR applies for each individual skill bonus, not for the total of all racial skill modifiers. Creatures with the skilled focus pay ½ cost for racial skill modifiers (minimum 1 AP).
+
+**Enhancements**
+* The creature applies a different ability score modifier to the skill than normal in certain situations for an additional +1 AP. For example, applying Strength modifiers to Acrobatics checks made to jump. For an additional +2 AP the alternative ability score applies to all ability checks with the skill.
+
+**Format:** +16 Acrobatics when jumping; **Location:** Racial Modifiers
+
++++ Rake (EX, 3 AP)
+**Prerequisite:** quadruped; **Benefit:** A creature with this special attack gains extra natural attacks when it grapples its foe. In addition to the options available to all grapplers, a monster with the rake ability gains two free natural attacks that it can use only against a grappled foe. The bonus and damage caused by these attacks are normal for a creature of its size. A monster with the rake ability must begin its turn already grappling to use its rake — it can’t begin a grapple and rake in the same turn.
+
+**Enhancements**
+* The creature gains four natural attacks when raking for an additional +3 AP or six natural attacks for +6 AP.
+
+**Flaws**
+* The additional attack damage is for a creature of one size category smaller (1 AP) or two size categories smaller (2 AP).
+* The additional attacks are treated as secondary attacks regardless of the form they take (1 AP).
+
+**Format:** rake (2 claws +8, 1d4+2); **Location:** Special Attacks.
+
++++ Reach (EX, 2 AP)
+**Prerequisite:** none; **Benefit:** One of the creature’s natural attacks is capable of extending or reaching further than normal for a creature of its size. The natural attack has its reach extended by 5 feet per 2 AP spent. If the creature is Colossal in size, it can increase both space and reach by 5 feet for every 2 AP spent, or just space for every 1 AP spent.
+
+**Format:** 0 ft. (5 ft. with tail); **Location:** Reach
+
++++ Regeneration (EX, 3 AP)
+**Prerequisite:** none; **Benefit:** A creature with this ability is difficult to kill. Creatures with regeneration heal 1 hit point of damage per round, as with fast healing, but they cannot die so long as their regeneration is still functioning (although creatures with regeneration still fall unconscious when their hit points are below 0). Fire and acid cause a creature’s regeneration to stop functioning on the round following the attack. During this round, the creature does not heal any damage and can die normally.
+
+Attack forms that don’t deal hit point damage are not healed by regeneration. Regeneration also does not restore hit points lost from starvation, thirst, or suffocation. Regenerating creatures can regrow lost portions of their bodies and can reattach severed limbs or body parts if they are brought together within 1 hour of severing. Severed parts that are not reattached wither and die normally.
+
+A creature must have a Constitution score to have the regeneration ability.
+
+**Enhancements**
+* The creature’s regeneration improves by one step on the following progression for an additional +1 AP: 1, 2, 3, 5, 10, 15, 20, 30, and 40. This enhancement may be taken multiple times.
+* The creature loses one weakness that nullifies regeneration for an additional +2 AP. The creature’s regeneration has no method to bypass it for an additional +5 AP.
+* Trade fire or acid for one of the following methods to bypass the regeneration for no additional AP cost: adamantine, cold, cold iron, electricity, or silver. Trade fire or acid for one of the following methods to bypass the regeneration for an additional +1 AP (weapons and spells): chaos, evil, good, or law. Trade fire or acid for a more unusual effect (such as necromancy spells) for an additional +3 AP.
+
+**Flaws**
+* The creature gains an additional weakness that nullifies regeneration (1 AP).
+
+**Format:** regeneration 5 (fire, acid); **Location:** hp.
+
++++ Rend (EX, 5 AP)
+**Prerequisite:** two or more natural attacks; Benefit: If the creature hits with two or more natural attacks in 1 round, the creature can deal additional damage, but no more than once per round. The additional damage is equal to the damage caused by one of the attacks plus 1-1/2 the creature’s Strength bonus.
+
+**Format:** rend (2 claws, 1d8+9); **Location:** Special Attacks.
+
++++ Resistance (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** A creature with this special quality ignores 5 points of damage of the indicated type each time it takes damage of that kind (acid, cold, electricity, or fire).
+
+**Enhancements**
+* The creature’s resistance increases to 10 for an additional +1 AP, 15 for +2 AP, 20 for +3 AP, or 30 for +4 AP.
+
+**Flaws**
+* The creature’s resistance is an energy type that is more rarely encountered, such as sonic or negative energy (1 AP).
+
+**Format:** Resist acid 10; **Location:** Defensive Abilities.
+
++++ Rock Catching (EX, 1 AP)
+**Prerequisite:** Large size or larger, rock throwing; **Benefit:** The creature can catch Small, Medium, or Large rocks (or projectiles of similar shape). Once per round, a creature that would normally be hit by a rock can make a Reflex save to catch it as a free action. The DC is 15 for a Small rock, 20 for a Medium one, and 25 for a Large one. (If the projectile provides a magical bonus on attack rolls, the DC increases by that amount.) The creature must be aware of the attack to make a rock catching attempt.
+
+**Enhancements**
+* The creature gains a +4 racial bonus on its Reflex save when catching a rock with rock catching for an additional +1 AP.
+
+**Format:** rock catching; **Location:** Defensive Abilities.
+
++++ Rock Throwing (EX, 3 AP)
+**Prerequisite:** slam attack; **Benefit:** This creature is an accomplished rock thrower and has a +1 racial bonus on attack rolls with thrown rocks. A creature can hurl rocks up to two categories smaller than its size; for example, a Large hill giant can hurl Small rocks. A “rock” is any large, bulky, and relatively regularly shaped object made of any material with a hardness of at least 5. The creature can hurl the rock up to five range increments. Damage from a thrown rock is twice the creature’s base slam damage plus 1-1/2 its Strength bonus. The base range of a thrown rock is 30 feet for a Medium-sized or smaller creature or 100 feet for a Large-sized or larger creature.
+
+**Enhancements**
+* The range of the thrown rock is increased by 40 feet per +1 AP spent.
+
+**Format:** rock throwing (140 ft.); **Location:** Special Attacks (damage is listed in Ranged attack).
+
++++ Scent (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** This special quality allows a creature to detect approaching enemies, sniff out hidden foes, and track by sense of smell. Creatures with the scent ability can identify familiar odors just as humans do familiar sights. The creature can detect opponents within 30 feet by sense of smell. If the opponent is upwind, the range increases to 60 feet; if downwind, it drops to 15 feet. Strong scents, such as smoke or rotting garbage, can be detected at twice the ranges noted above. Overpowering scents, such as skunk musk or troglodyte stench, can be detected at triple normal range.
+
+When a creature detects a scent, the exact location of the source is not revealed — only its presence somewhere within range. The creature can take a move action to note the direction of the scent. When the creature is within 5 feet of the source, it pinpoints the source’s location.
+
+A creature with the scent ability can follow tracks by smell, making a Wisdom (or Survival) check to find or follow a track. The typical DC for a fresh trail is 10 (no matter what kind of surface holds the scent). This DC increases or decreases depending on how strong the quarry’s odor is, the number of creatures, and the age of the trail. For each hour that the trail is cold, the DC increases by 2. The ability otherwise follows the rules for the Survival skill. Creatures tracking by scent ignore the effects of surface conditions and poor visibility.
+
+**Enhancements**
+* The creature’s scent is effective out to a range of 90-feet for an additional +1 AP, 180-feet for +2 AP, or up to a mile for +4 AP.
+
+**Flaws**
+* The creature’s scent is only effective against a single type of source, such as metal or blood (2 AP).
+
+**Format:** scent; **Location:** Senses.
+
++++ Serpentine (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature has a snake-like body and method of locomotion, or otherwise moves without requiring legs. This reduces the creature’s base speed by 10 feet, but makes it immune to trip attacks. Creature’s larger than Medium size have their reach decreased by 5 feet for a creature of their size (a Colossal-sized creature’s reach is decreased by 10 feet).
+
+**Enhancements**
+* The creature’s reach is not decreased for an additional +1 AP.
+
+**Format:** 10 (can’t be tripped); **Location:** CMD
+
++++ Sound Mimicry (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** The creature perfectly imitates certain sounds or even specific voices. The creature makes a Bluff check opposed by the listener’s Sense Motive check to recognize the mimicry, although if the listener isn’t familiar with the person or type of creatures mimicked, it takes a –8 penalty on its Sense Motive check. The creature has a +8 racial bonus on its Bluff check to mimic sounds (including accents and speech patterns, if a voice mimic) it has listened to for at least 10 minutes. The creature cannot duplicate the effects of magical abilities (such as bardic performance or a harpy’s captivating song), though it may be able to mimic the sound of those abilities. This ability does not allow the creature to speak or understand languages it doesn’t know.
+
+**Format:** sound mimicry (voices); **Location:** Special Qualities.
+
++++ Speed (EX, 0 AP)
+**Prerequisite:** none; **Benefit:** A Medium sized or larger biped has a base speed of 30 feet. A Medium sized or larger quadruped has a base speed of 40 feet. Small-sized and smaller creatures have a base speed of 20 feet, or 30 feet for quadrupeds.
+
+**Enhancements**
+* The creature’s base speed increases by 10 feet for an additional +1 AP. This enhancement can be taken multiple times.
+
+**Flaws**
+* The creature’s base speed is reduced by 10 feet, minimum 0 feet (1 AP). Points gained from this flaw may be spent on alternate movement types (burrow, climb, or flight). Use the creature’s unreduced base speed to calculate alternate movement type speeds. This flaw may be taken multiple times.
+
++++ Spell-Like Abilities (SP, VARIES)
+**Prerequisite:** none; **Benefit:** Spell-like abilities are magical and work just like spells (though they are not spells and so have no verbal, somatic, focus, or material components). They are suppressed in an antimagic field and are subject to spell resistance if the spell the ability is based on would be subject to spell resistance.
+
+Spell-like abilities can be purchased for 1 AP per spell-level (0-level spells cost 0 AP before enhancements). The base limit on how often the spell-like ability can be used is 3/day. Using the spell-like ability is a standard action and doing so provokes attacks of opportunity. It is possible to make a concentration check to use a spell-like ability defensively and avoid provoking an attack of opportunity, just as when casting a spell. A spell-like ability can be disrupted just as a spell can be. Spelllike abilities cannot be used to counterspell, nor can they be counterspelled.
+
+A constant spell-like ability, or one that can be used at will, has no use limit. Reactivating a constant spell-like ability is a swift action. If a constant spell-like ability requires concentration, the creature is treated as having always concentrated for the maximum duration.
+
+For creatures with spell-like abilities, a designated caster level defines how difficult it is to dispel their spell-like effects and to define any level-dependent variables (such as range and duration) the abilities might have. The creature’s caster level never affects which spell-like abilities the creature has. Sometimes the given caster level is lower than the level a spellcasting character would need to cast the spell of the same name. The base caster level is equal to the creature’s HD. The saving throw (if any) against a spell-like ability is 10 + the level of the spell the ability resembles or duplicates + the creature’s Charisma modifier.
+
+Some spell-like abilities duplicate spells that work differently when cast by characters of different classes. A monster’s spell-like abilities are presumed to be the sorcerer/wizard versions. If the spell in question is not a sorcerer/wizard spell, then default to cleric, druid, bard, paladin, ranger, or any other spellcasting class, in that order. This order also determines the spell level of the spell-like ability for the purposes of AP cost.
+
+A creature’s maximum AP per ability per CR applies to each individual spell-like ability and not the sum of all spell-like abilities (before adjustments due to focus). Spell-like abilities cost ½ the normal AP cost (round up) for creatures with a spellcaster focus. Spell-like abilities cost ⅔ the normal AP cost (round up) for creatures with the skilled focus. These reductions apply to each spell-like ability to determine the maximum AP that can be spent on the individual spell-like ability. Apply the discount to the sum of all the creature’s spell-like abilities.
+
+**Enhancements**
+* If the spell-like ability is an abjuration or divination spell, it can be made constant for an additional +2 AP. Any non-instantaneous spell can be made constant for an additional +6 AP.
+* The spell-like ability can be used more than 3 times per day for an additional +1 AP, or at will for +2 AP.
+* The spell’s effects are improved in some minor but notable manner for an additional +1 AP. If the spell’s effects are improved in a considerable manner, it costs an additional +3 AP.
+* The caster level of a spell-like ability is increased to some level higher than the creature’s HD (maximum 20th) for an additional +1 AP, or all the creature’s spell-like abilities are increased for +3 AP.
+
+**Flaws**
+* The spell-like ability is usable 1/day (1 AP), 1/ week (2 AP), or 1/year (3 AP).
+* The spell-like ability requires a full-round action to activate (1 AP).
+* The creature’s caster level for all spell-like abilities is lower than its Hit Dice (1 AP) or less than half its Hit Dice (2 AP).
+* The spell’s effects are decreased or limited in some notable manner (1 AP).
+* The spell-like ability is only available when two or more (2 AP) or three or more (4 AP) creatures with the spell-like ability with this restriction are within 10 feet of each other and contribute an action to the spellcasting. If a suite of spelllike abilities is purchased with this flaw, the discount is applied to each. Use the minimum caster level and ability score modifier to cast any of the spell-like abilities included, or the highest caster level and ability score modifier of the creatures contributing.
+* The spell-like ability can only be used if certain conditions are met, such as (but not limited to) being used only at the request of another creature or when the caster has access to fuel sources (or material components) (1 AP).
+
+**Format:** At will—burning hands (DC 13); **Location:** Spell-Like Abilities.
+
+++++ Hag Covens
+Hag covens are one of the more complex examples of monster spell-like abilities. A hag coven functions when three or more hags are within 10 feet of each other and spend a full round action spellcasting. They can then cast any of the following spell-like abilities: animate dead, baleful polymorph, blight, bestow curse, clairaudience/ clairvoyance, charm monster, commune, control weather, dream, forcecage, mind blank, mirage arcana, reincarnate, speak with dead, veil, and vision. Each of these spell-like abilities would be purchased separately for each hag. Every spell-like ability purchased receives a discount of 1 AP for requiring a full round action and 4 AP for requiring three or more creatures for it to function. This comes to a total of 37 AP (25 AP for the skilled focus or 19 AP for the spellcaster focus). Extremely powerful hags might possess less (or even no) restrictions on these spell-like abilities. Perhaps a particularly ruthless hag learns a dark ritual to gain power through sacrificing the rest of her coven, or ancient hags simply possess superior powers. The suite of coven spell-like abilities costs 83 AP (55 AP for the skilled focus or 42 AP for spellcaster focus) if only two hags are required. A single incredibly powerful hag could cast all the spell-like abilities without requiring a coven for 115 AP (77 AP for the skilled focus or 58 AP for the spellcaster focus).
+
++++ Spellcasting (SP, VARIES)
+**Prerequisites:** spellcaster focus (arcane or divine); **Benefit:** The spellcaster gains a number of known spells and spells per day as a spellcasting character class with a maximum level equal to the creature’s CR. The creature gains no other benefits of the spellcasting class unless a class feature is necessary for spellcasting (such as a witch’s familiar or a wizard’s spellbook). The creature uses whatever casting ability is appropriate for the spellcasting class as their casting ability (for the purposes of maximum spell-level that can be cast and spell DCs). The spellcasting classes available for this ability are alchemist, bard, cleric, druid, inquisitor, magus, oracle, paladin, ranger, sorcerer, summoner, witch, and wizard, but a creature must have the spellcasting (arcane) focus to cast spells as an arcane spellcasting class or the spellcasting (divine) focus to cast spells as a divine spellcasting class.
+
+Spellcasting costs ½ the level of the equivalent spellcasting character class in AP (after any enhancements or flaws). The spellcasting ability may not be taken multiple times.
+
+//Wiki Note:// If using Spheres of Power, purchasing spellcasting may instead grant magical talents and a spell pool as if using the appropriate sphere archetype for the chosen spellcasting class. Creatures that gain spherecasting this way may choose to use either the arcane or divine focus.
+
+**Enhancements**
+* The creature adds the spell-list of one other spellcasting class available to their spell-list for an additional +4 AP or any spell-list for +8 AP.
+
+**Flaws**
+* The creature only gains spellcasting from one of the following classes: paladin or ranger (2 AP). The creature must have a divine spellcasting focus.
+* The creature only gains spellcasting from one of the following classes: alchemist (extracts), bard, inquisitor, magus, or summoner (1 AP)
+
+**Format:** 1st—bless (2); **Location:** Spells Prepared or Spells Known
+
+++++ Note On Spells
+There are a lot of spells available for a monster to cast, but many of them are not a good idea. Some involve significant increases to armor class or other combat-pertinent traits that are meant for PCs. When a PC wizard casts mage armor and shield, they need those boosts to survive. However, when a monster casts mage armor and shield it is usually on top of an armor class already appropriate for its challenge rating. A further +8 AC might get them well out of the reasonable range for a party to defeat. There are many other spell-like abilities that might make a monster an unfair challenge. Just because you can give a monster quickened heal 3/day, divine power, and righteous might... doesn’t mean that you should. It is incredibly easy to make a monster an overwhelming threat with a few choice spells. It is recommended that such spells be avoided when crafting a monster, even if they are cheap to take. You are the GM, and often the greatest challenge in being a GM is not killing the PCs.
+
++++ Spell Resistance (EX, 3 AP)
+**Prerequisite:** none; **Benefit:** A creature with spell resistance can avoid the effects of spells and spell-like abilities that directly affect it. A creature’s spell resistance is equal to 11 + the creature’s CR. To determine if a spell or spell-like ability works against a creature with spell resistance, the caster must make a caster level check (1d20 + caster level). If the result equals or exceeds the creature’s spell resistance, the spell works normally, although the creature is still allowed a saving throw.
+
+**Enhancements**
+* The creature’s spell resistance is equal to 16 + the creature’s CR for an additional +2 AP.
+
+**Flaws**
+* The creature’s spell resistance is equal to 6+ the creature’s CR (2 AP).
+
+**Format:** SR 18; **Location:** Defensive Abilities.
+
++++ Split (EX, 7 AP)
+**Prerequisite:** none; **Benefit:** The creature splits into two identical copies of itself if subject to one of the following attacks or effects: bludgeoning damage, elemental damage (acid, cold, electricity, or fire), piercing damage, or slashing damage. The creature is immune to the damage type. Each copy has half the original’s current hit points (rounded down). A creature reduced below 10 hit points cannot be further split and can be killed normally.
+
+**Enhancements**
+* The creature has two attacks or effects that cause it to split for an additional +3 AP or three attacks or effects for an additional +6 AP.
+
+**Flaws**
+* The creature must sustain damage from a single attack or effect of the appropriate type equal to at least ¼ its maximum hit points (1 AP) or ½ its maximum hit points (2 AP) in order to split.
+
+**Format:** split (piercing and slashing); **Location:** Defensive Abilities.
+
++++ Stench (EX, 3 AP)
+**Prerequisite:** none; **Benefit:** A creature with the stench special ability secretes an oily chemical that nearly every other creature finds offensive. All living creatures (except those with the stench special ability) within 30 feet must succeed on a Fortitude save (DC 10 + 1/2 stench creature’s racial HD + creature’s Con modifier) or be sickened for 1 round.
+
+Creatures that successfully save cannot be affected by the same creature’s stench for 24 hours. A delay poison or neutralize poison spell removes the effect from the sickened creature. Creatures with immunity to poison are unaffected, and creatures resistant to poison receive their normal bonus on their saving throws.
+
+**Enhancements**
+* The duration of the stench is increased to 10 rounds for an additional +1 AP, or 10 minutes for an additional +2 AP.
+* The stench causes creatures to become nauseated instead of sickened for an additional +5 AP, or the stench causes creatures to become nauseated on a failed save and sickened on a successful save for an additional +8 AP.
+
+**Format:** stench (DC 15, 10 rounds); **Location:** Aura.
+
++++ Strangle (EX, 1 AP)
+**Prerequisite:** none; **Benefit:** An opponent grappled by the creature cannot speak or cast spells with verbal components.
+
+**Format:** strangle; **Location:** Special Attacks.
+
++++ Stun (EX Or SU, 5 AP)
+**Prerequisites:** none; **Benefit:** The creature can deliver powerful stunning blows. A creature struck by the selected attack must make a Fortitude save (DC 10 + ½ the creature’s HD + creature’s Strength modifier) or be stunned for 1 round.
+
+**Enhancements**
+* The duration of the stun effect is increased to 1d4 rounds for an additional +3 AP or 1d6 rounds for +6 AP.
+
+**Flaws**
+* The creature is only dazed on a failed save (2 AP).
+* The creature must be struck twice in one round to save versus the stun effect.
+
+[[include talented-monster-creation-2]]
+[[include talented-monster-creation-3]]
