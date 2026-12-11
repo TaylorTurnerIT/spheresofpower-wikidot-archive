@@ -1,0 +1,390 @@
+title:Old Time
+[[module CSS]]
+.noselect {
+  -webkit-touch-callout: none; /* iOS Safari */
+    -webkit-user-select: none; /* Safari */
+     -khtml-user-select: none; /* Konqueror HTML */
+       -moz-user-select: none; /* Firefox */
+        -ms-user-select: none; /* Internet Explorer/Edge */
+            user-select: none; /* Non-prefixed version, currently
+                                  supported by Chrome and Opera */
+}
+[[/module]]
+
+[[div class="noselect" style="float:right; width: 20%; padding: 0 2%"]]
+[[=]]
+[[image http://spheresofpower.wikidot.com/local--files/test-page/Spheres_of_Power.jpg link="https://www.drivethrurpg.com/product/129448/Spheres-of-Power?affiliate_id=549120"]]
+**Spheres of Power**
+$19.99
+----
+[[/=]]
+[[/div]]You can alter the flow of time itself.
+
++* Alter Time [Core]
+The base Time sphere grants you two ways to alter time. All alter time effects require a standard action to activate unless otherwise stated and have a range of touch. Effects that target an area are centered on you. Effects maintained through concentration require you to remain within Close range of the target or location after placing the effect.
+
+++++* Haste [Core]
+You grant the target the ability to make an extra attack at its highest BAB whenever it makes a full attack action. This effect is not cumulative with similar effects, such as that provided by a speed weapon, nor does it actually grant an extra action, so it cannot be used to cast a second sphere effect or otherwise take an extra action in the round. [[div class="noselect" style="float:right; width: 20%; padding: 0 2%"]]
+[[=]]
+[[image http://spheresofpower.wikidot.com/local--files/test-page/The_Chronomancer's_Handbook.jpg link="https://www.drivethrurpg.com/product/258760/The-Chronomancers-Handbook?affiliate_id=549120"]]
+**The Chronomancer's Handbook**
+$4.99
+----
+[[/=]]
+[[/div]]You must concentrate to maintain this effect, but may spend a spell point as a free action to allow it to remain for 1 round per caster level without concentration.
+
+When using the haste ability, you may choose to grant the target an extra attack of opportunity instead of an extra attack on their full attack actions. For every 5 caster levels you possess, you grant the target one additional attack of opportunity. All other costs and restrictions of the haste ability apply as normal.
+
+++++* Slow [Core]
+You cause the target to become staggered, allowing it to only take a single move action or standard action on its turn, but not both (Will negates). You must concentrate to maintain this effect, but may spend a spell point as a free action to increase its duration to 1 round per caster level without concentration. If a slow and haste ability are used on the same creature, the second caster must pass a magic skill check. On a failure the target is unaffected. On a success, the effects counter each other, leaving neither in place.
+
+When using the slow ability, you may choose to prevent the target from making attacks of opportunity for the duration of the effect instead of causing them to be staggered. All other costs and restrictions of the slow ability apply as normal.
+
+Some Time talents are marked (time). These talents grant you additional alter time abilities.
+----
++* Time Sphere Talents
+
+++++* Age Object
+You may touch an object, aging or restoring it. Attended objects are permitted a Will save to negate this ability. Unless noted, the chosen effect persists for as long as you concentrate, or for 1 minute per caster level if you spend an additional spell point. Applications with a duration may be dismissed as an immediate action. Choose from the following effects:
+* **Restore** - As an instantaneous effect, you may spend a spell point when targeting an object with the broken condition to restored it to the form it previously had, removing the broken condition. This does not restore any charges to limited use items nor restore expended alchemical items. This option can also be used to counter or dispel the other applications of this talent with requiring a magic skill check.
+* **Rewind Enchantment** - You return the object to the state it was in before it was enchanted. Make a magic skill check against the item’s magic skill defense. If successful, the object becomes non-magical. This has no effect on artifacts.
+* **Spoilage** - As an instantaneous effect, you may cause an amount of food sufficient to feed 1 Medium creature per caster level to spoil or cause an equal amount of spoiled food to return to a palatable state. This does not remove other changes made to the food, such as adding poison or magical effects unless you spend a spell point and succeed on a magic skill check against the poison or effect’s DC. Restoring the food does not prevent future spoilage.
+* **Weather** - The object if shifted to its future state, reducing its hardness by your caster level.
+
+If you possess the Group Time talent, you may target multiple objects, but the same effect must be applied to each.
+
+++++* Augment Healing
+When you use haste or slow on a creature (or group of creatures, such as with the Group Time talent), you may spend an extra spell point to augment the natural healing abilities of all affected targets. With haste, you can grant them fast healing equal to 1 + 1 per 5 caster levels you possess for the duration of the effect.
+
+With slow, you can suspend the target’s natural healing abilities, preventing any fast healing or regeneration they may possess for the duration of the effect. Magical or extraordinary healing from other sources continues to function as normal. A creature whose regeneration can’t be suppressed or ignored (such as the tarrasque) is immune to this effect.
+
+++++* Delay Pain
+As an immediate action, when an ally or object with your natural reach (or within Time sphere range, if you possess the Ranged Time talent) would take damage or be subject to any effect, you may spend a spell point to delay the onset of that damage and/or effect until the end of the creature’s next turn (for creatures and attended objects) or the caster’s next turn (for unattended objects). The delayed damage and/or effect is incurred with at this time, though is subject to any changes to immunity, resistances, etc. A given effect or instance of damage cannot be delayed more than once. Unwilling creatures and objects attended by unwilling creatures require a successful touch attack and are allowed a Will save to negate this delay.
+
+If you spend an additional spell point as part of using this ability, you may partially delay ability damage, ability drain, and hit point damage further, causing the creature to receive half (round up) of the damage or drain at the end of its next turn and the remainder at the end of the following turn.
+
+++++* ##000000|Group Time [Core]##
+When targeting creatures with an alter time effect, you may spend an extra spell point to affect up to 1 additional creature per 2 caster levels (minimum: 1) within range. All targets must be affected by the same alter time effect. Alternately, you may spend an extra spell point to double the size of an alter time effect that targets an area.
+
+++++* ##000000|Improved Haste [Core]##
+When you use haste on a target, that target also gains a 30 feet enhancement bonus (to a maximum of twice the subject’s normal speed) to all forms of movement. The target also gains a +1 bonus to attack rolls, as well as a +1 Dodge bonus to AC and Reflex saves.
+
+++++* ##000000|Improved Slow [Core]##
+When you use slow on a target, that target also has its movement speed halved and suffers a -1 penalty to attack rolls, AC, and Reflex saves.
+
+++++* ##000000|Ranged Time [Core]##
+Your alter time effects gain a range of Close. You may select this talent multiple times. Each time it is selected, you may increase the range by one level (Close to Medium, Medium to Long). Increasing the range beyond Close also increases the range at which you may maintain an effect through concentration.
+
+++++* Retroactive Preparation
+As a standard action, you may spend a spell point to edit the past, retroactively obtaining a generic object worth less than 100 gp per caster level. The object immediately appears on your person or in a container or extradimensional space attended by you. The cost of the item is immediately deducted from the wealth (usually coins, but can be nonmagical gemstones or other nonmagical objects used for trade) you currently carry.
+
+You cannot obtain an object worth more than you have the wealth to purchase. The object must be one that would have been available in a settlement you have visited within the past 1 week per caster level.
+
+++++* Second Chance
+As an immediate action, you may spend a spell point to allow any creature currently benefiting from one of your alter time effects to reroll a saving throw they just failed. They must accept the new result even if it is worse than the original roll.
+
+++++* Store Time
+You may activate this power as a swift action to store actions for future use for the next three rounds, or as long as you concentrate; you may alternatively spend an additional spell point to maintain this effect for 1 round per caster level. On your turn, you may expend a standard, move, or swift action. Before the end of your next turn, you gain an extra action of the stored type as a free action. Stored standard actions may be used for either move or standard actions as normal. Unspent actions are lost at the end of your next turn. If you spend a spell point as part of activating this talent, you may store the action for a number of rounds equal to your casting ability modifier (minimum 2 rounds). You may touch a willing creature as a free action on your turn to grant the stored action to that creature. Ranged Time increases the distance at which this transfer functions.
+
+If you possess Group Time, you may target multiple creatures, granting each of them the benefits of this ability for as long as you concentrate, or for 1 round per caster level if you spend an additional spell point. You may not store more than one action with this ability at a time.
+
+++++* Temporal Trap
+You may spend a spell point to place an alter time effect onto an adjacent, unoccupied 5-ft. square. If the alter time effect normally requires you to spend 1 or more spell points, that cost is added to the cost to create a temporal trap. Any creature who steps onto the square activates the alter time effect; if it is normally a targeted ability, the creature is immediately affected by that ability, though they are allowed a saving throw as normal, if appropriate. If the alter time effect normally creates an area effect, the square itself is used as the center of that effect (even if it would normally be centered on the caster) and all creatures within the area are immediately affected by the ability, making saves as normal if appropriate. Any alter time effect with a duration longer than instantaneous lasts for 1 round per caster level, regardless of its normal duration, though you may dismiss it on your turn as a free action.
+
+You may only have 1 active temporal trap at a time; placing a second trap deactivates the first. Temporal traps may be made permanent with the permanency spell or ritual; permanent temporal traps do not count against your total number of active traps and automatically reset after their duration expires.
+
+When used with an ability that includes a variable cost, such as the Time Clone talent, the cost must be paid up front; if the cost is insufficient to affect the creature that triggers this effect, the trap is not activated. If the variable cost is greater than required to affect the triggering creature, the excess spell points are wasted but the trap and effect otherwise occur as normal.
+
+You may select this talent multiple times, increasing the number of temporal traps you may have active at once by 1 each time you do so.
+
+++++* Time Strike
+As a standard action, you may make a single weapon attack in conjunction with using an alter time effect that targets a single creature. Any creature damaged by the attack is also subjected to the alter time effect. This attack can be be used with the Spell Attack feat (from Champions of the Spheres).
+
+++++* Time Zone
+You may target an area with your (time) effects. Choose one of the following shapes:
+* **Globe:** Radius of up to 10 ft. + 5 ft. per 2 caster levels centered on you. This effect radiates from a central point, and cannot extend through walls. You may choose to exclude yourself from the effect.
+* **Wall:** You may arrange your alter time as up to three 10-ft. cubes, +1 cube per caster level. You must be able to perceive all areas your alter time will inhabit. You must occupy a space in or adjacent to one of the cubes.
+
+You may imbue this area with a single alter time ability that targets creatures. You may not apply (time) talents that target areas. Creatures that enter or begin their turn in this area are affected as if targeted by an alter time ability that targets individual creatures. If leaving the area, the effects last until the start of the creature’s next turn. If the alter time ability allows a saving throw, the creature must make it the first time each round it enters or begins its turn within the area.
+
+You must concentrate to maintain this effect, but may spend a spell point as a free action to allow it to remain for 1 round per caster level without concentration. Alter time abilities, such as haste, cannot be extended beyond this duration. If you possess the Ranged Time talent, the selected area may be anywhere with range and does not have to be centered on or adjacent to you, but the effect cannot extend beyond your Ranged Time range.
+
+----
++* Time Talents
+
+++++* ##000000|After Image (time) [Core]##
+You may cause a target to bleed through time, blurring their image so that they appear to be in multiple places at once. This grants the target concealment (20% miss chance) against attacks, +5% per 3 caster levels to a maximum of 50%. This is a blur effect, and may be counteracted by abilities that specify they can see through them. Opponents that cannot see the subject ignore this penalty, although fighting an unseen opponent carries penalties of its own.
+
+This effect lasts as long as you concentrate, although you may spend a spell point as a free action to allow this effect to remain for 1 minute per caster level without concentration.
+
+++++* ##000000|Age (time) [Core]##
+You may spend a spell point to increase or decrease a target’s age by 1 category (Unwilling creatures make a Fortitude save to negate). This adds or removes penalties to physical ability scores but does not add or remove bonuses to mental ability scores. You may move the target 1 age category older or younger, plus an additional category for every 5 caster levels possessed.
+
+This cannot cause the target to die of old age, nor become so young they were never born. This effect lasts as long as you concentrate, but you may always spend a spell point as a free action to allow this effect to continue for 1 minute per caster level without concentration. The effects of different age categories are cumulative (thus, a target moved from young adult to venerable would suffer a -6 penalty to all physical ability scores).
+
+**Table: Age Categories**
+||~ Age Category ||~ Physical Penalties (Age penalties accumulate) || 
+|| Child || -1 size category, -2 to all physical ability scores || 
+|| Youth || -1 to all physical ability scores || 
+|| Young Adult ||  none || 
+|| Middle Age || -1 to all physical ability scores || 
+|| Old Age || -2 to all physical ability scores || 
+|| Venerable || -3 to all physical ability scores || 
+
+++++* Broken Time (time)
+You cause time to move at an unnatural pace around the target for as long as you concentrate, jumping and skipping in distorted shudders unless they succeed at a Will saving throw. Targets who fail their saving throw take a penalty on all skill checks equal to 1/2 your caster level and must succeed on a concentration check against your MSD to cast a spell; failing this concentration check means the spell fails and the effort is wasted. You may spend a spell point to allow this effect to continue for 1 round per caster level without concentration.
+
+Creatures affected by this ability may make a new Will saving throw each round to attempt to end its effects.
+
+++++* Causality (time)
+You may spend a spell point to pull causality from an alternate timeline, making cause follow effect rather than the other way around. The target or targets must pass a Will save or suffer 1d8 bludgeoning damage per 2 caster levels and fall prone. The cause of this damage could be a falling rock, the target tripping over something, or any other random occurrence (the details are left to the GM).
+
+++++* ##000000|Eject (time) [Core]##
+You may spend a spell point to attempt to eject a target from time itself for 1 round per caster level (Will negates). The target disappears completely and cannot be the target of any damage or effect while it is vanished. When the effect ends, the target returns in the exact spot it disappeared from (or the closest unoccupied square). From the target’s perspective no time has passed, and any effect already on the target with a duration (such as magic or poison) continues as if the time spent ejected simply hadn’t happened.
+
+++++* ##000000|Fast Time (time) [Core]##
+You may spend a spell point to accelerate time within a 10 ft radius burst, + 5 ft per 5 caster levels. All effects that are in effect within this area or on a creature within this area have their duration decreased by 1 round per caster level. This affects magic (spells, sphere abilities, etc.), poisons, diseases, etc., but does not grant extra actions to the targets within this area or provide any other benefit. In the case of effects that target areas, only the effect contained within fast time’s area is accelerated. Unwilling targets (including allies if they choose) are allowed a Will save to negate this effect for themselves or area effects originating from them. You can choose whether or not to affect yourself with your own fast time.
+
+++++* Lethargy (time)
+You may spend a spell point and make a melee touch attack (or a ranged touch attack with the Ranged Time talent) to cause a target within reach to experience a massive amount of time in a single instant, rendering them exhausted unless they succeed at a Fortitude saving throw. Targets who are already fatigued or exhausted fall asleep.
+
+Sleeping creatures are helpless. Slapping or wounding awakens a sleeping creature, but normal noise does not. Awakening a creature is a standard action (an application of the aid another action), and unless the target has gotten at least 30 minutes of sleep, they awaken exhausted.
+
+++++* Rapid Response (time)
+You grant the target a competence bonus to initiative checks equal to 1/2 your caster level (minimum 1) and the ability to act in the surprise round even if they fail their Perception check to notice the presence of foes. You must concentrate to maintain this effect, but may spend a spell point to allow it to remain for 10 minutes per caster level without concentration.
+
+You may take this talent up to three times; the second time you take this talent, affected targets also gain evasion (or improved evasion if they already have evasion) and a +2 competence bonus on Reflex saving throws. The third time you take this talent, affected targets also gain uncanny dodge (or improved uncanny dodge if they already have uncanny dodge) as a rogue of your caster level and increase the competence bonus on Reflex saving throws to +4.
+
+++++* ##000000|Repetition (time) [Core]##
+You may spend a spell point to momentarily extend time for a target, allowing them to take extra care when performing an action. This allows the target to take 20 on a Strength or Dexterity-based skill check without increasing the time required to perform the action, even if stress or distractions would normally prevent the target from taking 10 or taking 20.
+
+This may only be used on skill checks that take no more than 1 round to perform. If using this ability on yourself and only yourself, you may use this ability as a swift action. You cannot use this ability as a swift action in this manner if combining it with the Group Time talent.
+
+++++* ##000000|Retry (time) [Core]##
+As an immediate action, you may spend 2 spell points to force a target to redo their turn (Will negates if unwilling). The target is returned to where their turn began, and any skill checks, attack rolls, movement, attacks of opportunity, etc. that occurred during their turn become as if they never happened. The target may perform the same actions again (remaking any rolls required by such actions), or they may choose completely different actions. If you choose to redo your own turn in this manner, you do not recover the action or spell points spent using this ability.
+
+++++* ##000000|Shift Time (time) [Core]##
+You may spend a spell point to grant the target the ability to immediately take a standard, move, or swift action if they choose. Any target who takes an action with this ability loses that action for their next turn. You may use this ability on yourself and only yourself as a swift action, or a free action if you choose to take a swift action with this ability. You cannot use this ability as a swift or free action in this manner if combining it with the Group Time talent. A creature cannot benefit from Shift Time more than once per round.
+
+++++* Slow Time (time)
+You may spend a spell point to decelerate time within a 10-ft.radius burst, +5 ft. per 5 caster levels.
+
+All effects that are active within this area or on a creature within this area have their duration extended by 1 round per caster level, to a maximum extended duration of twice the effect’s normal duration (so an effect that normally only lasts for 1 round could not be extended in this manner for more than 1 additional round). This affects magic (spells, sphere abilities, etc.) poisons, diseases, etc., but does not prevent creatures within the area from taking actions as normal. In the case of effects that target areas, only the portion of the effect contained within slow time’s area is decelerated. Unwilling targets (including allies if they so choose) are allowed a Will save to negate this effect for themselves or area effects originating from them. You can choose whether or not to affect yourself with your own slow time. Slow time counters the effects of fast time within its affected area and vice versa.
+
+++++* ##000000|Steal Time (time) [Core]##
+You may spend a spell point to attempt to erase a target’s turn from existence. The target is dazed for 1 round (Will negates). If successful, you immediately gain an additional standard action. An individual target cannot suffer the effects of this ability more than once per round. Even if you successfully target multiple creatures in the same round with this ability (such as through the Group Time talent), you cannot gain more than a single standard action in a round in this manner.
+
+++++* Time Bubble (time)
+You may spend a spell point to create a bubble of distorted time around yourself that extends outward in a 15-ft. radius sphere, +5 ft. per 5 caster levels you possess. This sphere lasts for 1 round per caster level and moves with you, remaining centered around you at all times. Time passing within this sphere moves at a different rate than time outside, granting all creatures within the sphere partial concealment from attacks originating from outside the sphere. If a creature occupies a space both within the sphere and without (such as a Large or larger creature), creatures within the sphere do not gain partial concealment against its attacks, but the creature takes 1d8 damage per two caster levels as its body is torn apart by conflicting temporal forces. This damage occurs when the creature first enters the spaces within and without the time bubble, and at the start of their turn each round they remain within the affected area. Creatures cannot be damaged by this effect more than once per round. You may spend an additional spell point when you create this sphere to apply the effects of the haste or slow abilities (including the effects from Improved Haste or Improved Slow) to all creatures within the sphere’s affected area; you may choose at the time of casting whether or not to subject yourself to these additional effects.
+
+++++* Time Clone (time)
+You draw a version of the target from an alternate timeline to assist you on the battlefield by spending a number of spell points equal to 1/2 the target’s total Hit Dice (minimum 1). Activating this ability informs the caster of how many spell points it will cost for their intended target; if they do not have enough spell points, the action is wasted but no spell points are spent.
+
+This copy lasts for a number of rounds equal to 1/2 your caster level and appears in a square adjacent to the target and acts immediately on your turn, moving and acting as you direct it (a free action). The copy shares all of the target’s statistics (including current spell points after the talent is used and other limited-use abilities), movement speeds, and abilities, including equipped items (but not consumable or limited use items such as potions, wands, and scrolls), but its tether to this timeline is tenuous and the copy instantly vanishes if it takes any damage or fails a saving throw against any spell or effect. Any items the time clone may have possessed instantly disappear when the target is destroyed or when the duration of this effect ends. You must succeed on a melee touch attack (or a ranged touch attack if you possess the Ranged Time talent) to use this ability on an unwilling target, and they are allowed a Will saving throw against this effect; on a successful saving throw this ability fails and any spell points spent on it are wasted.
+
+Time clones created with this talent cannot create additional time clones or similar copies of themselves.
+
+++++* ##000000|Time Freeze (time) [Core]##
+You may spend one spell point to freeze all activity within a 10 ft radius burst, + 5 ft per 5 caster levels. If used as a readied action, this can stop ranged attacks or instantaneous magical effects (such as destructive blasts), but in the case of effects that target areas, only the effect contained within the time freeze’s area is stopped. Unwilling targets (including allies if they choose) are allowed a Will save to negate this effect for themselves or effects originating from them (attacks, magic, etc.). You can choose whether or not to affect yourself with your own time freeze.
+
+All affected objects and creatures within this area cannot act for 1 round, neither can they be acted upon (moved, dealt damage to, etc.). Once the effect is in place, non-affected creatures can enter the area of effect without incident, so long as they don’t disturb an affected creature or object. After one round has passed, everything within the area is unfrozen; creatures resume moving, ranged attacks hit the square they were targeting, and blast effects resolve as normal.
+
+++++* Timeline Bridge (time)
+By connecting the target to versions of themselves that exist in alternate timelines, you grant the target an insight bonus on all Knowledge checks equal to 1/2 your caster level and the ability to make such checks untrained. You must concentrate to maintain this effect, but may spend a spell point to allow it to remain for 1 minute per caster level without concentration. As an immediate action, you may spend a spell point to end this effect on the target and apply the insight bonus to their AC against a single attack or to a single saving throw by giving them a surge of revelation from a version of themselves that has already survived the attack or effect in another timeline.
+
+----
+
++* [*http://spheresofpower.wikidot.com/old-sphere-focused-feats#time-feats Old Time Feats]
+Click the header above to visit the Sphere-Focused Feats page. This section includes feats that directly improve or rely upon this sphere.
+
+----
+
++* [*http://spheresofpower.wikidot.com/old-advanced-talents#advanced-time-talents Old Advanced Time Talents]
+Click the header above to visit the Advanced Talents page. This page includes talents that are more powerful than the ones presented on this page - but remember, Advanced Talents are only available with GM permission.
+
+----
+
++* [*http://spheresofpower.wikidot.com/old-casting-traditions#time-drawbacks Old Time Drawbacks]
+Click the header above to see the Sphere-Specific Drawbacks for this sphere. If you're using the optional Casting Tradition rules, Drawbacks allow you to acquire one or more bonus talents in a sphere in exchange for a limit on using this sphere.
+
+----
+
++* Archetypes Specializing In Time
+
+++* -[[[Old Chronomancer]]]
+Chronomancers are Symbiats who gain psionic control over time and space.
+
+++* -##00c000|[[[Old Clockstopper]]] [CS]##
+Clockstoppers are Gunslingers who hasten and slow time to improve their skills.
+
+++* -##00c000|[[[Old Epoch-Walker]]] [CS]##
+Epoch-Walkers are Soulknives who add temporal energy to their mind blades.
+
+++* -[[[Old Fracture]]]
+Fractures are Fighters who have learned to move in and out of time to react faster than anyone believed possible.
+
+++* -##00c000|[[[Old Hasted Blade]]] [CS]##
+Hasted Blades are Swashbucklers who hasten themselves and slow their enemies through rapid, time-altering strikes.
+
+++* -##00c000|[[[Old Temporal Trapper]]] [CS]##
+Temporal Trappers are Rangers who learn to set time-altering traps on the battlefield.
+
+++* -##00c000|[[[Old Time Knight]]] [CS]##
+Time Knights are Paladins who protect the timestream from evil forces that would disrupt it.
+
+++* -[[[Old Time Stalker]]]
+Time Stalkers are Slayers who eventually learn how to negate the negative effects of time magic.
+
+++* -[[[Old Time Thief]]]
+Time Thieves are Rogues who have learned how to steal time itself from their opponents and render them unable to act.
+
+----
+
++* Wild Magic
+
+++++* Wild Magic Generator
+[[html]]
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    }
+    #container {
+    width: 90%;
+    margin: 90px auto;
+    padding: 10px;
+    border: 1px solid #606060;
+    }
+    .alignleft {
+    float: left;
+    }
+    .alignright {
+    float: right;
+    }
+</style>
+<div id="container">
+    <p class="alignjustify" id="randomResult">&nbsp;</p>
+    <button class="alignleft" id="button">Trigger Time Wild Magic</button>
+    <div style="clear: both;"></div>
+</div>
+<script>
+    function randString(){
+        return stringArray[~~(rand()*stringArray.length)];
+    }
+    function randText(){
+        var tx = randString();
+        var txt = document.createTextNode(tx);
+        var sp = document.createElement('span');
+        sp.appendChild(txt);
+        randomResult.innerHTML = '';
+        randomResult.appendChild(sp) = tx;
+    }
+    rand = Math.random;
+    stringArray = ['1: All hostile creatures within long range shift randomly and rapidly though time, imposing a 50% miss chance on all attacks against them. This lasts for 1d6 rounds.', '2: The caster sees a glimpse of the ancient past. The next time he is called upon to make a Knowledge (history) check (before 1 day per caster level passes), he does so with an insight bonus equal to the caster level.', '3: For 1 minute, affected creatures may not concentrate on any effect.', '4: The caster takes a number of points of ability damage to his casting attribute equal to the caster level/4 (minimum 1) of the effect, even if he would normally be immune to ability damage.', '5: The caster makes a single magical check against all Time sphere effects within medium range to dispel them as if using the Counterspell feat. This is resolved after the triggering effect.', '6: The casting time increases by 2 steps.', '7: All allied creatures within close range of the target must succeed on a Will save or be slowed for 1d6 rounds.', '8: The effect fails and the action is lost. Spell points or spell slots are not lost.', '9: The effect fails and the action is lost. Spell points or spell slots are lost.', '10: The caster is frozen in time as the Time Freeze talent for 1d4 rounds.', '11: All ongoing effects on the caster have their remaining durations halved.', '12: All allied creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do.', '13: All creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level enhancement bonus to all movement speeds for 10 minutes per caster level.', '14: The casting time decreases by 2 steps.', '15: For 1 minute, the caster may not concentrate on any effect.', '16: Roll again on the Universal wild magic table.', '17: The caster is fatigued.', '18: The perception of the caster is stuck in the past, imposing a -4 penalty on initiative and a -2 penalty on attack rolls and Will saves for 1 round per caster level.', '19: All creatures within long range shift randomly and rapidly though time, imposing a 50% miss chance on all attacks and effects targeting them. This lasts for 1d6 rounds.', '20: The caster takes 1d4 Constitution damage even if he would normally be immune to ability damage. Creatures without a Constitution score instead take Charisma damage.', '21: The weather within a 1-mile radius area centered on the caster suddenly changes to whatever it was 6 months previously for 1 day per caster level. This effect remains stationary.', '22: (Combat) For 10 rounds the personal timestream of the caster is scrambled. At the start of each turn he must rolls 1d6 and apply the result to that round: 1 - dazed, 2 - gains an extra standard action, 3 - staggered for 1 round, 4 - gains an extra move action, 5 - loses his standard action, but may take 2 swift actions, 6 - gains an extra standard action, but loses a move and a swift action.', '23: All creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds.', '24: All allied creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds.', '25: All creatures within close range of the target must succeed on a Will save or be slowed (as the Slow (time) ability) for 1d6 rounds.', '26: Each round for 1d6 rounds, the caster returns to the location where he began his previous turn. This effect functions even across planar boundaries.', '27: All creatures within close range must make Will saves or be removed from time for 1 round, then reappear in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random direction.', '28: The caster gains knowledge of one talent of his choice from this sphere for 1 round.', '29: The metabolism of the caster speeds up, doubling natural healing and multiplying daily food and water requirements by 4 for a number of days equal to caster level.', '30: (Combat) For 1 round per caster level, for allied creatures, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible.', '31: The caster loses his turn, but may take two turns of actions on his next turn.', '32: At a random time within the next 1d4 days, the caster is visited by an older version of themselves, transported from the future to speak to them for 1d4 minutes. This functions as the divination spell, except there is no chance of failure (provided, of course, that the older version of the caster would not intentionally lie to them).', '33: All creatures within close range must succeed on a Will save or age 1 age category per 5 caster levels as the Age talent for 1 minute per caster level.', '34: All allied creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft.', '35: All creatures within close range of the target must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds.', '36: All hostile creatures within close range of the target may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do.', '37: The spell point cost of the effect increases by 1d4. If the caster does not have enough spell points, he is instead dazed until the end of his next turn.', '38: The next time the caster sleeps, he requires twice the amount of time to receive the normal benefits of the rest.', '39: (Combat) The caster is nauseated for 1 round.', '40: For 1 round per caster level, the caster stutters rapidly through time, imposing a 50% miss chance on all attacks made by or targeting him. Additionally, all effects originating from or including the caster that do not have an attack roll suffer a 50% failure chance.', '41: (Combat) For 1 round per caster level, for hostile creatures, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible.', '42: The caster loses knowledge of any of the talents used in the effect (but not the base sphere) for the length of the effect (minimum 1 round).', '43: The caster is exhausted.', '44: All allied creatures within close range of the caster must succeed on a Will save or be slowed for 1d6 rounds.', '45: All creatures within close range of the caster take a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft. per round.', '46: (Combat) For 1 round per caster level, each hostile creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries.', '47: All actions since the end of the previous turn of the caster are undone, though any spell points spent on this effect are still lost. The caster is dazed for 1 round.', '48: Effect receives a -4 penalty to caster level (minimum 1).', '49: All hostile creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds.', '50: Roll twice and choose the result. Ignore any results that require rerolls. If both rolls thus ignored, there is no effect.', '51: All creatures within close range of the target may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do.', '52: All ongoing effects on the caster have their remaining durations doubled.', '53: All hostile creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft. per round.', '54: (Combat) For 1 round per caster level, each creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries. If this space is occupied, they are shunted to the nearest open space.', '55: For 1 minute per caster level, non-magical objects the caster touches temporarily age. Food becomes rotten, metal tarnished, cloth worn and threadbare. All objects return to their previous state when this effect ends. The change has no effect on hardness, hit points, or other attributes.', '56: The caster takes untyped nonlethal damage equal to caster level. This damage does not force concentration checks to cast or maintain sphere effects or spells.', '57: The caster must take an additional standard action immediately, but is dazed for 1 round afterword.', '58: Roll twice and take both results. Ignore any results that require rerolls. If both rolls thus ignored, there is no effect.', '59: The caster makes a single magical check against all Time sphere effects within medium range to dispel them as if using the Counterspell feat. This is resolved before the triggering effect.', '60: The caster gains a 5 ft. + 5 ft. per 5 caster level enhancement bonus to all movement speeds for 10 minutes per caster level.', '61: (Combat) For 1 round per caster level, each allied creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries.', '62: All creatures within close range of the target must succeed on a Will save or be hasted (as the Haste (time) ability) for 1d6 rounds.', '63: The next time the caster sleeps, he receives the full benefit of a full night of rest in half the normal time.', '64: The casting time decreases by 1 step.', '65: All hostile creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do.', '66: All allied creatures within medium range shift randomly and rapidly though time, imposing a 25% miss chance on all attacks against them. This lasts for 1d6 rounds.', '67: The caster gets younger by 1 age category per 5 caster levels as the Age talent for 10 minutes per caster level.', '68: All hostile creatures within close range must make Will saves or be removed from time for 1 round, then reappear in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random directions.', '69: The caster is removed from time for 1d6 rounds, then reappears in his previous space. If that space is occupied, the caster is shunted to the nearest open space in a random direction.', '70: All creatures within close range of the caster must succeed on a Will save or be slowed (as the Slow (time) ability) for 1d6 rounds.', '71: For 1 minute, the perception of time by the caster slows, allowing him to concentrate on a single effect as a free action each round.', '72: The target must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds.', '73: The effect fails, but the action is not lost. Spell points or spell slots spent are lost.', '74: All hostile creatures within close range of the caster must succeed on a Will save or be slowed for 1d6 rounds.', '75: (Combat) For 1 round per caster level, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible.', '76: The casting time increases by 1 step.', '77: For 1d6 rounds, all damage the caster is dealt is delayed. After this time expires, all delayed damage is immediately dealt to the caster.', '78: All ongoing effects on the target or creatures in the target area have their remaining durations doubled.', '79: (Combat) For 1 round per caster level, all squares within close range of the caster cost half the normal movement cost.', '80: All hostile creatures within close range of the target must succeed on a Will save or be slowed for 1d6 rounds.', '81: The caster loses access to this sphere for 1d6 rounds.', '82: All ongoing effects on the target or creatures in the target area have their remaining durations halved.', '83: All creatures within close range must succeed on a Will save or get younger by 1 age category per 5 caster levels as the Age talent for 1 minute per caster level.', '84: At the beginning of the next turn of the caster, he is restored to the condition and location he was in at the beginning of the current turn. This may end or restore any ongoing effects (such as poison, disease, etc.).', '85: The metabolism of the caster slows, halving natural healing and reducing daily food and water requirements to 1/4 normal for a number of days equal to caster level.', '86: The caster ages 1 age category per 5 caster levels as the Age talent for 10 minutes per caster level.', '87: All creatures within close range of the caster must succeed on a Will save or be hasted (as the Haste (time) ability) for 1d6 rounds.', '88: (Combat) The caster is dazed for 1 round.', '89: For 1 minute the creature or creatures affected by the triggering effect have their perception of time slowed, allowing them to concentrate on a single effect as a free action each round.', '90: The spell point cost of the effect decreases by 1. If the effect did not require any spell points, the caster instead gains 1 temporary spell point that expires at the end of his next turn.', '91: An area out to long range of the caster is frozen in time. Creatures within this area perceive 1 minute of time as passing, but no effects of any kind occur. Durations do not elapse and no actions of any kind can be taken. Creatures outside this area are unaware of the experience of those affected.', '92: Effect receives a +2 bonus to caster level.', '93: (Combat) The caster is stunned for 1 round.', '94: The allies of the caster within close range must make Will saves or be removed from time for 1 round, then reappears in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random directions.', '95: The spell point cost of the effect increases by 1. If the caster does not have enough spell points, he is instead staggered until the end of his next turn.', '96: The caster sees into the future and gains instantaneous knowledge of what he will have for breakfast tomorrow.', '97: The caster has their mind inhabited by that of their childhood self for 1 minute per caster level. Aside from behavioral changes, the caster also gains 2 negative levels that cannot be removed for this duration, as their younger self is not as adept at using their power as the older self is. These negative levels cannot kill the character if they would reduce the target to 0 or fewer levels.', '98: The caster and all creatures within close range become looped in time. The next round they may act normally. The round after that, they must perform the exact same actions again; traveling the same direction and number of squares (to the best of their ability), attack, use the same spell or item, etc.', '99: For 1d6 rounds, affected creatures stutter rapidly through time, imposing a 50% miss chance on all attacks made by or targeting them. Additionally, all effects originating from or targeting the creatures that do not have an attack roll suffer a 50% failure chance.', '100: All creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do.'];
+    randomResult = document.getElementById('randomResult');
+    document.getElementById("button").addEventListener('click',randText,false);
+</script>
+[[/html]]
+
+++++* Wild Magic Table
+||~ d100 ||~ Result || 
+|| 1 || All hostile creatures within long range shift randomly and rapidly though time, imposing a 50% miss chance on all attacks against them. This lasts for 1d6 rounds. || 
+|| 2 || The caster sees a glimpse of the ancient past. The next time he is called upon to make a Knowledge (history) check (before 1 day per caster level passes), he does so with an insight bonus equal to the caster level. || 
+|| 3 || For 1 minute, affected creatures may not concentrate on any effect. || 
+|| 4 || The caster takes a number of points of ability damage to his casting attribute equal to the effect’s caster level/4 (minimum 1) even if he would normally be immune to ability damage. || 
+|| 5 || The caster makes a single magical check against all Time sphere effects within medium range to dispel them as if using the Counterspell feat. This is resolved after the triggering effect. || 
+|| 6 || The casting time increases by 2 steps. || 
+|| 7 || All allied creatures within close range of the target must succeed on a Will save or be slowed for 1d6 rounds. || 
+|| 8 || The effect fails and the action is lost. Spell points or spell slots are not lost. || 
+|| 9 || The effect fails and the action is lost. Spell points or spell slots are lost. || 
+|| 10 || The caster is frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 11 || All ongoing effects on the caster have their remaining durations halved. || 
+|| 12 || All allied creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do. || 
+|| 13 || All creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level enhancement bonus to all movement speeds for 10 minutes per caster level. || 
+|| 14 || The casting time decreases by 2 steps. || 
+|| 15 || For 1 minute, the caster may not concentrate on any effect. || 
+|| 16 || Roll again on the Universal wild magic table. || 
+|| 17 || The caster is fatigued. || 
+|| 18 || The caster’s perception is stuck in the past, imposing a -4 penalty on initiative and a -2 penalty on attack rolls and Will saves for 1 round per caster level. || 
+|| 19 || All creatures within long range shift randomly and rapidly though time, imposing a 50% miss chance on all attacks and effects targeting them. This lasts for 1d6 rounds. || 
+|| 20 || The caster takes 1d4 Constitution damage even if he would normally be immune to ability damage. Creatures without a Constitution score instead take Charisma damage. || 
+|| 21 || The weather within a 1-mile radius area centered on the caster suddenly changes to whatever it was 6 months previously for 1 day per caster level. This effect remains stationary. ||
+|| 22 || (Combat) For 10 rounds the caster’s personal timestream is scrambled. At the start of each turn he must rolls 1d6 and apply the result to that round: 1 - dazed, 2 - gains an extra standard action, 3 - staggered for 1 round, 4 - gains an extra move action, 5 - loses his standard action, but may take 2 swift actions, 6 - gains an extra standard action, but loses a move and a swift action. || 
+|| 23 || All creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 24 || All allied creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 25 || All creatures within close range of the target must succeed on a Will save or be slowed (as the Slow (time) ability) for 1d6 rounds. || 
+|| 26 || Each round for 1d6 rounds, the caster returns to the location where he began his previous turn. This effect functions even across planar boundaries. || 
+|| 27 || All creatures within close range must make Will saves or be removed from time for 1 round, then reappear in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random direction. || 
+|| 28 || The caster gains knowledge of one talent of his choice from this sphere for 1 round. || 
+|| 29 || The caster’s metabolism speeds up, doubling natural healing and multiplying daily food and water requirements by 4 for a number of days equal to caster level. || 
+|| 30 || (Combat) For 1 round per caster level, for allied creatures, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible. || 
+|| 31 || The caster loses his turn, but may take two turns of actions on his next turn. || 
+|| 32 || At a random time within the next 1d4 days, the caster is visited by an older version of themselves, transported from the future to speak to them for 1d4 minutes. This functions as the divination spell, except there is no chance of failure (provided, of course, that the older version of the caster would not intentionally lie to them). || 
+|| 33 || All creatures within close range must succeed on a Will save or age 1 age category per 5 caster levels as the Age talent for 1 minute per caster level. || 
+|| 34 || All allied creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft. || 
+|| 35 || All creatures within close range of the target must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 36 || All hostile creatures within close range of the target may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do. || 
+|| 37 || The spell point cost of the effect increases by 1d4. If the caster does not have enough spell points, he is instead dazed until the end of his next turn. || 
+|| 38 || The next time the caster sleeps, he requires twice the amount of time to receive the normal benefits of the rest. || 
+|| 39 || (Combat) The caster is nauseated for 1 round. || 
+|| 40 || For 1 round per caster level, the caster stutters rapidly through time, imposing a 50% miss chance on all attacks made by or targeting him. Additionally, all effects originating from or including the caster that do not have an attack roll suffer a 50% failure chance. || 
+|| 41 || (Combat) For 1 round per caster level, for hostile creatures, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible. || 
+|| 42 || The caster loses knowledge of any of the talents used in the effect (but not the base sphere) for the length of the effect (minimum 1 round). || 
+|| 43 || The caster is exhausted. || 
+|| 44 || All allied creatures within close range of the caster must succeed on a Will save or be slowed for 1d6 rounds. || 
+|| 45 || All creatures within close range of the caster take a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft. per round. || 
+|| 46 || (Combat) For 1 round per caster level, each hostile creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries. || 
+|| 47 || All actions since the end of the caster’s previous turn are undone, though any spell points spent on this effect are still lost. The caster is dazed for 1 round. || 
+|| 48 || Effect receives a -4 penalty to caster level (minimum 1). || 
+|| 49 || All hostile creatures within close range of the caster must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 50 || Roll twice and choose the result. Ignore any results that require rerolls. If both rolls thus ignored, there is no effect. || 
+|| 51 || All creatures within close range of the target may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do. || 
+|| 52 || All ongoing effects on the caster have their remaining durations doubled. || 
+|| 53 || All hostile creatures within close range of the caster gain a 5 ft. + 5 ft. per 5 caster level penalty to all movement speeds for 10 minutes per caster level. This cannot reduce a movement speed below 5 ft. per round. || 
+|| 54 || (Combat) For 1 round per caster level, each creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries. If this space is occupied, they are shunted to the nearest open space. || 
+|| 55 || For 1 minute per caster level, non-magical objects the caster touches temporarily age. Food becomes rotten, metal tarnished, cloth worn and threadbare. All objects return to their previous state when this effect ends. The change has no effect on hardness, hit points, or other attributes. || 
+|| 56 || The caster takes untyped nonlethal damage equal to caster level. This damage does not force concentration checks to cast or maintain sphere effects or spells. || 
+|| 57 || The caster must take an additional standard action immediately, but is dazed for 1 round afterword. || 
+|| 58 || Roll twice and take both results. Ignore any results that require rerolls. If both rolls thus ignored, there is no effect. || 
+|| 59 || The caster makes a single magical check against all Time sphere effects within medium range to dispel them as if using the Counterspell feat. This is resolved before the triggering effect. || 
+|| 60 || The caster gains a 5 ft. + 5 ft. per 5 caster level enhancement bonus to all movement speeds for 10 minutes per caster level. || 
+|| 61 || (Combat) For 1 round per caster level, each allied creature that ends its turn within close range of the caster must succeed on a Will save or be returned to the location it began its turn in. This effect does not cross planar boundaries. || 
+|| 62 || All creatures within close range of the target must succeed on a Will save or be hasted (as the Haste (time) ability) for 1d6 rounds. || 
+|| 63 || The next time the caster sleeps, he receives the full benefit of a night’s rest in half the normal time. || 
+|| 64 || The casting time decreases by 1 step. || 
+|| 65 || All hostile creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do. || 
+|| 66 || All allied creatures within medium range shift randomly and rapidly though time, imposing a 25% miss chance on all attacks against them. This lasts for 1d6 rounds. || 
+|| 67 || The caster gets younger by 1 age category per 5 caster levels as the Age talent for 10 minutes per caster level. || 
+|| 68 || All hostile creatures within close range must make Will saves or be removed from time for 1 round, then reappear in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random directions. || 
+|| 69 || The caster is removed from time for 1d6 rounds, then reappears in his previous space. If that space is occupied, the caster is shunted to the nearest open space in a random direction. || 
+|| 70 || All creatures within close range of the caster must succeed on a Will save or be slowed (as the Slow (time) ability) for 1d6 rounds. || 
+|| 71 || For 1 minute, the caster’s perception of time slows, allowing him to concentrate on a single effect as a free action each round. || 
+|| 72 || The target must succeed on a Will save or be frozen in time as the Time Freeze talent for 1d4 rounds. || 
+|| 73 || The effect fails, but the action is not lost. Spell points or spell slots spent are lost. || 
+|| 74 || All hostile creatures within close range of the caster must succeed on a Will save or be slowed for 1d6 rounds. || 
+|| 75 || (Combat) For 1 round per caster level, all squares within close range of the caster cost double the normal movement cost and 5-foot steps are impossible. || 
+|| 76 || The casting time increases by 1 step. || 
+|| 77 || For 1d6 rounds, all damage the caster is dealt is delayed. After this time expires, all delayed damage is immediately dealt to the caster. ||
+|| 78 || All ongoing effects on the target or creatures in the target area have their remaining durations doubled. || 
+|| 79 || (Combat) For 1 round per caster level, all squares within close range of the caster cost half the normal movement cost. || 
+|| 80 || All hostile creatures within close range of the target must succeed on a Will save or be slowed for 1d6 rounds. || 
+|| 81 || The caster loses access to this sphere for 1d6 rounds. || 
+|| 82 || All ongoing effects on the target or creatures in the target area have their remaining durations halved. || 
+|| 83 || All creatures within close range must succeed on a Will save or get younger by 1 age category per 5 caster levels as the Age talent for 1 minute per caster level. || 
+|| 84 || At the beginning of the caster’s next turn, he is restored to the condition and location he was in at the beginning of the current turn. This may end or restore any ongoing effects (such as poison, disease, etc.). || 
+|| 85 || The caster’s metabolism slows, halving natural healing and reducing daily food and water requirements to 1/4 normal for a number of days equal to caster level. || 
+|| 86 || The caster ages 1 age category per 5 caster levels as the Age talent for 10 minutes per caster level. || 
+|| 87 || All creatures within close range of the caster must succeed on a Will save or be hasted (as the Haste (time) ability) for 1d6 rounds. || 
+|| 88 || (Combat) The caster is dazed for 1 round. || 
+|| 89 || For 1 minute the creature or creatures affected by the triggering effect have their perception of time slowed, allowing them to concentrate on a single effect as a free action each round. || 
+|| 90 || The spell point cost of the effect decreases by 1. If the effect did not require any spell points, the caster instead gains 1 temporary spell point that expires at the end of his next turn. || 
+|| 91 || An area out to long range of the caster is frozen in time. Creatures within this area perceive 1 minute of time as passing, but no effects of any kind occur. Durations do not elapse and no actions of any kind can be taken. Creatures outside this area are unaware of the experience of those affected. || 
+|| 92 || Effect receives a +2 bonus to caster level. || 
+|| 93 || (Combat) The caster is stunned for 1 round. || 
+|| 94 || The caster’s allies within close range must make Will saves or be removed from time for 1 round, then reappears in their previous spaces. If those spaces are occupied, they are shunted to the nearest open spaces in a random directions. || 
+|| 95 || The spell point cost of the effect increases by 1. If the caster does not have enough spell points, he is instead staggered until the end of his next turn. || 
+|| 96 || The caster sees into the future and gains instantaneous knowledge of what he will have for breakfast tomorrow. || 
+|| 97 || The caster has their mind inhabited by that of their childhood self for 1 minute per caster level. Aside from behavioral changes, the caster also gains 2 negative levels that cannot be removed for this duration, as their younger self is not as adept at using their power as the older self is. These negative levels cannot kill the character if they would reduce the target to 0 or fewer levels. || 
+|| 98 || The caster and all creatures within close range become looped in time. The next round they may act normally. The round after that, they must perform the exact same actions again; traveling the same direction and number of squares (to the best of their ability), attack, use the same spell or item, etc. || 
+|| 99 || For 1d6 rounds, affected creatures stutter rapidly through time, imposing a 50% miss chance on all attacks made by or targeting them. Additionally, all effects originating from or targeting the creatures that do not have an attack roll suffer a 50% failure chance. || 
+|| 100 || All creatures within close range of the caster may take an additional standard action immediately, but are dazed for 1 round immediately afterword if they do. ||
