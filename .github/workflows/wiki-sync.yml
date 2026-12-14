@@ -2,10 +2,25 @@ name: Scheduled Wiki Sync
 on:
   schedule:
     - cron: "0 3 * * *" # Runs daily at 3:00 AM UTC
-  workflow_dispatch: # Allows manual triggering from the Actions tab
+  workflow_dispatch:
+    inputs:
+      max_backfill:
+        description: "Max missing-on-disk sitemap pages to backfill in one run (0 disables backfill)"
+        required: false
+        type: string
+        default: "100"
+      dry_run:
+        description: "Crawl and report coverage without pushing to main"
+        required: false
+        type: boolean
+        default: false
 
 permissions:
   contents: write
+
+concurrency:
+  group: wikidot-archive-sync
+  cancel-in-progress: false
 
 jobs:
   sync:
@@ -14,14 +29,14 @@ jobs:
       - name: Checkout wdotcrawl
         uses: actions/checkout@v4
         with:
-          repository: TaylorTurnerIT/wdotcrawl # Your fork of the crawler
+          repository: TaylorTurnerIT/wdotcrawl
           path: crawler
 
       - name: Checkout Dump Repository
         uses: actions/checkout@v4
         with:
           path: dump-repo
-          fetch-depth: 0 # CRITICAL: Fetches full git history so crawler can read the last commit time
+          fetch-depth: 0 # Full git history required for detect_since_time()
           token: ${{ secrets.GITHUB_TOKEN }}
 
       - name: Install uv and Python
@@ -35,17 +50,66 @@ jobs:
           git config --global user.email "action@github.com"
           git config --global user.name "GitHub Action"
 
+      - name: Record pre-crawl commit
+        id: pre
+        run: |
+          echo "sha=$(git -C dump-repo rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+
       - name: Run Crawler
+        env:
+          MAX_BACKFILL: ${{ inputs.max_backfill || '100' }}
         run: |
           cd crawler
-          # Force cache checking to ignore commits authored by TaylorTurnerIT or copilot to find the true last wikidot change
-          sed -i 's@'\''--format=%at'\''@'\''--format=%at'\'', '\''--perl-regexp'\'', '\''--author=^((?!TaylorTurnerIT|copilot).)*$'\''@' crawl.py
-          uv sync
-          # The sitemap optimization we added will trigger on this command!
-          uv run python crawl.py http://spheresofpower.wikidot.com --dump ../dump-repo
+          uv sync --locked
+          BACKFILL_ARGS=(--backfill-missing --backfill-depth 1 --max-backfill "$MAX_BACKFILL")
+          if [ "$MAX_BACKFILL" = "0" ]; then
+            BACKFILL_ARGS=()
+          fi
+          uv run python crawl.py https://spheresofpower.wikidot.com \
+            --dump ../dump-repo \
+            --ignore-authors 'TaylorTurnerIT|copilot' \
+            "${BACKFILL_ARGS[@]}"
+
+      - name: Record post-crawl commit
+        id: post
+        run: |
+          echo "sha=$(git -C dump-repo rev-parse HEAD)" >> "$GITHUB_OUTPUT"
 
       - name: Push new commits
+        if: steps.pre.outputs.sha != steps.post.outputs.sha && inputs.dry_run != true
         run: |
           cd dump-repo
-          # Push the newly generated commits (wdotcrawl automatically creates them)
           git push origin main
+
+      - name: Report sitemap coverage
+        if: always()
+        run: |
+          cd dump-repo
+          {
+            echo "### Wikidot Archive Sync Summary"
+            echo ""
+            echo "- Pre-crawl SHA: \`${{ steps.pre.outputs.sha }}\`"
+            echo "- Post-crawl SHA: \`${{ steps.post.outputs.sha }}\`"
+            echo ""
+            echo '```'
+            node check-coverage.mjs --summary --no-write-cache
+            echo '```'
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Notify spheres-wiki rolling sync
+        if: steps.pre.outputs.sha != steps.post.outputs.sha && inputs.dry_run != true
+        env:
+          DISPATCH_TOKEN: ${{ secrets.SPHERES_WIKI_DISPATCH_TOKEN }}
+          PREV_SHA: ${{ steps.pre.outputs.sha }}
+          NEW_SHA: ${{ steps.post.outputs.sha }}
+        run: |
+          if [ -z "$DISPATCH_TOKEN" ]; then
+            echo "SPHERES_WIKI_DISPATCH_TOKEN is not configured; spheres-wiki will sync automatically on its 03:30 UTC daily schedule."
+            exit 0
+          fi
+          curl -fsSL -X POST \
+            -H "Accept: application/vnd.github+json" \
+            -H "Authorization: Bearer $DISPATCH_TOKEN" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            https://api.github.com/repos/TaylorTurnerIT/spheres-wiki/dispatches \
+            -d "{\"event_type\":\"wikidot-archive-updated\",\"client_payload\":{\"prev_sha\":\"$PREV_SHA\",\"sha\":\"$NEW_SHA\"}}"
