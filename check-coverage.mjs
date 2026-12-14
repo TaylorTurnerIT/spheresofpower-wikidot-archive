@@ -27,7 +27,7 @@ const __dirname = dirname(fileURLToPath(import.meta.url));
 const PAGES_DIR = join(__dirname, "pages");
 const SITEMAP_CACHE = join(__dirname, "sitemap.xml");
 const SITEMAP_URL = "https://spheresofpower.wikidot.com/sitemap.xml";
-const SITE_BASE = "http://spheresofpower.wikidot.com/";
+const SITE_BASE_RE = /^https?:\/\/spheresofpower\.wikidot\.com\//;
 
 // ─── CLI flags ────────────────────────────────────────────────────────────────
 
@@ -36,8 +36,9 @@ const explicitMode = args.has("--extra") || args.has("--stale");
 const showMissing = !explicitMode || args.has("--missing");
 const showExtra   = args.has("--extra");
 const showStale   = args.has("--stale");
-const summaryOnly = args.has("--summary");
-const noFetch     = args.has("--no-fetch");
+const summaryOnly  = args.has("--summary");
+const noFetch      = args.has("--no-fetch");
+const noWriteCache = args.has("--no-write-cache");
 
 // ─── Fetch or read sitemap ────────────────────────────────────────────────────
 
@@ -54,8 +55,10 @@ if (noFetch && existsSync(SITEMAP_CACHE)) {
     process.exit(1);
   }
   xml = await res.text();
-  writeFileSync(SITEMAP_CACHE, xml, "utf-8");
-  process.stderr.write("Cached to sitemap.xml\n");
+  if (!noWriteCache) {
+    writeFileSync(SITEMAP_CACHE, xml, "utf-8");
+    process.stderr.write("Cached to sitemap.xml\n");
+  }
 }
 
 // ─── Parse sitemap ────────────────────────────────────────────────────────────
@@ -70,9 +73,9 @@ function parseSitemap(xml) {
     if (!locMatch) continue;
 
     const loc = locMatch[1].trim();
-    if (!loc.startsWith(SITE_BASE)) continue;
+    if (!SITE_BASE_RE.test(loc)) continue;
 
-    const slug = loc.slice(SITE_BASE.length).replace(/\/$/, "");
+    const slug = loc.replace(SITE_BASE_RE, "").replace(/\/$/, "");
     if (!slug) continue;
 
     const lastmod = lastmodMatch ? new Date(lastmodMatch[1].trim()) : null;
